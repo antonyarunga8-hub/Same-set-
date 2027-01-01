@@ -10,7 +10,9 @@
 | `secrets` | Scans the history for committed secrets |
 | `deploy-config` | Checks the files a deployment needs |
 
-`.github/workflows/desktop.yml` builds Windows, macOS and Linux installers. It runs only when someone starts it, because macOS minutes cost more. The installers are unsigned.
+`.github/workflows/platforms.yml` compiles the Windows, macOS, Linux, Android and iOS shells. It runs on `platform/**` branches or when someone starts it. Nothing it builds is signed.
+
+`.github/workflows/screenshots.yml` captures the documentation screenshots from the running app on a `screenshots/**` branch and commits them there. It is the only workflow that can write to the repository, and it refuses to run on `main`.
 
 ## Deployment from GitHub
 

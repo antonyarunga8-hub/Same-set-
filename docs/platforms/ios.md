@@ -6,7 +6,7 @@
 
 1. On a Mac with a current Xcode, set the two `VITE_` origins as for [Android](android.md).
 2. Run `add:ios`, `sync` and `open:ios` from `apps/mobile`.
-3. In `Info.plist` add `NSCameraUsageDescription` ("Scan signing codes and take concert photos") and `NSPhotoLibraryUsageDescription`.
+3. Run `node scripts/mobile-permissions.mjs` to add the camera and photo descriptions.
 4. Choose your team and bundle ID. An Apple Developer account costs money and needs the owner's approval.
 5. Add Associated Domains for universal links, and host `apple-app-site-association`.
 6. Use App Attest for App Check, and the Capacitor push plugin with an APNs key for push.

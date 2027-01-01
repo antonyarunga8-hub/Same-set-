@@ -1,6 +1,6 @@
 # Linux
 
-**Status: configured, not compiled.** Use the manual **Desktop** workflow, or build on Linux.
+**Status: configured, not compiled.** Use the **Platforms** workflow, or build on Linux.
 
 Install the system packages first (Debian and Ubuntu):
 

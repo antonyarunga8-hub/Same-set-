@@ -1,0 +1,70 @@
+# Compiles every native shell. Runs on platform/** branches, or by hand. Nothing here is signed.
+# Without the repository variables below the apps build but cannot connect to a server.
+name: Platforms
+on:
+  workflow_dispatch:
+  push: { branches: ['platform/**'] }
+permissions: { contents: read }
+env:
+  VITE_API_ORIGIN: ${{ vars.VITE_API_ORIGIN }}
+  VITE_PUBLIC_ORIGIN: ${{ vars.VITE_PUBLIC_ORIGIN }}
+  VITE_FIREBASE_API_KEY: ${{ vars.VITE_FIREBASE_API_KEY }}
+  VITE_FIREBASE_AUTH_DOMAIN: ${{ vars.VITE_FIREBASE_AUTH_DOMAIN }}
+  VITE_FIREBASE_PROJECT_ID: ${{ vars.VITE_FIREBASE_PROJECT_ID }}
+  VITE_FIREBASE_MESSAGING_SENDER_ID: ${{ vars.VITE_FIREBASE_MESSAGING_SENDER_ID }}
+  VITE_FIREBASE_APP_ID: ${{ vars.VITE_FIREBASE_APP_ID }}
+
+jobs:
+  desktop:
+    strategy: { fail-fast: false, matrix: { os: [windows-latest, macos-latest, ubuntu-22.04] } }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm --filter @same-set/desktop icons
+      - run: pnpm --filter @same-set/desktop bundle
+      - uses: actions/upload-artifact@v7
+        with: { name: 'desktop-${{ matrix.os }}', path: apps/desktop/src-tauri/target/release/bundle, retention-days: 14, if-no-files-found: error }
+
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: pnpm }
+      - uses: actions/setup-java@v6
+        with: { distribution: temurin, java-version: 21 }
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build:web
+      - run: pnpm --filter @same-set/mobile add:android
+      - run: node scripts/mobile-permissions.mjs
+      - run: ./gradlew assembleDebug --no-daemon
+        working-directory: apps/mobile/android
+      - uses: actions/upload-artifact@v7
+        with: { name: android-debug, path: apps/mobile/android/app/build/outputs/apk/debug, retention-days: 14, if-no-files-found: error }
+
+  ios:
+    runs-on: macos-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build:web
+      - run: pnpm --filter @same-set/mobile add:ios
+      - run: node scripts/mobile-permissions.mjs
+      - name: Build for the simulator, without signing
+        working-directory: apps/mobile/ios/App
+        run: |
+          if [ -d App.xcworkspace ]; then T="-workspace App.xcworkspace"; else T="-project App.xcodeproj"; fi
+          xcodebuild $T -scheme App -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build

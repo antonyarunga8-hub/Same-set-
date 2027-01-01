@@ -1,0 +1,35 @@
+# Captures the documentation screenshots from the running app, with synthetic data, and commits them to the branch it ran on.
+# It cannot run on main. Start it by hand on a working branch, or push to a screenshots/** branch.
+name: Screenshots
+on:
+  workflow_dispatch:
+  push: { branches: ['screenshots/**'] }
+permissions: { contents: write }
+jobs:
+  capture:
+    if: github.ref != 'refs/heads/main' && github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: pnpm }
+      - uses: actions/setup-java@v6
+        with: { distribution: temurin, java-version: 21 }
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm --filter @same-set/tests exec playwright install --with-deps chromium
+      - run: pnpm build:functions
+      - name: Capture
+        run: |
+          pnpm dev:web > web.log 2>&1 &
+          timeout 120 sh -c 'until curl -sf http://localhost:5273 > /dev/null; do sleep 1; done'
+          node scripts/emulators.mjs "pnpm screenshots" 2>&1 | tee capture.log; s=${PIPESTATUS[0]}
+          [ "$s" = 0 ] || { echo "::error::$(tail -n 25 capture.log | sed 's/%/%25/g' | tr '\n' '~' | sed 's/~/%0A/g')"; exit 1; }
+      - name: Commit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets
+          git diff --cached --quiet || git commit -m 'docs: refresh screenshots from the running app'
+          git push

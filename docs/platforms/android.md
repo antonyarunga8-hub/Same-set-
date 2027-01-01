@@ -16,7 +16,7 @@ pnpm --filter @same-set/mobile sync
 pnpm --filter @same-set/mobile open:android
 ```
 
-4. Add the camera permission to `AndroidManifest.xml`: `<uses-permission android:name="android.permission.CAMERA" />`
+4. Run `node scripts/mobile-permissions.mjs` to add the camera permission.
 5. Add App Links so scanned codes open the app. Host `assetlinks.json` with your signing fingerprint.
 6. Register the app in Firebase App Check with Play Integrity, and connect it through the Capacitor App Check plugin. Until then the API refuses the app when App Check is enforced.
 7. For push, add the Capacitor push plugin and `google-services.json`. Web push does not work inside the shell.
