@@ -1,0 +1,40 @@
+{
+  "name": "same-set",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Same Set - concert wallet, verified digital autographs and music-led connections.",
+  "type": "module",
+  "packageManager": "pnpm@10.34.10",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm build:functions && pnpm emulators",
+    "emulators": "node scripts/emulators.mjs",
+    "dev:web": "pnpm --filter @same-set/web dev",
+    "fixtures": "pnpm --filter @same-set/tests fixtures",
+    "build": "pnpm build:functions && pnpm build:web",
+    "build:web": "pnpm --filter @same-set/web build",
+    "build:functions": "pnpm --filter @same-set/functions build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "eslint .",
+    "test": "pnpm --filter @same-set/core test",
+    "test:emulated": "pnpm build:functions && node scripts/emulators.mjs \"pnpm --filter @same-set/tests test\"",
+    "test:e2e": "pnpm build:functions && node scripts/emulators.mjs \"pnpm --filter @same-set/tests e2e\"",
+    "indexes": "tsx scripts/indexes.ts",
+    "icons": "node scripts/icons.mjs",
+    "format": "prettier --write .",
+    "check": "pnpm lint && pnpm typecheck && pnpm test && pnpm build",
+    "screenshots": "pnpm --filter @same-set/tests screenshots"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.5",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "firebase-tools": "^14.27.0",
+    "globals": "^17.15.1",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.18",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.79.0"
+  }
+}
