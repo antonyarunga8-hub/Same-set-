@@ -1,0 +1,2070 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Same Set//Marketing Calendar//EN
+BEGIN:VEVENT
+UID:w01-blog@same-set
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+SUMMARY:Blog: Introducing Same Set
+DESCRIPTION:Introducing Same Set\n\nYour music. Your people. Your hist
+ ory. Every concert you have been to made you a little more yourself. S
+ ame Set gives those nights one home.\n\nCreate your wallet.
+END:VEVENT
+BEGIN:VEVENT
+UID:w01-tiktok@same-set
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270102
+SUMMARY:TikTok: Introducing Same Set
+DESCRIPTION:Your music. Your people. Your history. Create your wallet 
+ at the link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w01-instagram@same-set
+DTSTAMP:20270103T000000Z
+DTSTART;VALUE=DATE:20270103
+SUMMARY:Instagram: Introducing Same Set
+DESCRIPTION:Your music. Your people. Your history.\n\nEvery concert yo
+ u have been to made you a little more yourself. Same Set gives those n
+ ights one home.\n\nCreate your wallet: link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w01-x@same-set
+DTSTAMP:20270103T000000Z
+DTSTART;VALUE=DATE:20270103
+SUMMARY:X: Introducing Same Set
+DESCRIPTION:Your music. Your people. Your history.\n\nCreate your wall
+ et:
+END:VEVENT
+BEGIN:VEVENT
+UID:w01-facebook@same-set
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+SUMMARY:Facebook: Introducing Same Set
+DESCRIPTION:Your music. Your people. Your history. Every concert you h
+ ave been to made you a little more yourself. Same Set gives those nigh
+ ts one home. Tell us about yours in the comments. Create your wallet.
+END:VEVENT
+BEGIN:VEVENT
+UID:w01-linkedin@same-set
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+SUMMARY:LinkedIn: Introducing Same Set
+DESCRIPTION:Introducing Same Set.\n\nEvery concert you have been to ma
+ de you a little more yourself. Same Set gives those nights one home.\n
+ \nIf you work with artists\, venues or promoters\, we would like to he
+ ar from you. Create your wallet.
+END:VEVENT
+BEGIN:VEVENT
+UID:w01-youtube@same-set
+DTSTAMP:20270105T000000Z
+DTSTART;VALUE=DATE:20270105
+SUMMARY:YouTube: Introducing Same Set
+DESCRIPTION:Introducing Same Set | Same Set\n\nYour music. Your people
+ . Your history. Every concert you have been to made you a little more 
+ yourself. Same Set gives those nights one home.\n\nCreate your wallet:
+  link below.
+END:VEVENT
+BEGIN:VEVENT
+UID:w01-pinterest@same-set
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+SUMMARY:Pinterest: Introducing Same Set
+DESCRIPTION:Introducing Same Set. Every concert you have been to made 
+ you a little more yourself. Same Set gives those nights one home.
+END:VEVENT
+BEGIN:VEVENT
+UID:w01-email@same-set
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+SUMMARY:Email: Introducing Same Set
+DESCRIPTION:Subject: Introducing Same Set\nPreview: Your music. Your p
+ eople. Your history.\n\nEvery concert you have been to made you a litt
+ le more yourself. Same Set gives those nights one home.\n\n[Create you
+ r wallet]
+END:VEVENT
+BEGIN:VEVENT
+UID:w02-blog@same-set
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+SUMMARY:Blog: The concert wallet\, explained
+DESCRIPTION:The concert wallet\, explained\n\nWhere do your concerts l
+ ive right now? Screenshots\, a drawer of stubs\, a playlist. The walle
+ t turns each show into a card with the artist\, venue\, date and your 
+ own memory.\n\nAdd your first concert.
+END:VEVENT
+BEGIN:VEVENT
+UID:w02-tiktok@same-set
+DTSTAMP:20270109T000000Z
+DTSTART;VALUE=DATE:20270109
+SUMMARY:TikTok: The concert wallet\, explained
+DESCRIPTION:Where do your concerts live right now? Add your first conc
+ ert at the link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w02-instagram@same-set
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+SUMMARY:Instagram: The concert wallet\, explained
+DESCRIPTION:Where do your concerts live right now?\n\nScreenshots\, a 
+ drawer of stubs\, a playlist. The wallet turns each show into a card w
+ ith the artist\, venue\, date and your own memory.\n\nAdd your first c
+ oncert: link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w02-x@same-set
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+SUMMARY:X: The concert wallet\, explained
+DESCRIPTION:Where do your concerts live right now?\n\nAdd your first c
+ oncert:
+END:VEVENT
+BEGIN:VEVENT
+UID:w02-facebook@same-set
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+SUMMARY:Facebook: The concert wallet\, explained
+DESCRIPTION:Where do your concerts live right now? Screenshots\, a dra
+ wer of stubs\, a playlist. The wallet turns each show into a card with
+  the artist\, venue\, date and your own memory. Tell us about yours in
+  the comments. Add your first concert.
+END:VEVENT
+BEGIN:VEVENT
+UID:w02-linkedin@same-set
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+SUMMARY:LinkedIn: The concert wallet\, explained
+DESCRIPTION:The concert wallet\, explained.\n\nScreenshots\, a drawer 
+ of stubs\, a playlist. The wallet turns each show into a card with the
+  artist\, venue\, date and your own memory.\n\nIf you work with artist
+ s\, venues or promoters\, we would like to hear from you. Add your fir
+ st concert.
+END:VEVENT
+BEGIN:VEVENT
+UID:w02-youtube@same-set
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+SUMMARY:YouTube: The concert wallet\, explained
+DESCRIPTION:The concert wallet\, explained | Same Set\n\nWhere do your
+  concerts live right now? Screenshots\, a drawer of stubs\, a playlist
+ . The wallet turns each show into a card with the artist\, venue\, dat
+ e and your own memory.\n\nAdd your first concert: link below.
+END:VEVENT
+BEGIN:VEVENT
+UID:w02-pinterest@same-set
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+SUMMARY:Pinterest: The concert wallet\, explained
+DESCRIPTION:The concert wallet\, explained. Screenshots\, a drawer of 
+ stubs\, a playlist. The wallet turns each show into a card with the ar
+ tist\, venue\, date and your own memory.
+END:VEVENT
+BEGIN:VEVENT
+UID:w02-email@same-set
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+SUMMARY:Email: The concert wallet\, explained
+DESCRIPTION:Subject: The concert wallet\, explained\nPreview: Where do
+  your concerts live right now?\n\nScreenshots\, a drawer of stubs\, a 
+ playlist. The wallet turns each show into a card with the artist\, ven
+ ue\, date and your own memory.\n\n[Add your first concert]
+END:VEVENT
+BEGIN:VEVENT
+UID:w03-blog@same-set
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+SUMMARY:Blog: How a digital autograph works
+DESCRIPTION:How a digital autograph works\n\nSigned for you. Provably.
+  The artist draws it\, the record is sealed with a cryptographic signa
+ ture\, and anyone can check it from a QR code.\n\nSee how verification
+  works.
+END:VEVENT
+BEGIN:VEVENT
+UID:w03-tiktok@same-set
+DTSTAMP:20270116T000000Z
+DTSTART;VALUE=DATE:20270116
+SUMMARY:TikTok: How a digital autograph works
+DESCRIPTION:Signed for you. Provably. See how verification works at th
+ e link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w03-instagram@same-set
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+SUMMARY:Instagram: How a digital autograph works
+DESCRIPTION:Signed for you. Provably.\n\nThe artist draws it\, the rec
+ ord is sealed with a cryptographic signature\, and anyone can check it
+  from a QR code.\n\nSee how verification works: link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w03-x@same-set
+DTSTAMP:20270117T000000Z
+DTSTART;VALUE=DATE:20270117
+SUMMARY:X: How a digital autograph works
+DESCRIPTION:Signed for you. Provably.\n\nSee how verification works:
+END:VEVENT
+BEGIN:VEVENT
+UID:w03-facebook@same-set
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+SUMMARY:Facebook: How a digital autograph works
+DESCRIPTION:Signed for you. Provably. The artist draws it\, the record
+  is sealed with a cryptographic signature\, and anyone can check it fr
+ om a QR code. Tell us about yours in the comments. See how verificatio
+ n works.
+END:VEVENT
+BEGIN:VEVENT
+UID:w03-linkedin@same-set
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+SUMMARY:LinkedIn: How a digital autograph works
+DESCRIPTION:How a digital autograph works.\n\nThe artist draws it\, th
+ e record is sealed with a cryptographic signature\, and anyone can che
+ ck it from a QR code.\n\nIf you work with artists\, venues or promoter
+ s\, we would like to hear from you. See how verification works.
+END:VEVENT
+BEGIN:VEVENT
+UID:w03-youtube@same-set
+DTSTAMP:20270119T000000Z
+DTSTART;VALUE=DATE:20270119
+SUMMARY:YouTube: How a digital autograph works
+DESCRIPTION:How a digital autograph works | Same Set\n\nSigned for you
+ . Provably. The artist draws it\, the record is sealed with a cryptogr
+ aphic signature\, and anyone can check it from a QR code.\n\nSee how v
+ erification works: link below.
+END:VEVENT
+BEGIN:VEVENT
+UID:w03-pinterest@same-set
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+SUMMARY:Pinterest: How a digital autograph works
+DESCRIPTION:How a digital autograph works. The artist draws it\, the r
+ ecord is sealed with a cryptographic signature\, and anyone can check 
+ it from a QR code.
+END:VEVENT
+BEGIN:VEVENT
+UID:w03-email@same-set
+DTSTAMP:20270121T000000Z
+DTSTART;VALUE=DATE:20270121
+SUMMARY:Email: How a digital autograph works
+DESCRIPTION:Subject: How a digital autograph works\nPreview: Signed fo
+ r you. Provably.\n\nThe artist draws it\, the record is sealed with a 
+ cryptographic signature\, and anyone can check it from a QR code.\n\n[
+ See how verification works]
+END:VEVENT
+BEGIN:VEVENT
+UID:w04-blog@same-set
+DTSTAMP:20270122T000000Z
+DTSTART;VALUE=DATE:20270122
+SUMMARY:Blog: Four kinds of autograph record
+DESCRIPTION:Four kinds of autograph record\n\nNot every autograph is t
+ he same\, and we say so. Artist-authenticated\, representative-issued\
+ , fan-uploaded and unverified are always labelled differently.\n\nRead
+  the authenticity guide.
+END:VEVENT
+BEGIN:VEVENT
+UID:w04-tiktok@same-set
+DTSTAMP:20270123T000000Z
+DTSTART;VALUE=DATE:20270123
+SUMMARY:TikTok: Four kinds of autograph record
+DESCRIPTION:Not every autograph is the same\, and we say so. Read the 
+ authenticity guide at the link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w04-instagram@same-set
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+SUMMARY:Instagram: Four kinds of autograph record
+DESCRIPTION:Not every autograph is the same\, and we say so.\n\nArtist
+ -authenticated\, representative-issued\, fan-uploaded and unverified a
+ re always labelled differently.\n\nRead the authenticity guide: link i
+ n bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w04-x@same-set
+DTSTAMP:20270124T000000Z
+DTSTART;VALUE=DATE:20270124
+SUMMARY:X: Four kinds of autograph record
+DESCRIPTION:Not every autograph is the same\, and we say so.\n\nRead t
+ he authenticity guide:
+END:VEVENT
+BEGIN:VEVENT
+UID:w04-facebook@same-set
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+SUMMARY:Facebook: Four kinds of autograph record
+DESCRIPTION:Not every autograph is the same\, and we say so. Artist-au
+ thenticated\, representative-issued\, fan-uploaded and unverified are 
+ always labelled differently. Tell us about yours in the comments. Read
+  the authenticity guide.
+END:VEVENT
+BEGIN:VEVENT
+UID:w04-linkedin@same-set
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+SUMMARY:LinkedIn: Four kinds of autograph record
+DESCRIPTION:Four kinds of autograph record.\n\nArtist-authenticated\, 
+ representative-issued\, fan-uploaded and unverified are always labelle
+ d differently.\n\nIf you work with artists\, venues or promoters\, we 
+ would like to hear from you. Read the authenticity guide.
+END:VEVENT
+BEGIN:VEVENT
+UID:w04-youtube@same-set
+DTSTAMP:20270126T000000Z
+DTSTART;VALUE=DATE:20270126
+SUMMARY:YouTube: Four kinds of autograph record
+DESCRIPTION:Four kinds of autograph record | Same Set\n\nNot every aut
+ ograph is the same\, and we say so. Artist-authenticated\, representat
+ ive-issued\, fan-uploaded and unverified are always labelled different
+ ly.\n\nRead the authenticity guide: link below.
+END:VEVENT
+BEGIN:VEVENT
+UID:w04-pinterest@same-set
+DTSTAMP:20270127T000000Z
+DTSTART;VALUE=DATE:20270127
+SUMMARY:Pinterest: Four kinds of autograph record
+DESCRIPTION:Four kinds of autograph record. Artist-authenticated\, rep
+ resentative-issued\, fan-uploaded and unverified are always labelled d
+ ifferently.
+END:VEVENT
+BEGIN:VEVENT
+UID:w04-email@same-set
+DTSTAMP:20270128T000000Z
+DTSTART;VALUE=DATE:20270128
+SUMMARY:Email: Four kinds of autograph record
+DESCRIPTION:Subject: Four kinds of autograph record\nPreview: Not ever
+ y autograph is the same\, and we say so.\n\nArtist-authenticated\, rep
+ resentative-issued\, fan-uploaded and unverified are always labelled d
+ ifferently.\n\n[Read the authenticity guide]
+END:VEVENT
+BEGIN:VEVENT
+UID:w05-blog@same-set
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+SUMMARY:Blog: Why we are building for music
+DESCRIPTION:Why we are building for music\n\nThe best seat is next to 
+ someone who knows every word. A founder note on why fans and artists d
+ eserve something calmer than another feed.\n\nRead the story.
+END:VEVENT
+BEGIN:VEVENT
+UID:w05-tiktok@same-set
+DTSTAMP:20270130T000000Z
+DTSTART;VALUE=DATE:20270130
+SUMMARY:TikTok: Why we are building for music
+DESCRIPTION:The best seat is next to someone who knows every word. Rea
+ d the story at the link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w05-instagram@same-set
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:Instagram: Why we are building for music
+DESCRIPTION:The best seat is next to someone who knows every word.\n\n
+ A founder note on why fans and artists deserve something calmer than a
+ nother feed.\n\nRead the story: link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w05-x@same-set
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+SUMMARY:X: Why we are building for music
+DESCRIPTION:The best seat is next to someone who knows every word.\n\n
+ Read the story:
+END:VEVENT
+BEGIN:VEVENT
+UID:w05-facebook@same-set
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+SUMMARY:Facebook: Why we are building for music
+DESCRIPTION:The best seat is next to someone who knows every word. A f
+ ounder note on why fans and artists deserve something calmer than anot
+ her feed. Tell us about yours in the comments. Read the story.
+END:VEVENT
+BEGIN:VEVENT
+UID:w05-linkedin@same-set
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+SUMMARY:LinkedIn: Why we are building for music
+DESCRIPTION:Why we are building for music.\n\nA founder note on why fa
+ ns and artists deserve something calmer than another feed.\n\nIf you w
+ ork with artists\, venues or promoters\, we would like to hear from yo
+ u. Read the story.
+END:VEVENT
+BEGIN:VEVENT
+UID:w05-youtube@same-set
+DTSTAMP:20270202T000000Z
+DTSTART;VALUE=DATE:20270202
+SUMMARY:YouTube: Why we are building for music
+DESCRIPTION:Why we are building for music | Same Set\n\nThe best seat 
+ is next to someone who knows every word. A founder note on why fans an
+ d artists deserve something calmer than another feed.\n\nRead the stor
+ y: link below.
+END:VEVENT
+BEGIN:VEVENT
+UID:w05-pinterest@same-set
+DTSTAMP:20270203T000000Z
+DTSTART;VALUE=DATE:20270203
+SUMMARY:Pinterest: Why we are building for music
+DESCRIPTION:Why we are building for music. A founder note on why fans 
+ and artists deserve something calmer than another feed.
+END:VEVENT
+BEGIN:VEVENT
+UID:w05-email@same-set
+DTSTAMP:20270204T000000Z
+DTSTART;VALUE=DATE:20270204
+SUMMARY:Email: Why we are building for music
+DESCRIPTION:Subject: Why we are building for music\nPreview: The best 
+ seat is next to someone who knows every word.\n\nA founder note on why
+  fans and artists deserve something calmer than another feed.\n\n[Read
+  the story]
+END:VEVENT
+BEGIN:VEVENT
+UID:w06-blog@same-set
+DTSTAMP:20270205T000000Z
+DTSTART;VALUE=DATE:20270205
+SUMMARY:Blog: Meet your music twin
+DESCRIPTION:Meet your music twin\n\nSomeone has your exact top five. M
+ atching compares only what you choose to share and always shows why yo
+ u matched.\n\nTurn on matching.
+END:VEVENT
+BEGIN:VEVENT
+UID:w06-tiktok@same-set
+DTSTAMP:20270206T000000Z
+DTSTART;VALUE=DATE:20270206
+SUMMARY:TikTok: Meet your music twin
+DESCRIPTION:Someone has your exact top five. Turn on matching at the l
+ ink in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w06-instagram@same-set
+DTSTAMP:20270207T000000Z
+DTSTART;VALUE=DATE:20270207
+SUMMARY:Instagram: Meet your music twin
+DESCRIPTION:Someone has your exact top five.\n\nMatching compares only
+  what you choose to share and always shows why you matched.\n\nTurn on
+  matching: link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w06-x@same-set
+DTSTAMP:20270207T000000Z
+DTSTART;VALUE=DATE:20270207
+SUMMARY:X: Meet your music twin
+DESCRIPTION:Someone has your exact top five.\n\nTurn on matching:
+END:VEVENT
+BEGIN:VEVENT
+UID:w06-facebook@same-set
+DTSTAMP:20270208T000000Z
+DTSTART;VALUE=DATE:20270208
+SUMMARY:Facebook: Meet your music twin
+DESCRIPTION:Someone has your exact top five. Matching compares only wh
+ at you choose to share and always shows why you matched. Tell us about
+  yours in the comments. Turn on matching.
+END:VEVENT
+BEGIN:VEVENT
+UID:w06-linkedin@same-set
+DTSTAMP:20270208T000000Z
+DTSTART;VALUE=DATE:20270208
+SUMMARY:LinkedIn: Meet your music twin
+DESCRIPTION:Meet your music twin.\n\nMatching compares only what you c
+ hoose to share and always shows why you matched.\n\nIf you work with a
+ rtists\, venues or promoters\, we would like to hear from you. Turn on
+  matching.
+END:VEVENT
+BEGIN:VEVENT
+UID:w06-youtube@same-set
+DTSTAMP:20270209T000000Z
+DTSTART;VALUE=DATE:20270209
+SUMMARY:YouTube: Meet your music twin
+DESCRIPTION:Meet your music twin | Same Set\n\nSomeone has your exact 
+ top five. Matching compares only what you choose to share and always s
+ hows why you matched.\n\nTurn on matching: link below.
+END:VEVENT
+BEGIN:VEVENT
+UID:w06-pinterest@same-set
+DTSTAMP:20270210T000000Z
+DTSTART;VALUE=DATE:20270210
+SUMMARY:Pinterest: Meet your music twin
+DESCRIPTION:Meet your music twin. Matching compares only what you choo
+ se to share and always shows why you matched.
+END:VEVENT
+BEGIN:VEVENT
+UID:w06-email@same-set
+DTSTAMP:20270211T000000Z
+DTSTART;VALUE=DATE:20270211
+SUMMARY:Email: Meet your music twin
+DESCRIPTION:Subject: Meet your music twin\nPreview: Someone has your e
+ xact top five.\n\nMatching compares only what you choose to share and 
+ always shows why you matched.\n\n[Turn on matching]
+END:VEVENT
+BEGIN:VEVENT
+UID:w07-blog@same-set
+DTSTAMP:20270212T000000Z
+DTSTART;VALUE=DATE:20270212
+SUMMARY:Blog: Shared taste\, shown plainly
+DESCRIPTION:Shared taste\, shown plainly\n\nNo mystery score. You see 
+ the artists\, genres and concerts you have in common\, and nothing you
+  did not both share.\n\nSee your matches.
+END:VEVENT
+BEGIN:VEVENT
+UID:w07-tiktok@same-set
+DTSTAMP:20270213T000000Z
+DTSTART;VALUE=DATE:20270213
+SUMMARY:TikTok: Shared taste\, shown plainly
+DESCRIPTION:No mystery score. See your matches at the link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w07-instagram@same-set
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+SUMMARY:Instagram: Shared taste\, shown plainly
+DESCRIPTION:No mystery score.\n\nYou see the artists\, genres and conc
+ erts you have in common\, and nothing you did not both share.\n\nSee y
+ our matches: link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w07-x@same-set
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+SUMMARY:X: Shared taste\, shown plainly
+DESCRIPTION:No mystery score.\n\nSee your matches:
+END:VEVENT
+BEGIN:VEVENT
+UID:w07-facebook@same-set
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+SUMMARY:Facebook: Shared taste\, shown plainly
+DESCRIPTION:No mystery score. You see the artists\, genres and concert
+ s you have in common\, and nothing you did not both share. Tell us abo
+ ut yours in the comments. See your matches.
+END:VEVENT
+BEGIN:VEVENT
+UID:w07-linkedin@same-set
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+SUMMARY:LinkedIn: Shared taste\, shown plainly
+DESCRIPTION:Shared taste\, shown plainly.\n\nYou see the artists\, gen
+ res and concerts you have in common\, and nothing you did not both sha
+ re.\n\nIf you work with artists\, venues or promoters\, we would like 
+ to hear from you. See your matches.
+END:VEVENT
+BEGIN:VEVENT
+UID:w07-youtube@same-set
+DTSTAMP:20270216T000000Z
+DTSTART;VALUE=DATE:20270216
+SUMMARY:YouTube: Shared taste\, shown plainly
+DESCRIPTION:Shared taste\, shown plainly | Same Set\n\nNo mystery scor
+ e. You see the artists\, genres and concerts you have in common\, and 
+ nothing you did not both share.\n\nSee your matches: link below.
+END:VEVENT
+BEGIN:VEVENT
+UID:w07-pinterest@same-set
+DTSTAMP:20270217T000000Z
+DTSTART;VALUE=DATE:20270217
+SUMMARY:Pinterest: Shared taste\, shown plainly
+DESCRIPTION:Shared taste\, shown plainly. You see the artists\, genres
+  and concerts you have in common\, and nothing you did not both share.
+END:VEVENT
+BEGIN:VEVENT
+UID:w07-email@same-set
+DTSTAMP:20270218T000000Z
+DTSTART;VALUE=DATE:20270218
+SUMMARY:Email: Shared taste\, shown plainly
+DESCRIPTION:Subject: Shared taste\, shown plainly\nPreview: No mystery
+  score.\n\nYou see the artists\, genres and concerts you have in commo
+ n\, and nothing you did not both share.\n\n[See your matches]
+END:VEVENT
+BEGIN:VEVENT
+UID:w08-blog@same-set
+DTSTAMP:20270219T000000Z
+DTSTART;VALUE=DATE:20270219
+SUMMARY:Blog: Does your humour match?
+DESCRIPTION:Does your humour match?\n\nSarcasm people\, find each othe
+ r. Pick the humour you enjoy and meet people who will laugh at the sam
+ e bit between songs.\n\nChoose your humour.
+END:VEVENT
+BEGIN:VEVENT
+UID:w08-tiktok@same-set
+DTSTAMP:20270220T000000Z
+DTSTART;VALUE=DATE:20270220
+SUMMARY:TikTok: Does your humour match?
+DESCRIPTION:Sarcasm people\, find each other. Choose your humour at th
+ e link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w08-instagram@same-set
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+SUMMARY:Instagram: Does your humour match?
+DESCRIPTION:Sarcasm people\, find each other.\n\nPick the humour you e
+ njoy and meet people who will laugh at the same bit between songs.\n\n
+ Choose your humour: link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w08-x@same-set
+DTSTAMP:20270221T000000Z
+DTSTART;VALUE=DATE:20270221
+SUMMARY:X: Does your humour match?
+DESCRIPTION:Sarcasm people\, find each other.\n\nChoose your humour:
+END:VEVENT
+BEGIN:VEVENT
+UID:w08-facebook@same-set
+DTSTAMP:20270222T000000Z
+DTSTART;VALUE=DATE:20270222
+SUMMARY:Facebook: Does your humour match?
+DESCRIPTION:Sarcasm people\, find each other. Pick the humour you enjo
+ y and meet people who will laugh at the same bit between songs. Tell u
+ s about yours in the comments. Choose your humour.
+END:VEVENT
+BEGIN:VEVENT
+UID:w08-linkedin@same-set
+DTSTAMP:20270222T000000Z
+DTSTART;VALUE=DATE:20270222
+SUMMARY:LinkedIn: Does your humour match?
+DESCRIPTION:Does your humour match?.\n\nPick the humour you enjoy and 
+ meet people who will laugh at the same bit between songs.\n\nIf you wo
+ rk with artists\, venues or promoters\, we would like to hear from you
+ . Choose your humour.
+END:VEVENT
+BEGIN:VEVENT
+UID:w08-youtube@same-set
+DTSTAMP:20270223T000000Z
+DTSTART;VALUE=DATE:20270223
+SUMMARY:YouTube: Does your humour match?
+DESCRIPTION:Does your humour match? | Same Set\n\nSarcasm people\, fin
+ d each other. Pick the humour you enjoy and meet people who will laugh
+  at the same bit between songs.\n\nChoose your humour: link below.
+END:VEVENT
+BEGIN:VEVENT
+UID:w08-pinterest@same-set
+DTSTAMP:20270224T000000Z
+DTSTART;VALUE=DATE:20270224
+SUMMARY:Pinterest: Does your humour match?
+DESCRIPTION:Does your humour match?. Pick the humour you enjoy and mee
+ t people who will laugh at the same bit between songs.
+END:VEVENT
+BEGIN:VEVENT
+UID:w08-email@same-set
+DTSTAMP:20270225T000000Z
+DTSTART;VALUE=DATE:20270225
+SUMMARY:Email: Does your humour match?
+DESCRIPTION:Subject: Does your humour match?\nPreview: Sarcasm people\
+ , find each other.\n\nPick the humour you enjoy and meet people who wi
+ ll laugh at the same bit between songs.\n\n[Choose your humour]
+END:VEVENT
+BEGIN:VEVENT
+UID:w09-blog@same-set
+DTSTAMP:20270226T000000Z
+DTSTART;VALUE=DATE:20270226
+SUMMARY:Blog: Concert buddies
+DESCRIPTION:Concert buddies\n\nGoing alone does not have to mean stand
+ ing alone. Find someone going to the same show\, connect first\, and m
+ eet in public. Same Set never shows live location.\n\nFind a concert b
+ uddy.
+END:VEVENT
+BEGIN:VEVENT
+UID:w09-tiktok@same-set
+DTSTAMP:20270227T000000Z
+DTSTART;VALUE=DATE:20270227
+SUMMARY:TikTok: Concert buddies
+DESCRIPTION:Going alone does not have to mean standing alone. Find a c
+ oncert buddy at the link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w09-instagram@same-set
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+SUMMARY:Instagram: Concert buddies
+DESCRIPTION:Going alone does not have to mean standing alone.\n\nFind 
+ someone going to the same show\, connect first\, and meet in public. S
+ ame Set never shows live location.\n\nFind a concert buddy: link in bi
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:w09-x@same-set
+DTSTAMP:20270228T000000Z
+DTSTART;VALUE=DATE:20270228
+SUMMARY:X: Concert buddies
+DESCRIPTION:Going alone does not have to mean standing alone.\n\nFind 
+ a concert buddy:
+END:VEVENT
+BEGIN:VEVENT
+UID:w09-facebook@same-set
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+SUMMARY:Facebook: Concert buddies
+DESCRIPTION:Going alone does not have to mean standing alone. Find som
+ eone going to the same show\, connect first\, and meet in public. Same
+  Set never shows live location. Tell us about yours in the comments. F
+ ind a concert buddy.
+END:VEVENT
+BEGIN:VEVENT
+UID:w09-linkedin@same-set
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+SUMMARY:LinkedIn: Concert buddies
+DESCRIPTION:Concert buddies.\n\nFind someone going to the same show\, 
+ connect first\, and meet in public. Same Set never shows live location
+ .\n\nIf you work with artists\, venues or promoters\, we would like to
+  hear from you. Find a concert buddy.
+END:VEVENT
+BEGIN:VEVENT
+UID:w09-youtube@same-set
+DTSTAMP:20270302T000000Z
+DTSTART;VALUE=DATE:20270302
+SUMMARY:YouTube: Concert buddies
+DESCRIPTION:Concert buddies | Same Set\n\nGoing alone does not have to
+  mean standing alone. Find someone going to the same show\, connect fi
+ rst\, and meet in public. Same Set never shows live location.\n\nFind 
+ a concert buddy: link below.
+END:VEVENT
+BEGIN:VEVENT
+UID:w09-pinterest@same-set
+DTSTAMP:20270303T000000Z
+DTSTART;VALUE=DATE:20270303
+SUMMARY:Pinterest: Concert buddies
+DESCRIPTION:Concert buddies. Find someone going to the same show\, con
+ nect first\, and meet in public. Same Set never shows live location.
+END:VEVENT
+BEGIN:VEVENT
+UID:w09-email@same-set
+DTSTAMP:20270304T000000Z
+DTSTART;VALUE=DATE:20270304
+SUMMARY:Email: Concert buddies
+DESCRIPTION:Subject: Concert buddies\nPreview: Going alone does not ha
+ ve to mean standing alone.\n\nFind someone going to the same show\, co
+ nnect first\, and meet in public. Same Set never shows live location.\
+ n\n[Find a concert buddy]
+END:VEVENT
+BEGIN:VEVENT
+UID:w10-blog@same-set
+DTSTAMP:20270305T000000Z
+DTSTART;VALUE=DATE:20270305
+SUMMARY:Blog: Artists: claim your profile
+DESCRIPTION:Artists: claim your profile\n\nYour fans are already savin
+ g your shows. How verification works\, what evidence we ask for and wh
+ at the studio unlocks.\n\nApply for verification.
+END:VEVENT
+BEGIN:VEVENT
+UID:w10-tiktok@same-set
+DTSTAMP:20270306T000000Z
+DTSTART;VALUE=DATE:20270306
+SUMMARY:TikTok: Artists: claim your profile
+DESCRIPTION:Your fans are already saving your shows. Apply for verific
+ ation at the link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w10-instagram@same-set
+DTSTAMP:20270307T000000Z
+DTSTART;VALUE=DATE:20270307
+SUMMARY:Instagram: Artists: claim your profile
+DESCRIPTION:Your fans are already saving your shows.\n\nHow verificati
+ on works\, what evidence we ask for and what the studio unlocks.\n\nAp
+ ply for verification: link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w10-x@same-set
+DTSTAMP:20270307T000000Z
+DTSTART;VALUE=DATE:20270307
+SUMMARY:X: Artists: claim your profile
+DESCRIPTION:Your fans are already saving your shows.\n\nApply for veri
+ fication:
+END:VEVENT
+BEGIN:VEVENT
+UID:w10-facebook@same-set
+DTSTAMP:20270308T000000Z
+DTSTART;VALUE=DATE:20270308
+SUMMARY:Facebook: Artists: claim your profile
+DESCRIPTION:Your fans are already saving your shows. How verification 
+ works\, what evidence we ask for and what the studio unlocks. Tell us 
+ about yours in the comments. Apply for verification.
+END:VEVENT
+BEGIN:VEVENT
+UID:w10-linkedin@same-set
+DTSTAMP:20270308T000000Z
+DTSTART;VALUE=DATE:20270308
+SUMMARY:LinkedIn: Artists: claim your profile
+DESCRIPTION:Artists: claim your profile.\n\nHow verification works\, w
+ hat evidence we ask for and what the studio unlocks.\n\nIf you work wi
+ th artists\, venues or promoters\, we would like to hear from you. App
+ ly for verification.
+END:VEVENT
+BEGIN:VEVENT
+UID:w10-youtube@same-set
+DTSTAMP:20270309T000000Z
+DTSTART;VALUE=DATE:20270309
+SUMMARY:YouTube: Artists: claim your profile
+DESCRIPTION:Artists: claim your profile | Same Set\n\nYour fans are al
+ ready saving your shows. How verification works\, what evidence we ask
+  for and what the studio unlocks.\n\nApply for verification: link belo
+ w.
+END:VEVENT
+BEGIN:VEVENT
+UID:w10-pinterest@same-set
+DTSTAMP:20270310T000000Z
+DTSTART;VALUE=DATE:20270310
+SUMMARY:Pinterest: Artists: claim your profile
+DESCRIPTION:Artists: claim your profile. How verification works\, what
+  evidence we ask for and what the studio unlocks.
+END:VEVENT
+BEGIN:VEVENT
+UID:w10-email@same-set
+DTSTAMP:20270311T000000Z
+DTSTART;VALUE=DATE:20270311
+SUMMARY:Email: Artists: claim your profile
+DESCRIPTION:Subject: Artists: claim your profile\nPreview: Your fans a
+ re already saving your shows.\n\nHow verification works\, what evidenc
+ e we ask for and what the studio unlocks.\n\n[Apply for verification]
+END:VEVENT
+BEGIN:VEVENT
+UID:w11-blog@same-set
+DTSTAMP:20270312T000000Z
+DTSTART;VALUE=DATE:20270312
+SUMMARY:Blog: Inside the Autograph Studio
+DESCRIPTION:Inside the Autograph Studio\n\nSign a hundred without a hu
+ ndred pens. Editions\, limits\, a rotating QR at the table and a queue
+  you control.\n\nSee the studio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w11-tiktok@same-set
+DTSTAMP:20270313T000000Z
+DTSTART;VALUE=DATE:20270313
+SUMMARY:TikTok: Inside the Autograph Studio
+DESCRIPTION:Sign a hundred without a hundred pens. See the studio at t
+ he link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w11-instagram@same-set
+DTSTAMP:20270314T000000Z
+DTSTART;VALUE=DATE:20270314
+SUMMARY:Instagram: Inside the Autograph Studio
+DESCRIPTION:Sign a hundred without a hundred pens.\n\nEditions\, limit
+ s\, a rotating QR at the table and a queue you control.\n\nSee the stu
+ dio: link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w11-x@same-set
+DTSTAMP:20270314T000000Z
+DTSTART;VALUE=DATE:20270314
+SUMMARY:X: Inside the Autograph Studio
+DESCRIPTION:Sign a hundred without a hundred pens.\n\nSee the studio:
+END:VEVENT
+BEGIN:VEVENT
+UID:w11-facebook@same-set
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+SUMMARY:Facebook: Inside the Autograph Studio
+DESCRIPTION:Sign a hundred without a hundred pens. Editions\, limits\,
+  a rotating QR at the table and a queue you control. Tell us about you
+ rs in the comments. See the studio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w11-linkedin@same-set
+DTSTAMP:20270315T000000Z
+DTSTART;VALUE=DATE:20270315
+SUMMARY:LinkedIn: Inside the Autograph Studio
+DESCRIPTION:Inside the Autograph Studio.\n\nEditions\, limits\, a rota
+ ting QR at the table and a queue you control.\n\nIf you work with arti
+ sts\, venues or promoters\, we would like to hear from you. See the st
+ udio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w11-youtube@same-set
+DTSTAMP:20270316T000000Z
+DTSTART;VALUE=DATE:20270316
+SUMMARY:YouTube: Inside the Autograph Studio
+DESCRIPTION:Inside the Autograph Studio | Same Set\n\nSign a hundred w
+ ithout a hundred pens. Editions\, limits\, a rotating QR at the table 
+ and a queue you control.\n\nSee the studio: link below.
+END:VEVENT
+BEGIN:VEVENT
+UID:w11-pinterest@same-set
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+SUMMARY:Pinterest: Inside the Autograph Studio
+DESCRIPTION:Inside the Autograph Studio. Editions\, limits\, a rotatin
+ g QR at the table and a queue you control.
+END:VEVENT
+BEGIN:VEVENT
+UID:w11-email@same-set
+DTSTAMP:20270318T000000Z
+DTSTART;VALUE=DATE:20270318
+SUMMARY:Email: Inside the Autograph Studio
+DESCRIPTION:Subject: Inside the Autograph Studio\nPreview: Sign a hund
+ red without a hundred pens.\n\nEditions\, limits\, a rotating QR at th
+ e table and a queue you control.\n\n[See the studio]
+END:VEVENT
+BEGIN:VEVENT
+UID:w12-blog@same-set
+DTSTAMP:20270319T000000Z
+DTSTART;VALUE=DATE:20270319
+SUMMARY:Blog: Artist conversation: after the show
+DESCRIPTION:Artist conversation: after the show\n\nWhat do you remembe
+ r from the stage? An interview format with a verified partner artist. 
+ Publish only once the artist has approved the final cut.\n\nListen to 
+ the conversation.
+END:VEVENT
+BEGIN:VEVENT
+UID:w12-tiktok@same-set
+DTSTAMP:20270320T000000Z
+DTSTART;VALUE=DATE:20270320
+SUMMARY:TikTok: Artist conversation: after the show
+DESCRIPTION:What do you remember from the stage? Listen to the convers
+ ation at the link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w12-instagram@same-set
+DTSTAMP:20270321T000000Z
+DTSTART;VALUE=DATE:20270321
+SUMMARY:Instagram: Artist conversation: after the show
+DESCRIPTION:What do you remember from the stage?\n\nAn interview forma
+ t with a verified partner artist. Publish only once the artist has app
+ roved the final cut.\n\nListen to the conversation: link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w12-x@same-set
+DTSTAMP:20270321T000000Z
+DTSTART;VALUE=DATE:20270321
+SUMMARY:X: Artist conversation: after the show
+DESCRIPTION:What do you remember from the stage?\n\nListen to the conv
+ ersation:
+END:VEVENT
+BEGIN:VEVENT
+UID:w12-facebook@same-set
+DTSTAMP:20270322T000000Z
+DTSTART;VALUE=DATE:20270322
+SUMMARY:Facebook: Artist conversation: after the show
+DESCRIPTION:What do you remember from the stage? An interview format w
+ ith a verified partner artist. Publish only once the artist has approv
+ ed the final cut. Tell us about yours in the comments. Listen to the c
+ onversation.
+END:VEVENT
+BEGIN:VEVENT
+UID:w12-linkedin@same-set
+DTSTAMP:20270322T000000Z
+DTSTART;VALUE=DATE:20270322
+SUMMARY:LinkedIn: Artist conversation: after the show
+DESCRIPTION:Artist conversation: after the show.\n\nAn interview forma
+ t with a verified partner artist. Publish only once the artist has app
+ roved the final cut.\n\nIf you work with artists\, venues or promoters
+ \, we would like to hear from you. Listen to the conversation.
+END:VEVENT
+BEGIN:VEVENT
+UID:w12-youtube@same-set
+DTSTAMP:20270323T000000Z
+DTSTART;VALUE=DATE:20270323
+SUMMARY:YouTube: Artist conversation: after the show
+DESCRIPTION:Artist conversation: after the show | Same Set\n\nWhat do 
+ you remember from the stage? An interview format with a verified partn
+ er artist. Publish only once the artist has approved the final cut.\n\
+ nListen to the conversation: link below.
+END:VEVENT
+BEGIN:VEVENT
+UID:w12-pinterest@same-set
+DTSTAMP:20270324T000000Z
+DTSTART;VALUE=DATE:20270324
+SUMMARY:Pinterest: Artist conversation: after the show
+DESCRIPTION:Artist conversation: after the show. An interview format w
+ ith a verified partner artist. Publish only once the artist has approv
+ ed the final cut.
+END:VEVENT
+BEGIN:VEVENT
+UID:w12-email@same-set
+DTSTAMP:20270325T000000Z
+DTSTART;VALUE=DATE:20270325
+SUMMARY:Email: Artist conversation: after the show
+DESCRIPTION:Subject: Artist conversation: after the show\nPreview: Wha
+ t do you remember from the stage?\n\nAn interview format with a verifi
+ ed partner artist. Publish only once the artist has approved the final
+  cut.\n\n[Listen to the conversation]
+END:VEVENT
+BEGIN:VEVENT
+UID:w13-blog@same-set
+DTSTAMP:20270326T000000Z
+DTSTART;VALUE=DATE:20270326
+SUMMARY:Blog: For promoters and venues
+DESCRIPTION:For promoters and venues\n\nGive the night a second life. 
+ What a partner event looks like\, from verified listing to memories af
+ ter the encore.\n\nTalk to partnerships.
+END:VEVENT
+BEGIN:VEVENT
+UID:w13-tiktok@same-set
+DTSTAMP:20270327T000000Z
+DTSTART;VALUE=DATE:20270327
+SUMMARY:TikTok: For promoters and venues
+DESCRIPTION:Give the night a second life. Talk to partnerships at the 
+ link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w13-instagram@same-set
+DTSTAMP:20270328T000000Z
+DTSTART;VALUE=DATE:20270328
+SUMMARY:Instagram: For promoters and venues
+DESCRIPTION:Give the night a second life.\n\nWhat a partner event look
+ s like\, from verified listing to memories after the encore.\n\nTalk t
+ o partnerships: link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w13-x@same-set
+DTSTAMP:20270328T000000Z
+DTSTART;VALUE=DATE:20270328
+SUMMARY:X: For promoters and venues
+DESCRIPTION:Give the night a second life.\n\nTalk to partnerships:
+END:VEVENT
+BEGIN:VEVENT
+UID:w13-facebook@same-set
+DTSTAMP:20270329T000000Z
+DTSTART;VALUE=DATE:20270329
+SUMMARY:Facebook: For promoters and venues
+DESCRIPTION:Give the night a second life. What a partner event looks l
+ ike\, from verified listing to memories after the encore. Tell us abou
+ t yours in the comments. Talk to partnerships.
+END:VEVENT
+BEGIN:VEVENT
+UID:w13-linkedin@same-set
+DTSTAMP:20270329T000000Z
+DTSTART;VALUE=DATE:20270329
+SUMMARY:LinkedIn: For promoters and venues
+DESCRIPTION:For promoters and venues.\n\nWhat a partner event looks li
+ ke\, from verified listing to memories after the encore.\n\nIf you wor
+ k with artists\, venues or promoters\, we would like to hear from you.
+  Talk to partnerships.
+END:VEVENT
+BEGIN:VEVENT
+UID:w13-youtube@same-set
+DTSTAMP:20270330T000000Z
+DTSTART;VALUE=DATE:20270330
+SUMMARY:YouTube: For promoters and venues
+DESCRIPTION:For promoters and venues | Same Set\n\nGive the night a se
+ cond life. What a partner event looks like\, from verified listing to 
+ memories after the encore.\n\nTalk to partnerships: link below.
+END:VEVENT
+BEGIN:VEVENT
+UID:w13-pinterest@same-set
+DTSTAMP:20270331T000000Z
+DTSTART;VALUE=DATE:20270331
+SUMMARY:Pinterest: For promoters and venues
+DESCRIPTION:For promoters and venues. What a partner event looks like\
+ , from verified listing to memories after the encore.
+END:VEVENT
+BEGIN:VEVENT
+UID:w13-email@same-set
+DTSTAMP:20270401T000000Z
+DTSTART;VALUE=DATE:20270401
+SUMMARY:Email: For promoters and venues
+DESCRIPTION:Subject: For promoters and venues\nPreview: Give the night
+  a second life.\n\nWhat a partner event looks like\, from verified lis
+ ting to memories after the encore.\n\n[Talk to partnerships]
+END:VEVENT
+BEGIN:VEVENT
+UID:w14-blog@same-set
+DTSTAMP:20270402T000000Z
+DTSTART;VALUE=DATE:20270402
+SUMMARY:Blog: Build your wallet back in time
+DESCRIPTION:Build your wallet back in time\n\nWhat was your first conc
+ ert? Add old shows from memory. They are marked as self-reported\, and
+  they still count as yours.\n\nAdd your first ever show.
+END:VEVENT
+BEGIN:VEVENT
+UID:w14-tiktok@same-set
+DTSTAMP:20270403T000000Z
+DTSTART;VALUE=DATE:20270403
+SUMMARY:TikTok: Build your wallet back in time
+DESCRIPTION:What was your first concert? Add your first ever show at t
+ he link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w14-instagram@same-set
+DTSTAMP:20270404T000000Z
+DTSTART;VALUE=DATE:20270404
+SUMMARY:Instagram: Build your wallet back in time
+DESCRIPTION:What was your first concert?\n\nAdd old shows from memory.
+  They are marked as self-reported\, and they still count as yours.\n\n
+ Add your first ever show: link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w14-x@same-set
+DTSTAMP:20270404T000000Z
+DTSTART;VALUE=DATE:20270404
+SUMMARY:X: Build your wallet back in time
+DESCRIPTION:What was your first concert?\n\nAdd your first ever show:
+END:VEVENT
+BEGIN:VEVENT
+UID:w14-facebook@same-set
+DTSTAMP:20270405T000000Z
+DTSTART;VALUE=DATE:20270405
+SUMMARY:Facebook: Build your wallet back in time
+DESCRIPTION:What was your first concert? Add old shows from memory. Th
+ ey are marked as self-reported\, and they still count as yours. Tell u
+ s about yours in the comments. Add your first ever show.
+END:VEVENT
+BEGIN:VEVENT
+UID:w14-linkedin@same-set
+DTSTAMP:20270405T000000Z
+DTSTART;VALUE=DATE:20270405
+SUMMARY:LinkedIn: Build your wallet back in time
+DESCRIPTION:Build your wallet back in time.\n\nAdd old shows from memo
+ ry. They are marked as self-reported\, and they still count as yours.\
+ n\nIf you work with artists\, venues or promoters\, we would like to h
+ ear from you. Add your first ever show.
+END:VEVENT
+BEGIN:VEVENT
+UID:w14-youtube@same-set
+DTSTAMP:20270406T000000Z
+DTSTART;VALUE=DATE:20270406
+SUMMARY:YouTube: Build your wallet back in time
+DESCRIPTION:Build your wallet back in time | Same Set\n\nWhat was your
+  first concert? Add old shows from memory. They are marked as self-rep
+ orted\, and they still count as yours.\n\nAdd your first ever show: li
+ nk below.
+END:VEVENT
+BEGIN:VEVENT
+UID:w14-pinterest@same-set
+DTSTAMP:20270407T000000Z
+DTSTART;VALUE=DATE:20270407
+SUMMARY:Pinterest: Build your wallet back in time
+DESCRIPTION:Build your wallet back in time. Add old shows from memory.
+  They are marked as self-reported\, and they still count as yours.
+END:VEVENT
+BEGIN:VEVENT
+UID:w14-email@same-set
+DTSTAMP:20270408T000000Z
+DTSTART;VALUE=DATE:20270408
+SUMMARY:Email: Build your wallet back in time
+DESCRIPTION:Subject: Build your wallet back in time\nPreview: What was
+  your first concert?\n\nAdd old shows from memory. They are marked as 
+ self-reported\, and they still count as yours.\n\n[Add your first ever
+  show]
+END:VEVENT
+BEGIN:VEVENT
+UID:w15-blog@same-set
+DTSTAMP:20270409T000000Z
+DTSTART;VALUE=DATE:20270409
+SUMMARY:Blog: The story behind a card
+DESCRIPTION:The story behind a card\n\nOne card\, one night. A member 
+ tells the story behind a favourite card\, shared with their written pe
+ rmission.\n\nShare your card.
+END:VEVENT
+BEGIN:VEVENT
+UID:w15-tiktok@same-set
+DTSTAMP:20270410T000000Z
+DTSTART;VALUE=DATE:20270410
+SUMMARY:TikTok: The story behind a card
+DESCRIPTION:One card\, one night. Share your card at the link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w15-instagram@same-set
+DTSTAMP:20270411T000000Z
+DTSTART;VALUE=DATE:20270411
+SUMMARY:Instagram: The story behind a card
+DESCRIPTION:One card\, one night.\n\nA member tells the story behind a
+  favourite card\, shared with their written permission.\n\nShare your 
+ card: link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w15-x@same-set
+DTSTAMP:20270411T000000Z
+DTSTART;VALUE=DATE:20270411
+SUMMARY:X: The story behind a card
+DESCRIPTION:One card\, one night.\n\nShare your card:
+END:VEVENT
+BEGIN:VEVENT
+UID:w15-facebook@same-set
+DTSTAMP:20270412T000000Z
+DTSTART;VALUE=DATE:20270412
+SUMMARY:Facebook: The story behind a card
+DESCRIPTION:One card\, one night. A member tells the story behind a fa
+ vourite card\, shared with their written permission. Tell us about you
+ rs in the comments. Share your card.
+END:VEVENT
+BEGIN:VEVENT
+UID:w15-linkedin@same-set
+DTSTAMP:20270412T000000Z
+DTSTART;VALUE=DATE:20270412
+SUMMARY:LinkedIn: The story behind a card
+DESCRIPTION:The story behind a card.\n\nA member tells the story behin
+ d a favourite card\, shared with their written permission.\n\nIf you w
+ ork with artists\, venues or promoters\, we would like to hear from yo
+ u. Share your card.
+END:VEVENT
+BEGIN:VEVENT
+UID:w15-youtube@same-set
+DTSTAMP:20270413T000000Z
+DTSTART;VALUE=DATE:20270413
+SUMMARY:YouTube: The story behind a card
+DESCRIPTION:The story behind a card | Same Set\n\nOne card\, one night
+ . A member tells the story behind a favourite card\, shared with their
+  written permission.\n\nShare your card: link below.
+END:VEVENT
+BEGIN:VEVENT
+UID:w15-pinterest@same-set
+DTSTAMP:20270414T000000Z
+DTSTART;VALUE=DATE:20270414
+SUMMARY:Pinterest: The story behind a card
+DESCRIPTION:The story behind a card. A member tells the story behind a
+  favourite card\, shared with their written permission.
+END:VEVENT
+BEGIN:VEVENT
+UID:w15-email@same-set
+DTSTAMP:20270415T000000Z
+DTSTART;VALUE=DATE:20270415
+SUMMARY:Email: The story behind a card
+DESCRIPTION:Subject: The story behind a card\nPreview: One card\, one 
+ night.\n\nA member tells the story behind a favourite card\, shared wi
+ th their written permission.\n\n[Share your card]
+END:VEVENT
+BEGIN:VEVENT
+UID:w16-blog@same-set
+DTSTAMP:20270416T000000Z
+DTSTART;VALUE=DATE:20270416
+SUMMARY:Blog: Photographing a concert kindly
+DESCRIPTION:Photographing a concert kindly\n\nThree photos\, then put 
+ it away. Practical tips for a better picture and a better view for who
+ ever is behind you.\n\nAdd photos to a memory.
+END:VEVENT
+BEGIN:VEVENT
+UID:w16-tiktok@same-set
+DTSTAMP:20270417T000000Z
+DTSTART;VALUE=DATE:20270417
+SUMMARY:TikTok: Photographing a concert kindly
+DESCRIPTION:Three photos\, then put it away. Add photos to a memory at
+  the link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w16-instagram@same-set
+DTSTAMP:20270418T000000Z
+DTSTART;VALUE=DATE:20270418
+SUMMARY:Instagram: Photographing a concert kindly
+DESCRIPTION:Three photos\, then put it away.\n\nPractical tips for a b
+ etter picture and a better view for whoever is behind you.\n\nAdd phot
+ os to a memory: link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w16-x@same-set
+DTSTAMP:20270418T000000Z
+DTSTART;VALUE=DATE:20270418
+SUMMARY:X: Photographing a concert kindly
+DESCRIPTION:Three photos\, then put it away.\n\nAdd photos to a memory
+ :
+END:VEVENT
+BEGIN:VEVENT
+UID:w16-facebook@same-set
+DTSTAMP:20270419T000000Z
+DTSTART;VALUE=DATE:20270419
+SUMMARY:Facebook: Photographing a concert kindly
+DESCRIPTION:Three photos\, then put it away. Practical tips for a bett
+ er picture and a better view for whoever is behind you. Tell us about 
+ yours in the comments. Add photos to a memory.
+END:VEVENT
+BEGIN:VEVENT
+UID:w16-linkedin@same-set
+DTSTAMP:20270419T000000Z
+DTSTART;VALUE=DATE:20270419
+SUMMARY:LinkedIn: Photographing a concert kindly
+DESCRIPTION:Photographing a concert kindly.\n\nPractical tips for a be
+ tter picture and a better view for whoever is behind you.\n\nIf you wo
+ rk with artists\, venues or promoters\, we would like to hear from you
+ . Add photos to a memory.
+END:VEVENT
+BEGIN:VEVENT
+UID:w16-youtube@same-set
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+SUMMARY:YouTube: Photographing a concert kindly
+DESCRIPTION:Photographing a concert kindly | Same Set\n\nThree photos\
+ , then put it away. Practical tips for a better picture and a better v
+ iew for whoever is behind you.\n\nAdd photos to a memory: link below.
+END:VEVENT
+BEGIN:VEVENT
+UID:w16-pinterest@same-set
+DTSTAMP:20270421T000000Z
+DTSTART;VALUE=DATE:20270421
+SUMMARY:Pinterest: Photographing a concert kindly
+DESCRIPTION:Photographing a concert kindly. Practical tips for a bette
+ r picture and a better view for whoever is behind you.
+END:VEVENT
+BEGIN:VEVENT
+UID:w16-email@same-set
+DTSTAMP:20270422T000000Z
+DTSTART;VALUE=DATE:20270422
+SUMMARY:Email: Photographing a concert kindly
+DESCRIPTION:Subject: Photographing a concert kindly\nPreview: Three ph
+ otos\, then put it away.\n\nPractical tips for a better picture and a 
+ better view for whoever is behind you.\n\n[Add photos to a memory]
+END:VEVENT
+BEGIN:VEVENT
+UID:w17-blog@same-set
+DTSTAMP:20270423T000000Z
+DTSTART;VALUE=DATE:20270423
+SUMMARY:Blog: Artist milestones
+DESCRIPTION:Artist milestones\n\nA tour is a lot of nights. How an art
+ ist can mark a milestone with a limited edition for the fans who were 
+ there.\n\nPlan an edition.
+END:VEVENT
+BEGIN:VEVENT
+UID:w17-tiktok@same-set
+DTSTAMP:20270424T000000Z
+DTSTART;VALUE=DATE:20270424
+SUMMARY:TikTok: Artist milestones
+DESCRIPTION:A tour is a lot of nights. Plan an edition at the link in 
+ bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w17-instagram@same-set
+DTSTAMP:20270425T000000Z
+DTSTART;VALUE=DATE:20270425
+SUMMARY:Instagram: Artist milestones
+DESCRIPTION:A tour is a lot of nights.\n\nHow an artist can mark a mil
+ estone with a limited edition for the fans who were there.\n\nPlan an 
+ edition: link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w17-x@same-set
+DTSTAMP:20270425T000000Z
+DTSTART;VALUE=DATE:20270425
+SUMMARY:X: Artist milestones
+DESCRIPTION:A tour is a lot of nights.\n\nPlan an edition:
+END:VEVENT
+BEGIN:VEVENT
+UID:w17-facebook@same-set
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+SUMMARY:Facebook: Artist milestones
+DESCRIPTION:A tour is a lot of nights. How an artist can mark a milest
+ one with a limited edition for the fans who were there. Tell us about 
+ yours in the comments. Plan an edition.
+END:VEVENT
+BEGIN:VEVENT
+UID:w17-linkedin@same-set
+DTSTAMP:20270426T000000Z
+DTSTART;VALUE=DATE:20270426
+SUMMARY:LinkedIn: Artist milestones
+DESCRIPTION:Artist milestones.\n\nHow an artist can mark a milestone w
+ ith a limited edition for the fans who were there.\n\nIf you work with
+  artists\, venues or promoters\, we would like to hear from you. Plan 
+ an edition.
+END:VEVENT
+BEGIN:VEVENT
+UID:w17-youtube@same-set
+DTSTAMP:20270427T000000Z
+DTSTART;VALUE=DATE:20270427
+SUMMARY:YouTube: Artist milestones
+DESCRIPTION:Artist milestones | Same Set\n\nA tour is a lot of nights.
+  How an artist can mark a milestone with a limited edition for the fan
+ s who were there.\n\nPlan an edition: link below.
+END:VEVENT
+BEGIN:VEVENT
+UID:w17-pinterest@same-set
+DTSTAMP:20270428T000000Z
+DTSTART;VALUE=DATE:20270428
+SUMMARY:Pinterest: Artist milestones
+DESCRIPTION:Artist milestones. How an artist can mark a milestone with
+  a limited edition for the fans who were there.
+END:VEVENT
+BEGIN:VEVENT
+UID:w17-email@same-set
+DTSTAMP:20270429T000000Z
+DTSTART;VALUE=DATE:20270429
+SUMMARY:Email: Artist milestones
+DESCRIPTION:Subject: Artist milestones\nPreview: A tour is a lot of ni
+ ghts.\n\nHow an artist can mark a milestone with a limited edition for
+  the fans who were there.\n\n[Plan an edition]
+END:VEVENT
+BEGIN:VEVENT
+UID:w18-blog@same-set
+DTSTAMP:20270430T000000Z
+DTSTART;VALUE=DATE:20270430
+SUMMARY:Blog: Your life in concerts
+DESCRIPTION:Your life in concerts\n\nScroll your own history. The time
+ line puts every show in order\, with the song you remember.\n\nOpen yo
+ ur timeline.
+END:VEVENT
+BEGIN:VEVENT
+UID:w18-tiktok@same-set
+DTSTAMP:20270501T000000Z
+DTSTART;VALUE=DATE:20270501
+SUMMARY:TikTok: Your life in concerts
+DESCRIPTION:Scroll your own history. Open your timeline at the link in
+  bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w18-instagram@same-set
+DTSTAMP:20270502T000000Z
+DTSTART;VALUE=DATE:20270502
+SUMMARY:Instagram: Your life in concerts
+DESCRIPTION:Scroll your own history.\n\nThe timeline puts every show i
+ n order\, with the song you remember.\n\nOpen your timeline: link in b
+ io.
+END:VEVENT
+BEGIN:VEVENT
+UID:w18-x@same-set
+DTSTAMP:20270502T000000Z
+DTSTART;VALUE=DATE:20270502
+SUMMARY:X: Your life in concerts
+DESCRIPTION:Scroll your own history.\n\nOpen your timeline:
+END:VEVENT
+BEGIN:VEVENT
+UID:w18-facebook@same-set
+DTSTAMP:20270503T000000Z
+DTSTART;VALUE=DATE:20270503
+SUMMARY:Facebook: Your life in concerts
+DESCRIPTION:Scroll your own history. The timeline puts every show in o
+ rder\, with the song you remember. Tell us about yours in the comments
+ . Open your timeline.
+END:VEVENT
+BEGIN:VEVENT
+UID:w18-linkedin@same-set
+DTSTAMP:20270503T000000Z
+DTSTART;VALUE=DATE:20270503
+SUMMARY:LinkedIn: Your life in concerts
+DESCRIPTION:Your life in concerts.\n\nThe timeline puts every show in 
+ order\, with the song you remember.\n\nIf you work with artists\, venu
+ es or promoters\, we would like to hear from you. Open your timeline.
+END:VEVENT
+BEGIN:VEVENT
+UID:w18-youtube@same-set
+DTSTAMP:20270504T000000Z
+DTSTART;VALUE=DATE:20270504
+SUMMARY:YouTube: Your life in concerts
+DESCRIPTION:Your life in concerts | Same Set\n\nScroll your own histor
+ y. The timeline puts every show in order\, with the song you remember.
+ \n\nOpen your timeline: link below.
+END:VEVENT
+BEGIN:VEVENT
+UID:w18-pinterest@same-set
+DTSTAMP:20270505T000000Z
+DTSTART;VALUE=DATE:20270505
+SUMMARY:Pinterest: Your life in concerts
+DESCRIPTION:Your life in concerts. The timeline puts every show in ord
+ er\, with the song you remember.
+END:VEVENT
+BEGIN:VEVENT
+UID:w18-email@same-set
+DTSTAMP:20270506T000000Z
+DTSTART;VALUE=DATE:20270506
+SUMMARY:Email: Your life in concerts
+DESCRIPTION:Subject: Your life in concerts\nPreview: Scroll your own h
+ istory.\n\nThe timeline puts every show in order\, with the song you r
+ emember.\n\n[Open your timeline]
+END:VEVENT
+BEGIN:VEVENT
+UID:w19-blog@same-set
+DTSTAMP:20270507T000000Z
+DTSTART;VALUE=DATE:20270507
+SUMMARY:Blog: Invite your concert crew
+DESCRIPTION:Invite your concert crew\n\nYou know exactly who to send t
+ his to. Bring the friends who were there and compare memories of the s
+ ame night.\n\nInvite a friend.
+END:VEVENT
+BEGIN:VEVENT
+UID:w19-tiktok@same-set
+DTSTAMP:20270508T000000Z
+DTSTART;VALUE=DATE:20270508
+SUMMARY:TikTok: Invite your concert crew
+DESCRIPTION:You know exactly who to send this to. Invite a friend at t
+ he link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w19-instagram@same-set
+DTSTAMP:20270509T000000Z
+DTSTART;VALUE=DATE:20270509
+SUMMARY:Instagram: Invite your concert crew
+DESCRIPTION:You know exactly who to send this to.\n\nBring the friends
+  who were there and compare memories of the same night.\n\nInvite a fr
+ iend: link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w19-x@same-set
+DTSTAMP:20270509T000000Z
+DTSTART;VALUE=DATE:20270509
+SUMMARY:X: Invite your concert crew
+DESCRIPTION:You know exactly who to send this to.\n\nInvite a friend:
+END:VEVENT
+BEGIN:VEVENT
+UID:w19-facebook@same-set
+DTSTAMP:20270510T000000Z
+DTSTART;VALUE=DATE:20270510
+SUMMARY:Facebook: Invite your concert crew
+DESCRIPTION:You know exactly who to send this to. Bring the friends wh
+ o were there and compare memories of the same night. Tell us about you
+ rs in the comments. Invite a friend.
+END:VEVENT
+BEGIN:VEVENT
+UID:w19-linkedin@same-set
+DTSTAMP:20270510T000000Z
+DTSTART;VALUE=DATE:20270510
+SUMMARY:LinkedIn: Invite your concert crew
+DESCRIPTION:Invite your concert crew.\n\nBring the friends who were th
+ ere and compare memories of the same night.\n\nIf you work with artist
+ s\, venues or promoters\, we would like to hear from you. Invite a fri
+ end.
+END:VEVENT
+BEGIN:VEVENT
+UID:w19-youtube@same-set
+DTSTAMP:20270511T000000Z
+DTSTART;VALUE=DATE:20270511
+SUMMARY:YouTube: Invite your concert crew
+DESCRIPTION:Invite your concert crew | Same Set\n\nYou know exactly wh
+ o to send this to. Bring the friends who were there and compare memori
+ es of the same night.\n\nInvite a friend: link below.
+END:VEVENT
+BEGIN:VEVENT
+UID:w19-pinterest@same-set
+DTSTAMP:20270512T000000Z
+DTSTART;VALUE=DATE:20270512
+SUMMARY:Pinterest: Invite your concert crew
+DESCRIPTION:Invite your concert crew. Bring the friends who were there
+  and compare memories of the same night.
+END:VEVENT
+BEGIN:VEVENT
+UID:w19-email@same-set
+DTSTAMP:20270513T000000Z
+DTSTART;VALUE=DATE:20270513
+SUMMARY:Email: Invite your concert crew
+DESCRIPTION:Subject: Invite your concert crew\nPreview: You know exact
+ ly who to send this to.\n\nBring the friends who were there and compar
+ e memories of the same night.\n\n[Invite a friend]
+END:VEVENT
+BEGIN:VEVENT
+UID:w20-blog@same-set
+DTSTAMP:20270514T000000Z
+DTSTART;VALUE=DATE:20270514
+SUMMARY:Blog: Same night\, two memories
+DESCRIPTION:Same night\, two memories\n\nYou remember the song. They r
+ emember the rain. Members pair their memories of one concert\, with pe
+ rmission from both.\n\nTell us yours.
+END:VEVENT
+BEGIN:VEVENT
+UID:w20-tiktok@same-set
+DTSTAMP:20270515T000000Z
+DTSTART;VALUE=DATE:20270515
+SUMMARY:TikTok: Same night\, two memories
+DESCRIPTION:You remember the song. They remember the rain. Tell us you
+ rs at the link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w20-instagram@same-set
+DTSTAMP:20270516T000000Z
+DTSTART;VALUE=DATE:20270516
+SUMMARY:Instagram: Same night\, two memories
+DESCRIPTION:You remember the song. They remember the rain.\n\nMembers 
+ pair their memories of one concert\, with permission from both.\n\nTel
+ l us yours: link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w20-x@same-set
+DTSTAMP:20270516T000000Z
+DTSTART;VALUE=DATE:20270516
+SUMMARY:X: Same night\, two memories
+DESCRIPTION:You remember the song. They remember the rain.\n\nTell us 
+ yours:
+END:VEVENT
+BEGIN:VEVENT
+UID:w20-facebook@same-set
+DTSTAMP:20270517T000000Z
+DTSTART;VALUE=DATE:20270517
+SUMMARY:Facebook: Same night\, two memories
+DESCRIPTION:You remember the song. They remember the rain. Members pai
+ r their memories of one concert\, with permission from both. Tell us a
+ bout yours in the comments. Tell us yours.
+END:VEVENT
+BEGIN:VEVENT
+UID:w20-linkedin@same-set
+DTSTAMP:20270517T000000Z
+DTSTART;VALUE=DATE:20270517
+SUMMARY:LinkedIn: Same night\, two memories
+DESCRIPTION:Same night\, two memories.\n\nMembers pair their memories 
+ of one concert\, with permission from both.\n\nIf you work with artist
+ s\, venues or promoters\, we would like to hear from you. Tell us your
+ s.
+END:VEVENT
+BEGIN:VEVENT
+UID:w20-youtube@same-set
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+SUMMARY:YouTube: Same night\, two memories
+DESCRIPTION:Same night\, two memories | Same Set\n\nYou remember the s
+ ong. They remember the rain. Members pair their memories of one concer
+ t\, with permission from both.\n\nTell us yours: link below.
+END:VEVENT
+BEGIN:VEVENT
+UID:w20-pinterest@same-set
+DTSTAMP:20270519T000000Z
+DTSTART;VALUE=DATE:20270519
+SUMMARY:Pinterest: Same night\, two memories
+DESCRIPTION:Same night\, two memories. Members pair their memories of 
+ one concert\, with permission from both.
+END:VEVENT
+BEGIN:VEVENT
+UID:w20-email@same-set
+DTSTAMP:20270520T000000Z
+DTSTART;VALUE=DATE:20270520
+SUMMARY:Email: Same night\, two memories
+DESCRIPTION:Subject: Same night\, two memories\nPreview: You remember 
+ the song. They remember the rain.\n\nMembers pair their memories of on
+ e concert\, with permission from both.\n\n[Tell us yours]
+END:VEVENT
+BEGIN:VEVENT
+UID:w21-blog@same-set
+DTSTAMP:20270521T000000Z
+DTSTART;VALUE=DATE:20270521
+SUMMARY:Blog: The one-song challenge
+DESCRIPTION:The one-song challenge\n\nOne song. One concert. Go. Name 
+ the song that is better live and the night that proved it.\n\nPost you
+ r answer.
+END:VEVENT
+BEGIN:VEVENT
+UID:w21-tiktok@same-set
+DTSTAMP:20270522T000000Z
+DTSTART;VALUE=DATE:20270522
+SUMMARY:TikTok: The one-song challenge
+DESCRIPTION:One song. One concert. Go. Post your answer at the link in
+  bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w21-instagram@same-set
+DTSTAMP:20270523T000000Z
+DTSTART;VALUE=DATE:20270523
+SUMMARY:Instagram: The one-song challenge
+DESCRIPTION:One song. One concert. Go.\n\nName the song that is better
+  live and the night that proved it.\n\nPost your answer: link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w21-x@same-set
+DTSTAMP:20270523T000000Z
+DTSTART;VALUE=DATE:20270523
+SUMMARY:X: The one-song challenge
+DESCRIPTION:One song. One concert. Go.\n\nPost your answer:
+END:VEVENT
+BEGIN:VEVENT
+UID:w21-facebook@same-set
+DTSTAMP:20270524T000000Z
+DTSTART;VALUE=DATE:20270524
+SUMMARY:Facebook: The one-song challenge
+DESCRIPTION:One song. One concert. Go. Name the song that is better li
+ ve and the night that proved it. Tell us about yours in the comments. 
+ Post your answer.
+END:VEVENT
+BEGIN:VEVENT
+UID:w21-linkedin@same-set
+DTSTAMP:20270524T000000Z
+DTSTART;VALUE=DATE:20270524
+SUMMARY:LinkedIn: The one-song challenge
+DESCRIPTION:The one-song challenge.\n\nName the song that is better li
+ ve and the night that proved it.\n\nIf you work with artists\, venues 
+ or promoters\, we would like to hear from you. Post your answer.
+END:VEVENT
+BEGIN:VEVENT
+UID:w21-youtube@same-set
+DTSTAMP:20270525T000000Z
+DTSTART;VALUE=DATE:20270525
+SUMMARY:YouTube: The one-song challenge
+DESCRIPTION:The one-song challenge | Same Set\n\nOne song. One concert
+ . Go. Name the song that is better live and the night that proved it.\
+ n\nPost your answer: link below.
+END:VEVENT
+BEGIN:VEVENT
+UID:w21-pinterest@same-set
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+SUMMARY:Pinterest: The one-song challenge
+DESCRIPTION:The one-song challenge. Name the song that is better live 
+ and the night that proved it.
+END:VEVENT
+BEGIN:VEVENT
+UID:w21-email@same-set
+DTSTAMP:20270527T000000Z
+DTSTART;VALUE=DATE:20270527
+SUMMARY:Email: The one-song challenge
+DESCRIPTION:Subject: The one-song challenge\nPreview: One song. One co
+ ncert. Go.\n\nName the song that is better live and the night that pro
+ ved it.\n\n[Post your answer]
+END:VEVENT
+BEGIN:VEVENT
+UID:w22-blog@same-set
+DTSTAMP:20270528T000000Z
+DTSTART;VALUE=DATE:20270528
+SUMMARY:Blog: Creators and communities
+DESCRIPTION:Creators and communities\n\nStart the room you wanted to b
+ e in. How communities work\, and how moderators keep them kind.\n\nJoi
+ n a community.
+END:VEVENT
+BEGIN:VEVENT
+UID:w22-tiktok@same-set
+DTSTAMP:20270529T000000Z
+DTSTART;VALUE=DATE:20270529
+SUMMARY:TikTok: Creators and communities
+DESCRIPTION:Start the room you wanted to be in. Join a community at th
+ e link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w22-instagram@same-set
+DTSTAMP:20270530T000000Z
+DTSTART;VALUE=DATE:20270530
+SUMMARY:Instagram: Creators and communities
+DESCRIPTION:Start the room you wanted to be in.\n\nHow communities wor
+ k\, and how moderators keep them kind.\n\nJoin a community: link in bi
+ o.
+END:VEVENT
+BEGIN:VEVENT
+UID:w22-x@same-set
+DTSTAMP:20270530T000000Z
+DTSTART;VALUE=DATE:20270530
+SUMMARY:X: Creators and communities
+DESCRIPTION:Start the room you wanted to be in.\n\nJoin a community:
+END:VEVENT
+BEGIN:VEVENT
+UID:w22-facebook@same-set
+DTSTAMP:20270531T000000Z
+DTSTART;VALUE=DATE:20270531
+SUMMARY:Facebook: Creators and communities
+DESCRIPTION:Start the room you wanted to be in. How communities work\,
+  and how moderators keep them kind. Tell us about yours in the comment
+ s. Join a community.
+END:VEVENT
+BEGIN:VEVENT
+UID:w22-linkedin@same-set
+DTSTAMP:20270531T000000Z
+DTSTART;VALUE=DATE:20270531
+SUMMARY:LinkedIn: Creators and communities
+DESCRIPTION:Creators and communities.\n\nHow communities work\, and ho
+ w moderators keep them kind.\n\nIf you work with artists\, venues or p
+ romoters\, we would like to hear from you. Join a community.
+END:VEVENT
+BEGIN:VEVENT
+UID:w22-youtube@same-set
+DTSTAMP:20270601T000000Z
+DTSTART;VALUE=DATE:20270601
+SUMMARY:YouTube: Creators and communities
+DESCRIPTION:Creators and communities | Same Set\n\nStart the room you 
+ wanted to be in. How communities work\, and how moderators keep them k
+ ind.\n\nJoin a community: link below.
+END:VEVENT
+BEGIN:VEVENT
+UID:w22-pinterest@same-set
+DTSTAMP:20270602T000000Z
+DTSTART;VALUE=DATE:20270602
+SUMMARY:Pinterest: Creators and communities
+DESCRIPTION:Creators and communities. How communities work\, and how m
+ oderators keep them kind.
+END:VEVENT
+BEGIN:VEVENT
+UID:w22-email@same-set
+DTSTAMP:20270603T000000Z
+DTSTART;VALUE=DATE:20270603
+SUMMARY:Email: Creators and communities
+DESCRIPTION:Subject: Creators and communities\nPreview: Start the room
+  you wanted to be in.\n\nHow communities work\, and how moderators kee
+ p them kind.\n\n[Join a community]
+END:VEVENT
+BEGIN:VEVENT
+UID:w23-blog@same-set
+DTSTAMP:20270604T000000Z
+DTSTART;VALUE=DATE:20270604
+SUMMARY:Blog: An artist story
+DESCRIPTION:An artist story\n\nWhat changed after the signing table we
+ nt digital? A case study with a partner artist using only figures they
+  have approved.\n\nRead the case study.
+END:VEVENT
+BEGIN:VEVENT
+UID:w23-tiktok@same-set
+DTSTAMP:20270605T000000Z
+DTSTART;VALUE=DATE:20270605
+SUMMARY:TikTok: An artist story
+DESCRIPTION:What changed after the signing table went digital? Read th
+ e case study at the link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w23-instagram@same-set
+DTSTAMP:20270606T000000Z
+DTSTART;VALUE=DATE:20270606
+SUMMARY:Instagram: An artist story
+DESCRIPTION:What changed after the signing table went digital?\n\nA ca
+ se study with a partner artist using only figures they have approved.\
+ n\nRead the case study: link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w23-x@same-set
+DTSTAMP:20270606T000000Z
+DTSTART;VALUE=DATE:20270606
+SUMMARY:X: An artist story
+DESCRIPTION:What changed after the signing table went digital?\n\nRead
+  the case study:
+END:VEVENT
+BEGIN:VEVENT
+UID:w23-facebook@same-set
+DTSTAMP:20270607T000000Z
+DTSTART;VALUE=DATE:20270607
+SUMMARY:Facebook: An artist story
+DESCRIPTION:What changed after the signing table went digital? A case 
+ study with a partner artist using only figures they have approved. Tel
+ l us about yours in the comments. Read the case study.
+END:VEVENT
+BEGIN:VEVENT
+UID:w23-linkedin@same-set
+DTSTAMP:20270607T000000Z
+DTSTART;VALUE=DATE:20270607
+SUMMARY:LinkedIn: An artist story
+DESCRIPTION:An artist story.\n\nA case study with a partner artist usi
+ ng only figures they have approved.\n\nIf you work with artists\, venu
+ es or promoters\, we would like to hear from you. Read the case study.
+END:VEVENT
+BEGIN:VEVENT
+UID:w23-youtube@same-set
+DTSTAMP:20270608T000000Z
+DTSTART;VALUE=DATE:20270608
+SUMMARY:YouTube: An artist story
+DESCRIPTION:An artist story | Same Set\n\nWhat changed after the signi
+ ng table went digital? A case study with a partner artist using only f
+ igures they have approved.\n\nRead the case study: link below.
+END:VEVENT
+BEGIN:VEVENT
+UID:w23-pinterest@same-set
+DTSTAMP:20270609T000000Z
+DTSTART;VALUE=DATE:20270609
+SUMMARY:Pinterest: An artist story
+DESCRIPTION:An artist story. A case study with a partner artist using 
+ only figures they have approved.
+END:VEVENT
+BEGIN:VEVENT
+UID:w23-email@same-set
+DTSTAMP:20270610T000000Z
+DTSTART;VALUE=DATE:20270610
+SUMMARY:Email: An artist story
+DESCRIPTION:Subject: An artist story\nPreview: What changed after the 
+ signing table went digital?\n\nA case study with a partner artist usin
+ g only figures they have approved.\n\n[Read the case study]
+END:VEVENT
+BEGIN:VEVENT
+UID:w24-blog@same-set
+DTSTAMP:20270611T000000Z
+DTSTART;VALUE=DATE:20270611
+SUMMARY:Blog: Get more from your wallet
+DESCRIPTION:Get more from your wallet\n\nFive things you may have miss
+ ed. Collections\, favourites\, QR verification\, downloads and privacy
+  controls.\n\nTry one today.
+END:VEVENT
+BEGIN:VEVENT
+UID:w24-tiktok@same-set
+DTSTAMP:20270612T000000Z
+DTSTART;VALUE=DATE:20270612
+SUMMARY:TikTok: Get more from your wallet
+DESCRIPTION:Five things you may have missed. Try one today at the link
+  in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w24-instagram@same-set
+DTSTAMP:20270613T000000Z
+DTSTART;VALUE=DATE:20270613
+SUMMARY:Instagram: Get more from your wallet
+DESCRIPTION:Five things you may have missed.\n\nCollections\, favourit
+ es\, QR verification\, downloads and privacy controls.\n\nTry one toda
+ y: link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w24-x@same-set
+DTSTAMP:20270613T000000Z
+DTSTART;VALUE=DATE:20270613
+SUMMARY:X: Get more from your wallet
+DESCRIPTION:Five things you may have missed.\n\nTry one today:
+END:VEVENT
+BEGIN:VEVENT
+UID:w24-facebook@same-set
+DTSTAMP:20270614T000000Z
+DTSTART;VALUE=DATE:20270614
+SUMMARY:Facebook: Get more from your wallet
+DESCRIPTION:Five things you may have missed. Collections\, favourites\
+ , QR verification\, downloads and privacy controls. Tell us about your
+ s in the comments. Try one today.
+END:VEVENT
+BEGIN:VEVENT
+UID:w24-linkedin@same-set
+DTSTAMP:20270614T000000Z
+DTSTART;VALUE=DATE:20270614
+SUMMARY:LinkedIn: Get more from your wallet
+DESCRIPTION:Get more from your wallet.\n\nCollections\, favourites\, Q
+ R verification\, downloads and privacy controls.\n\nIf you work with a
+ rtists\, venues or promoters\, we would like to hear from you. Try one
+  today.
+END:VEVENT
+BEGIN:VEVENT
+UID:w24-youtube@same-set
+DTSTAMP:20270615T000000Z
+DTSTART;VALUE=DATE:20270615
+SUMMARY:YouTube: Get more from your wallet
+DESCRIPTION:Get more from your wallet | Same Set\n\nFive things you ma
+ y have missed. Collections\, favourites\, QR verification\, downloads 
+ and privacy controls.\n\nTry one today: link below.
+END:VEVENT
+BEGIN:VEVENT
+UID:w24-pinterest@same-set
+DTSTAMP:20270616T000000Z
+DTSTART;VALUE=DATE:20270616
+SUMMARY:Pinterest: Get more from your wallet
+DESCRIPTION:Get more from your wallet. Collections\, favourites\, QR v
+ erification\, downloads and privacy controls.
+END:VEVENT
+BEGIN:VEVENT
+UID:w24-email@same-set
+DTSTAMP:20270617T000000Z
+DTSTART;VALUE=DATE:20270617
+SUMMARY:Email: Get more from your wallet
+DESCRIPTION:Subject: Get more from your wallet\nPreview: Five things y
+ ou may have missed.\n\nCollections\, favourites\, QR verification\, do
+ wnloads and privacy controls.\n\n[Try one today]
+END:VEVENT
+BEGIN:VEVENT
+UID:w25-blog@same-set
+DTSTAMP:20270618T000000Z
+DTSTART;VALUE=DATE:20270618
+SUMMARY:Blog: What is new\, and what is next
+DESCRIPTION:What is new\, and what is next\n\nYou asked. Here is what 
+ we did. A plain changelog of features that shipped\, and the ones that
+  have not yet.\n\nRead the changelog.
+END:VEVENT
+BEGIN:VEVENT
+UID:w25-tiktok@same-set
+DTSTAMP:20270619T000000Z
+DTSTART;VALUE=DATE:20270619
+SUMMARY:TikTok: What is new\, and what is next
+DESCRIPTION:You asked. Here is what we did. Read the changelog at the 
+ link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w25-instagram@same-set
+DTSTAMP:20270620T000000Z
+DTSTART;VALUE=DATE:20270620
+SUMMARY:Instagram: What is new\, and what is next
+DESCRIPTION:You asked. Here is what we did.\n\nA plain changelog of fe
+ atures that shipped\, and the ones that have not yet.\n\nRead the chan
+ gelog: link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w25-x@same-set
+DTSTAMP:20270620T000000Z
+DTSTART;VALUE=DATE:20270620
+SUMMARY:X: What is new\, and what is next
+DESCRIPTION:You asked. Here is what we did.\n\nRead the changelog:
+END:VEVENT
+BEGIN:VEVENT
+UID:w25-facebook@same-set
+DTSTAMP:20270621T000000Z
+DTSTART;VALUE=DATE:20270621
+SUMMARY:Facebook: What is new\, and what is next
+DESCRIPTION:You asked. Here is what we did. A plain changelog of featu
+ res that shipped\, and the ones that have not yet. Tell us about yours
+  in the comments. Read the changelog.
+END:VEVENT
+BEGIN:VEVENT
+UID:w25-linkedin@same-set
+DTSTAMP:20270621T000000Z
+DTSTART;VALUE=DATE:20270621
+SUMMARY:LinkedIn: What is new\, and what is next
+DESCRIPTION:What is new\, and what is next.\n\nA plain changelog of fe
+ atures that shipped\, and the ones that have not yet.\n\nIf you work w
+ ith artists\, venues or promoters\, we would like to hear from you. Re
+ ad the changelog.
+END:VEVENT
+BEGIN:VEVENT
+UID:w25-youtube@same-set
+DTSTAMP:20270622T000000Z
+DTSTART;VALUE=DATE:20270622
+SUMMARY:YouTube: What is new\, and what is next
+DESCRIPTION:What is new\, and what is next | Same Set\n\nYou asked. He
+ re is what we did. A plain changelog of features that shipped\, and th
+ e ones that have not yet.\n\nRead the changelog: link below.
+END:VEVENT
+BEGIN:VEVENT
+UID:w25-pinterest@same-set
+DTSTAMP:20270623T000000Z
+DTSTART;VALUE=DATE:20270623
+SUMMARY:Pinterest: What is new\, and what is next
+DESCRIPTION:What is new\, and what is next. A plain changelog of featu
+ res that shipped\, and the ones that have not yet.
+END:VEVENT
+BEGIN:VEVENT
+UID:w25-email@same-set
+DTSTAMP:20270624T000000Z
+DTSTART;VALUE=DATE:20270624
+SUMMARY:Email: What is new\, and what is next
+DESCRIPTION:Subject: What is new\, and what is next\nPreview: You aske
+ d. Here is what we did.\n\nA plain changelog of features that shipped\
+ , and the ones that have not yet.\n\n[Read the changelog]
+END:VEVENT
+BEGIN:VEVENT
+UID:w26-blog@same-set
+DTSTAMP:20270625T000000Z
+DTSTART;VALUE=DATE:20270625
+SUMMARY:Blog: Six months of Same Set
+DESCRIPTION:Six months of Same Set\n\nThank you for the nights. A look
+  back using only real platform totals on the day of publishing\, and t
+ he plan for next quarter.\n\nSee the recap.
+END:VEVENT
+BEGIN:VEVENT
+UID:w26-tiktok@same-set
+DTSTAMP:20270626T000000Z
+DTSTART;VALUE=DATE:20270626
+SUMMARY:TikTok: Six months of Same Set
+DESCRIPTION:Thank you for the nights. See the recap at the link in bio
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:w26-instagram@same-set
+DTSTAMP:20270627T000000Z
+DTSTART;VALUE=DATE:20270627
+SUMMARY:Instagram: Six months of Same Set
+DESCRIPTION:Thank you for the nights.\n\nA look back using only real p
+ latform totals on the day of publishing\, and the plan for next quarte
+ r.\n\nSee the recap: link in bio.
+END:VEVENT
+BEGIN:VEVENT
+UID:w26-x@same-set
+DTSTAMP:20270627T000000Z
+DTSTART;VALUE=DATE:20270627
+SUMMARY:X: Six months of Same Set
+DESCRIPTION:Thank you for the nights.\n\nSee the recap:
+END:VEVENT
+BEGIN:VEVENT
+UID:w26-facebook@same-set
+DTSTAMP:20270628T000000Z
+DTSTART;VALUE=DATE:20270628
+SUMMARY:Facebook: Six months of Same Set
+DESCRIPTION:Thank you for the nights. A look back using only real plat
+ form totals on the day of publishing\, and the plan for next quarter. 
+ Tell us about yours in the comments. See the recap.
+END:VEVENT
+BEGIN:VEVENT
+UID:w26-linkedin@same-set
+DTSTAMP:20270628T000000Z
+DTSTART;VALUE=DATE:20270628
+SUMMARY:LinkedIn: Six months of Same Set
+DESCRIPTION:Six months of Same Set.\n\nA look back using only real pla
+ tform totals on the day of publishing\, and the plan for next quarter.
+ \n\nIf you work with artists\, venues or promoters\, we would like to 
+ hear from you. See the recap.
+END:VEVENT
+BEGIN:VEVENT
+UID:w26-youtube@same-set
+DTSTAMP:20270629T000000Z
+DTSTART;VALUE=DATE:20270629
+SUMMARY:YouTube: Six months of Same Set
+DESCRIPTION:Six months of Same Set | Same Set\n\nThank you for the nig
+ hts. A look back using only real platform totals on the day of publish
+ ing\, and the plan for next quarter.\n\nSee the recap: link below.
+END:VEVENT
+BEGIN:VEVENT
+UID:w26-email@same-set
+DTSTAMP:20270630T000000Z
+DTSTART;VALUE=DATE:20270630
+SUMMARY:Email: Six months of Same Set
+DESCRIPTION:Subject: Six months of Same Set\nPreview: Thank you for th
+ e nights.\n\nA look back using only real platform totals on the day of
+  publishing\, and the plan for next quarter.\n\n[See the recap]
+END:VEVENT
+BEGIN:VEVENT
+UID:w26-pinterest@same-set
+DTSTAMP:20270630T000000Z
+DTSTART;VALUE=DATE:20270630
+SUMMARY:Pinterest: Six months of Same Set
+DESCRIPTION:Six months of Same Set. A look back using only real platfo
+ rm totals on the day of publishing\, and the plan for next quarter.
+END:VEVENT
+END:VCALENDAR
