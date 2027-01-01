@@ -1,0 +1,23 @@
+{
+  "name": "@same-set/tests",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "fixtures": "tsx fixtures.ts",
+    "typecheck": "tsc -p .",
+    "screenshots": "tsx screenshots.ts"
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^5.0.2",
+    "@playwright/test": "^1.66.1",
+    "@same-set/core": "workspace:*",
+    "@types/node": "^22.20.8",
+    "firebase": "^12.19.0",
+    "sharp": "^0.35.6",
+    "tsx": "^4.23.18",
+    "vitest": "^5.1.2"
+  }
+}
