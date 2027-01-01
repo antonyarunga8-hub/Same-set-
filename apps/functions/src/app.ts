@@ -1,6 +1,7 @@
 import { randomUUID } from 'node:crypto';
 import express, { type NextFunction, type Request, type Response } from 'express';
 import { logger } from 'firebase-functions';
+import { shells } from './cors';
 import { appCheck, HttpError, identify } from './lib';
 import { account } from './routes/account';
 import { artists } from './routes/artists';
@@ -16,27 +17,7 @@ app.use((_req, res, next) => {
   res.setHeader('Cache-Control', 'no-store');
   next();
 });
-// The desktop and phone shells serve the same app from these fixed local origins. Nothing else is allowed across origins.
-const SHELLS = new Set(['tauri://localhost', 'http://tauri.localhost', 'capacitor://localhost', 'https://localhost']);
-app.use((req, res, next) => {
-  const o = req.headers.origin;
-  res.vary('Origin');
-  if (!o || !SHELLS.has(o)) {
-    next();
-    return;
-  }
-  res.setHeader('Access-Control-Allow-Origin', o);
-  if (req.method !== 'OPTIONS') {
-    next();
-    return;
-  }
-  res
-    .setHeader('Access-Control-Allow-Methods', 'GET, POST, PUT, PATCH, DELETE')
-    .setHeader('Access-Control-Allow-Headers', 'authorization, content-type, x-firebase-appcheck')
-    .setHeader('Access-Control-Max-Age', '3600')
-    .status(204)
-    .end();
-});
+app.use(shells);
 // JSON only: a cross-site form cannot send this type, and no cookies are used, so CSRF has nothing to ride on.
 app.use(express.json({ limit: '11mb', type: 'application/json' }));
 const api = express.Router();

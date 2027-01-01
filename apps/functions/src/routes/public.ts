@@ -99,21 +99,19 @@ pub.post('/events/submit', async (req, res) => {
   await limit(`submit:${c.uid}`, 10, 86400);
   const b = parse(communityEventSchema, req.body);
   const id = newId();
-  await db
-    .doc(`events/${id}`)
-    .set({
-      ...b,
-      artistId: '',
-      organizer: '',
-      source: 'community',
-      status: 'draft',
-      tokens: searchTokens(b.title, b.artistName, b.city, b.venueName),
-      createdAt: now(),
-      updatedAt: now(),
-      createdBy: c.uid,
-      updatedBy: c.uid,
-      archived: false,
-    });
+  await db.doc(`events/${id}`).set({
+    ...b,
+    artistId: '',
+    organizer: '',
+    source: 'community',
+    status: 'draft',
+    tokens: searchTokens(b.title, b.artistName, b.city, b.venueName),
+    createdAt: now(),
+    updatedAt: now(),
+    createdBy: c.uid,
+    updatedBy: c.uid,
+    archived: false,
+  });
   res.status(201).json({ id });
 });
 pub.get('/public/artists', async (req, res) => {

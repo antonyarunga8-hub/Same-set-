@@ -269,22 +269,20 @@ account.post('/tickets', async (req, res) => {
   const b = parse(ticketSchema, req.body);
   await limit(`ticket:${c.uid}`, 5, 3600);
   const id = newId();
-  await db
-    .doc(`tickets/${id}`)
-    .set({
-      ...b,
-      status: 'open',
-      priority: 'normal',
-      assignee: '',
-      reply: '',
-      requesterUid: c.uid,
-      tokens: searchTokens(b.subject),
-      createdAt: now(),
-      updatedAt: now(),
-      createdBy: c.uid,
-      updatedBy: c.uid,
-      archived: false,
-    });
+  await db.doc(`tickets/${id}`).set({
+    ...b,
+    status: 'open',
+    priority: 'normal',
+    assignee: '',
+    reply: '',
+    requesterUid: c.uid,
+    tokens: searchTokens(b.subject),
+    createdAt: now(),
+    updatedAt: now(),
+    createdBy: c.uid,
+    updatedBy: c.uid,
+    archived: false,
+  });
   await emit('ticket.created', { ticketId: id, subject: b.subject, category: b.category });
   res.status(201).json({ id });
 });

@@ -88,17 +88,15 @@ wallet.post('/wallet', async (req, res) => {
   await ownMedia(c.uid, photos(b));
   const id = b.eventId ? `${c.uid}_${b.eventId}` : newId();
   try {
-    await db
-      .doc(`walletCards/${id}`)
-      .create({
-        ...b,
-        ownerUid: c.uid,
-        recordNo: `SS-${code(4)}-${code(4)}`,
-        attendance: 'self_reported',
-        autographIds: [],
-        createdAt: now(),
-        updatedAt: now(),
-      });
+    await db.doc(`walletCards/${id}`).create({
+      ...b,
+      ownerUid: c.uid,
+      recordNo: `SS-${code(4)}-${code(4)}`,
+      attendance: 'self_reported',
+      autographIds: [],
+      createdAt: now(),
+      updatedAt: now(),
+    });
   } catch (e: any) {
     if (e.code === 6) fail(409, 'This concert is already in your wallet.', 'exists');
     throw e;
@@ -240,21 +238,19 @@ wallet.post('/media', async (req, res) => {
   const id = newId(),
     path = `media/${id}.jpg`;
   await bucket().file(path).save(img.data, { contentType: 'image/jpeg', resumable: false });
-  await db
-    .doc(`media/${id}`)
-    .set({
-      ownerUid: c.uid,
-      artistId: b.artistId ?? null,
-      purpose: b.purpose,
-      path,
-      alt: b.alt,
-      rights: b.rights,
-      licence: b.licence,
-      width: img.info.width,
-      height: img.info.height,
-      bytes: img.data.length,
-      createdAt: now(),
-    });
+  await db.doc(`media/${id}`).set({
+    ownerUid: c.uid,
+    artistId: b.artistId ?? null,
+    purpose: b.purpose,
+    path,
+    alt: b.alt,
+    rights: b.rights,
+    licence: b.licence,
+    width: img.info.width,
+    height: img.info.height,
+    bytes: img.data.length,
+    createdAt: now(),
+  });
   if (b.purpose === 'cms') await audit(c.uid, 'media.upload', `media/${id}`, { rights: b.rights });
   res.status(201).json({ id });
 });

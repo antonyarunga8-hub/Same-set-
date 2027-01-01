@@ -372,17 +372,15 @@ social.post('/posts', async (req, res) => {
     if (k.visibility === 'private') fail(409, 'Change this card from private before sharing it.');
   }
   const id = newId();
-  await db
-    .doc(`posts/${id}`)
-    .set({
-      ...b,
-      authorUid: c.uid,
-      scope: b.artistId ? 'artist' : b.communityId ? 'community' : 'personal',
-      reactions: 0,
-      comments: 0,
-      removed: false,
-      at: now(),
-    });
+  await db.doc(`posts/${id}`).set({
+    ...b,
+    authorUid: c.uid,
+    scope: b.artistId ? 'artist' : b.communityId ? 'community' : 'personal',
+    reactions: 0,
+    comments: 0,
+    removed: false,
+    at: now(),
+  });
   res.status(201).json({ id });
 });
 social.delete('/posts/:id', async (req, res) => {

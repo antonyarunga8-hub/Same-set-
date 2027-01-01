@@ -144,18 +144,16 @@ admin.post('/staff/r/:res', async (req, res) => {
   gate(req, r, b, null);
   const id = newId();
   await checks(r, b, id);
-  await db
-    .doc(`${r.collection}/${id}`)
-    .set({
-      ...b,
-      tokens: searchTokens(b[r.titleField], b.organisation, b.artistName, b.city, b.campaign),
-      archived: false,
-      createdAt: now(),
-      updatedAt: now(),
-      createdBy: c.uid,
-      updatedBy: c.uid,
-      ...(b.status === 'published' && r.key === 'content' ? { publishedAt: now() } : {}),
-    });
+  await db.doc(`${r.collection}/${id}`).set({
+    ...b,
+    tokens: searchTokens(b[r.titleField], b.organisation, b.artistName, b.city, b.campaign),
+    archived: false,
+    createdAt: now(),
+    updatedAt: now(),
+    createdBy: c.uid,
+    updatedBy: c.uid,
+    ...(b.status === 'published' && r.key === 'content' ? { publishedAt: now() } : {}),
+  });
   await audit(c.uid, `${r.key}.create`, `${r.collection}/${id}`);
   await effects(r, id, b, null);
   res.status(201).json({ id });
@@ -229,16 +227,14 @@ admin.post('/staff/r/content/:id/restore/:version', async (req, res) => {
   const { status: _, slug: __, ...text } = v.before;
   unapprove(RESOURCES.content!, text, cur, c);
   await ref.update({ ...text, updatedAt: now(), updatedBy: c.uid });
-  await ref
-    .collection('history')
-    .add({
-      kind: 'change',
-      by: c.uid,
-      at: now(),
-      note: 'Restored an earlier version',
-      before: Object.fromEntries(Object.keys(text).map((k) => [k, cur[k] ?? null])),
-      after: text,
-    });
+  await ref.collection('history').add({
+    kind: 'change',
+    by: c.uid,
+    at: now(),
+    note: 'Restored an earlier version',
+    before: Object.fromEntries(Object.keys(text).map((k) => [k, cur[k] ?? null])),
+    after: text,
+  });
   await audit(c.uid, 'content.restore', ref.path);
   res.json({ ok: true });
 });
@@ -248,17 +244,15 @@ admin.post('/staff/calendar/install', async (req, res) => {
   let n = 0;
   for (const { id, ...e } of buildCalendar())
     try {
-      await db
-        .doc(`calendar/${id}`)
-        .create({
-          ...e,
-          tokens: searchTokens(e.topic, e.campaign),
-          archived: false,
-          createdAt: now(),
-          updatedAt: now(),
-          createdBy: c.uid,
-          updatedBy: c.uid,
-        });
+      await db.doc(`calendar/${id}`).create({
+        ...e,
+        tokens: searchTokens(e.topic, e.campaign),
+        archived: false,
+        createdAt: now(),
+        updatedAt: now(),
+        createdBy: c.uid,
+        updatedBy: c.uid,
+      });
       n++;
     } catch (e2: any) {
       if (e2.code !== 6) throw e2;
@@ -271,18 +265,16 @@ admin.post('/staff/automations/install', async (req, res) => {
   let n = 0;
   for (const { id, ...a } of DEFAULT_AUTOMATIONS)
     try {
-      await db
-        .doc(`automations/${id}`)
-        .create({
-          ...a,
-          enabled: true,
-          tokens: searchTokens(a.name),
-          archived: false,
-          createdAt: now(),
-          updatedAt: now(),
-          createdBy: c.uid,
-          updatedBy: c.uid,
-        });
+      await db.doc(`automations/${id}`).create({
+        ...a,
+        enabled: true,
+        tokens: searchTokens(a.name),
+        archived: false,
+        createdAt: now(),
+        updatedAt: now(),
+        createdBy: c.uid,
+        updatedBy: c.uid,
+      });
       n++;
     } catch (e: any) {
       if (e.code !== 6) throw e;
@@ -671,18 +663,16 @@ admin.post('/staff/ai/drafts/:id/:decision', async (req, res) => {
     staff(req, 'content.edit');
     contentId = newId();
     const title = `${AI_ROLES[x.role as keyof typeof AI_ROLES].label} draft`;
-    await db
-      .doc(`content/${contentId}`)
-      .set({
-        ...(resourceSchema('content').parse({ title, slug: `draft-${contentId.toLowerCase()}`, body: x.text }) as Doc),
-        aiAssisted: true,
-        tokens: searchTokens(title),
-        archived: false,
-        createdAt: now(),
-        updatedAt: now(),
-        createdBy: c.uid,
-        updatedBy: c.uid,
-      });
+    await db.doc(`content/${contentId}`).set({
+      ...(resourceSchema('content').parse({ title, slug: `draft-${contentId.toLowerCase()}`, body: x.text }) as Doc),
+      aiAssisted: true,
+      tokens: searchTokens(title),
+      archived: false,
+      createdAt: now(),
+      updatedAt: now(),
+      createdBy: c.uid,
+      updatedBy: c.uid,
+    });
   }
   await db.doc(`aiDrafts/${x.id}`).update({ status: d === 'use' ? 'used' : 'discarded', contentId, decidedBy: c.uid });
   await audit(c.uid, `ai.${d}`, `aiDrafts/${x.id}`);
@@ -736,18 +726,16 @@ admin.post('/staff/events/import', async (req, res) => {
     if (!d.success) continue;
     try {
       const x = d.data as Doc;
-      await db
-        .doc(`events/tm-${e.id}`)
-        .create({
-          ...x,
-          provider: 'Ticketmaster',
-          tokens: searchTokens(x.title, x.artistName, x.city, x.venueName),
-          archived: false,
-          createdAt: now(),
-          updatedAt: now(),
-          createdBy: c.uid,
-          updatedBy: c.uid,
-        });
+      await db.doc(`events/tm-${e.id}`).create({
+        ...x,
+        provider: 'Ticketmaster',
+        tokens: searchTokens(x.title, x.artistName, x.city, x.venueName),
+        archived: false,
+        createdAt: now(),
+        updatedAt: now(),
+        createdBy: c.uid,
+        updatedBy: c.uid,
+      });
       n++;
     } catch (err: any) {
       if (err.code !== 6) throw err;

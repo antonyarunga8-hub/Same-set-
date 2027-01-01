@@ -75,17 +75,15 @@ export async function ai(c: Ctx, feature: string, r: AiRequest): Promise<AiResul
     1e6;
   await Promise.all([
     month.set({ usd: FieldValue.increment(usd), calls: FieldValue.increment(1) }, { merge: true }),
-    db
-      .collection('aiUsage')
-      .add({
-        uid: c.uid,
-        feature,
-        model: out.model,
-        inputTokens: out.inputTokens,
-        outputTokens: out.outputTokens,
-        usd,
-        at: now(),
-      }),
+    db.collection('aiUsage').add({
+      uid: c.uid,
+      feature,
+      model: out.model,
+      inputTokens: out.inputTokens,
+      outputTokens: out.outputTokens,
+      usd,
+      at: now(),
+    }),
   ]);
   return out;
 }

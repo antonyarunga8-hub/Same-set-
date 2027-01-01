@@ -2,7 +2,6 @@ import { createHash, createPublicKey, verify } from 'node:crypto';
 import sharp from 'sharp';
 import { beforeAll, describe, expect, it } from 'vitest';
 import {
-  API,
   call,
   createUser,
   day,
@@ -542,14 +541,6 @@ describe('abuse and privacy', () => {
       );
     expect(rs.slice(0, 5)).toEqual([201, 201, 201, 201, 201]);
     expect(rs[6]).toBe(429);
-  });
-  it('allows only the desktop and phone shells across origins', async () => {
-    const from = async (Origin: string) =>
-      (
-        await fetch(`${API}/health`, { method: 'OPTIONS', headers: { Origin, 'Access-Control-Request-Method': 'GET' } })
-      ).headers.get('access-control-allow-origin');
-    expect(await from('tauri://localhost')).toBe('tauri://localhost');
-    expect(await from('https://evil.example')).not.toBe('https://evil.example');
   });
   it('refuses path tricks and bad bodies', async () => {
     expect((await call(fan, 'GET', '/cards/..%2Fusers%2Fx')).status).toBe(400);

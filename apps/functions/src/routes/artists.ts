@@ -161,22 +161,20 @@ artists.post('/studio/:artistId/events', async (req, res) => {
   const b = parse(artistEventSchema, req.body);
   const id = newId();
   await limit(`events:${ctx.uid}`, 60, 86400);
-  await db
-    .doc(`events/${id}`)
-    .set({
-      ...b,
-      artistId: aid,
-      artistName: artist.name,
-      organizer: '',
-      source: 'verified',
-      status: 'published',
-      tokens: searchTokens(b.title, artist.name, b.city, b.venueName),
-      createdAt: now(),
-      updatedAt: now(),
-      createdBy: ctx.uid,
-      updatedBy: ctx.uid,
-      archived: false,
-    });
+  await db.doc(`events/${id}`).set({
+    ...b,
+    artistId: aid,
+    artistName: artist.name,
+    organizer: '',
+    source: 'verified',
+    status: 'published',
+    tokens: searchTokens(b.title, artist.name, b.city, b.venueName),
+    createdAt: now(),
+    updatedAt: now(),
+    createdBy: ctx.uid,
+    updatedBy: ctx.uid,
+    archived: false,
+  });
   await emit('event.published', { eventId: id, title: b.title, date: b.date, city: b.city, source: 'verified' });
   await audit(ctx.uid, 'event.publish', `events/${id}`);
   res.status(201).json({ id });
@@ -201,18 +199,16 @@ artists.post('/studio/:artistId/editions', async (req, res) => {
   const e = await must(`events/${b.eventId}`, 'That event');
   if (e.artistId !== aid) fail(403, "Choose one of this artist's events.");
   const id = newId();
-  await db
-    .doc(`editions/${id}`)
-    .set({
-      ...b,
-      artistId: aid,
-      eventTitle: e.title,
-      eventDate: e.date,
-      issued: 0,
-      closed: false,
-      createdAt: now(),
-      createdBy: ctx.uid,
-    });
+  await db.doc(`editions/${id}`).set({
+    ...b,
+    artistId: aid,
+    eventTitle: e.title,
+    eventDate: e.date,
+    issued: 0,
+    closed: false,
+    createdAt: now(),
+    createdBy: ctx.uid,
+  });
   await audit(ctx.uid, 'edition.create', `editions/${id}`, { limit: b.limit });
   res.status(201).json({ id });
 });
@@ -238,18 +234,16 @@ artists.post('/studio/:artistId/sessions', async (req, res) => {
   if (e.artistId !== aid) fail(404, 'That edition was not found.');
   if (e.closed) fail(409, 'This edition is closed.');
   const id = newId();
-  await db
-    .doc(`sessions/${id}`)
-    .set({
-      artistId: aid,
-      editionId: e.id,
-      eventId: e.eventId,
-      station: b.station,
-      secret: randomBytes(32).toString('base64url'),
-      status: 'open',
-      openedBy: ctx.uid,
-      openedAt: now(),
-    });
+  await db.doc(`sessions/${id}`).set({
+    artistId: aid,
+    editionId: e.id,
+    eventId: e.eventId,
+    station: b.station,
+    secret: randomBytes(32).toString('base64url'),
+    status: 'open',
+    openedBy: ctx.uid,
+    openedAt: now(),
+  });
   await audit(ctx.uid, 'session.open', `sessions/${id}`);
   res.status(201).json({ id });
 });
@@ -335,14 +329,12 @@ artists.post('/sign/:id/join', async (req, res) => {
     fail(403, 'This code has expired. Scan the code on the signing table again.', 'qr_expired');
   const e = await must(`editions/${s.editionId}`);
   if (e.closed || e.issued >= e.limit) fail(409, 'This edition is fully issued.', 'sold_out');
-  res
-    .status(201)
-    .json({
-      ...(await request(c.uid, e, { method: 'station', sessionId: s.id })),
-      station: s.station,
-      eventTitle: e.eventTitle,
-      editionName: e.name,
-    });
+  res.status(201).json({
+    ...(await request(c.uid, e, { method: 'station', sessionId: s.id })),
+    station: s.station,
+    eventTitle: e.eventTitle,
+    editionName: e.name,
+  });
 });
 artists.get('/editions/remote', async (req, res) => {
   const c = me(req);

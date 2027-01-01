@@ -8,3 +8,6 @@ onlyBuiltDependencies:
   - protobufjs
   - re2
   - '@firebase/util'
+# Firebase pins an older grpc-js. Lift it past GHSA-m9gg-hp2v-232j until they do.
+overrides:
+  '@grpc/grpc-js@<1.13.6': ^1.13.6
