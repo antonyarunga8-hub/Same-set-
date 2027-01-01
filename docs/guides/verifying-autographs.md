@@ -42,4 +42,4 @@ This is a digital signature kept by Same Set. It is not a blockchain record and 
 
 ## Privacy
 
-The page shows the holder's handle only if their profile is public.
+The page shows the holder's handle only if they made that concert card public.

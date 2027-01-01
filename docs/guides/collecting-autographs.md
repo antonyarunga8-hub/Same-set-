@@ -28,7 +28,7 @@ The autograph appears on the concert card with its edition, number and QR code. 
 
 ## If something goes wrong
 
-- **"This code is out of date."** Table codes change every 30 seconds. Scan the one on display now, not a photo of it.
+- **"This code has expired."** Table codes change every 30 seconds. Scan the one on display now, not a photo of it.
 - **The edition is full or closed.** The artist set that limit and it cannot be raised.
 - **The code is wrong.** Read out the code on your own screen. Each person's is different.
 - **Your request was declined.** The artist can give a reason, which you see in your wallet.

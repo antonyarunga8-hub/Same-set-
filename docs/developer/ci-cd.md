@@ -1,6 +1,6 @@
 # CI/CD
 
-`.github/workflows/ci.yml` runs on every push to `main` and on pull requests.
+`.github/workflows/ci.yml` runs on every push to `main` and `build/**` branches, and on pull requests.
 
 | Job | Steps |
 |---|---|
