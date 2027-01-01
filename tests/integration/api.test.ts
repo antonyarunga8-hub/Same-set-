@@ -361,6 +361,15 @@ describe('matching, connections and messages', () => {
     await ok(fan2, 'POST', `/posts/${id}/react`);
     expect((await ok(fan, 'GET', '/feed')).find((p: any) => p.id === id)).toMatchObject({ reactions: 1, comments: 1 });
   });
+  it('a card for a listed event can be shared once it is not private', async () => {
+    const card = (await ok(fan, 'GET', '/wallet')).find((c: any) => c.eventId);
+    const share = (cardId: string) => call(fan, 'POST', '/posts', { body: 'This night', cardId });
+    expect((await share(card.id)).status).toBe(409);
+    await ok(fan, 'PUT', `/wallet/${card.id}`, { ...card, visibility: 'connections' });
+    expect((await share(card.id)).status).toBe(201);
+    expect((await ok(fan2, 'GET', '/feed')).some((p: any) => p.body === 'This night')).toBe(true);
+    expect((await share('x/../y')).status).toBe(400);
+  });
   it('only the team can post as the artist', async () => {
     expect((await call(fan, 'POST', '/posts', { body: 'I am the artist', artistId: aid })).status).toBe(403);
     await ok(star, 'POST', '/posts', { body: 'Real news', artistId: aid });

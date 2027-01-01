@@ -6,7 +6,7 @@ The Android app is a Capacitor shell around the web app, in `apps/mobile`.
 
 ## Remaining steps
 
-1. Install Android Studio with a current SDK and JDK 21.
+1. Use Node.js 24 or newer for this folder. Capacitor 9 needs it. Install Android Studio with a current SDK and JDK 21.
 2. Set `VITE_API_ORIGIN` and `VITE_PUBLIC_ORIGIN` to the production address in `apps/web/.env.production.local`.
 3. Create the project and copy the app in:
 

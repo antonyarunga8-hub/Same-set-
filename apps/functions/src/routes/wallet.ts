@@ -199,7 +199,10 @@ wallet.post('/media', async (req, res) => {
         .max(11_000_000)
         .regex(/^[A-Za-z0-9+/]+=*$/, 'Not a valid file'),
       purpose: z.enum(PURPOSES),
-      artistId: z.string().max(40).optional(),
+      artistId: z
+        .string()
+        .regex(/^[A-Za-z0-9_-]{1,120}$/)
+        .optional(),
       alt: z.string().trim().max(300).default(''),
       rights: z.enum(['own_work', 'licensed', 'permission']),
       licence: z.string().trim().max(300).default(''),

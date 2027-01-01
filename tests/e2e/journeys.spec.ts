@@ -21,7 +21,7 @@ async function as(browser: Browser, email: string, path = '/app', size?: { width
   await page.goto(`/login?next=${encodeURIComponent(path)}`);
   await page.getByLabel('Email', { exact: true }).fill(email);
   await page.getByLabel('Password', { exact: true }).fill(PASSWORD);
-  await page.getByRole('button', { name: 'Sign in' }).click();
+  await page.getByRole('button', { name: 'Sign in', exact: true }).click();
   await expect(page).toHaveURL(new RegExp(`${path.replace(/[?]/g, '\\?')}`));
   return page;
 }
@@ -84,7 +84,7 @@ test('a fan registers, confirms their email and saves a concert', async ({ page 
   await page.getByLabel('Search your wallet', { exact: true }).fill('zzz');
   await expect(page.getByText('No cards match')).toBeVisible();
   await page.getByLabel('Search your wallet', { exact: true }).fill('placeholder');
-  await page.getByRole('button', { name: 'Timeline' }).click();
+  await page.getByRole('button', { name: 'Timeline', exact: true }).click();
   await expect(page.getByRole('heading', { name: 'The Placeholder Quartet' })).toBeVisible();
 });
 
@@ -101,7 +101,7 @@ test('an artist applies and a person verifies them', async ({ browser }) => {
   await a.getByRole('button', { name: 'Send application' }).click();
   await expect(a.getByText('We are reviewing Sol Synthetic Band')).toBeVisible();
   const s = await as(browser, admin.email, '/admin/verification');
-  await s.getByRole('button', { name: 'Approve' }).click();
+  await s.getByRole('button', { name: 'Approve', exact: true }).click();
   await s
     .getByLabel('How did you confirm this is the artist?', { exact: true })
     .fill('Two independent synthetic signals');
@@ -177,10 +177,10 @@ test('anyone can verify, and a revocation stays visible', async ({ browser, page
   const a = await as(browser, 'e2e_star@example.test', '/studio');
   await a.waitForURL(/\/studio\/[\w-]+/);
   await a.getByRole('link', { name: 'Issued', exact: true }).click();
-  await a.getByRole('button', { name: 'Revoke' }).click();
+  await a.getByRole('button', { name: 'Revoke', exact: true }).click();
   const d = a.getByRole('dialog');
   await d.getByLabel(/Reason/).fill('Issued during a test run');
-  await d.getByRole('button', { name: 'Revoke' }).click();
+  await d.getByRole('button', { name: 'Revoke', exact: true }).click();
   await expect(a.getByRole('cell', { name: 'Revoked' })).toBeVisible();
   await page.reload();
   await expect(page.getByRole('heading', { name: 'This autograph was revoked' })).toBeVisible();
@@ -203,19 +203,19 @@ test('two fans match, connect and talk live', async ({ browser }) => {
   }
   await a.goto('/app/people');
   await expect(a.getByText('You both love Sol Synthetic Band')).toBeVisible();
-  await a.getByRole('button', { name: 'Connect' }).click();
+  await a.getByRole('button', { name: 'Connect', exact: true }).click();
   await b.goto('/app/people');
   await b.getByRole('button', { name: /Requests/ }).click();
-  await b.getByRole('button', { name: 'Accept' }).click();
-  await b.getByRole('button', { name: 'Connections' }).click();
-  await b.getByRole('link', { name: 'Message' }).click();
+  await b.getByRole('button', { name: 'Accept', exact: true }).click();
+  await b.getByRole('button', { name: 'Connections', exact: true }).click();
+  await b.getByRole('link', { name: 'Message', exact: true }).click();
   await b.getByLabel('Message', { exact: true }).fill('Did you hear the encore?');
-  await b.getByRole('button', { name: 'Send' }).click();
+  await b.getByRole('button', { name: 'Send', exact: true }).click();
   await a.goto('/app/messages');
   await a.getByRole('link', { name: /Bo Synthetic/ }).click();
   await expect(a.getByRole('log').getByText('Did you hear the encore?')).toBeVisible();
   await a.getByLabel('Message', { exact: true }).fill('Eleven minutes of it.');
-  await a.getByRole('button', { name: 'Send' }).click();
+  await a.getByRole('button', { name: 'Send', exact: true }).click();
   await expect(b.getByRole('log').getByText('Eleven minutes of it.')).toBeVisible();
   await a.goto('/app/community');
   await a.getByLabel('Share with your connections', { exact: true }).fill('Best night of the year.');

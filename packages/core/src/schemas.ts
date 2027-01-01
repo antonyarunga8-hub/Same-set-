@@ -46,6 +46,8 @@ export const PERSONALITY_QUESTIONS = [
 ] as const;
 
 const s = (max: number, min = 0) => z.string().trim().min(min).max(max);
+/** A record ID. IDs become database paths, so slashes and dots never get through. A card for a listed event is named `<member>_<event>`. */
+const recordId = z.string().regex(/^[A-Za-z0-9_-]{1,120}$/, 'Not a valid ID');
 const list = (max: number, len = 80) =>
   z
     .array(s(len, 1))
@@ -125,7 +127,7 @@ export const memorySchema = z.object({
 export type Memory = z.infer<typeof memorySchema>;
 
 export const walletCardSchema = z.object({
-  eventId: z.string().max(40).nullable().default(null),
+  eventId: recordId.nullable().default(null),
   artistName: s(120, 1),
   concertName: s(160, 1),
   tour: s(160).default(''),
@@ -208,16 +210,16 @@ export const artistEventSchema = z.object({
 export const communityEventSchema = artistEventSchema.extend({ artistName: s(120, 1) });
 export const editionSchema = z.object({
   name: s(120, 1),
-  eventId: z.string().min(1).max(40),
+  eventId: recordId,
   limit: z.number().int().min(1).max(100000),
   message: s(200).default(''),
   remoteAllowed: z.boolean().default(false),
 });
 export const postSchema = z.object({
   body: s(2000, 1),
-  cardId: z.string().max(40).nullable().default(null),
-  communityId: z.string().max(60).nullable().default(null),
-  artistId: z.string().max(40).nullable().default(null),
+  cardId: recordId.nullable().default(null),
+  communityId: recordId.nullable().default(null),
+  artistId: recordId.nullable().default(null),
 });
 export const reportSchema = z.object({
   targetType: z.enum(['user', 'post', 'comment', 'message', 'event', 'autograph', 'artist']),
