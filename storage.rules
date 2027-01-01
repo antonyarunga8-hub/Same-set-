@@ -1,0 +1,5 @@
+rules_version = '2';
+// Uploads are re-encoded and written by the API; downloads are permission-checked at /api/media/:id.
+service firebase.storage {
+  match /b/{bucket}/o { match /{allPaths=**} { allow read, write: if false; } }
+}
