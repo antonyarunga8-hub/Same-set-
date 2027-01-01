@@ -1,0 +1,27 @@
+# Same Set documentation
+
+| If you are | Start with |
+|---|---|
+| A fan, artist or staff member | [Guides](guides/getting-started.md). The same files appear in the app under Help |
+| A developer | [Install and run](developer/setup.md), then [Architecture](developer/architecture.md) |
+| Deploying Same Set | [Deployment](developer/deployment.md) and [Environment variables](developer/environment.md) |
+| Running Same Set | [Operations](operations/README.md) |
+| Checking what is finished | [Completion ledger](product/completion-ledger.md) |
+
+## Guides
+
+**Everyone:** [Getting started](guides/getting-started.md) · [Privacy and your data](guides/privacy-and-your-data.md) · [Terms](guides/terms.md) · [Check an autograph](guides/verifying-autographs.md) · [Artist verification](guides/artist-verification.md)
+
+**Fans:** [Create your account](guides/fan-registration.md) · [Concert wallet](guides/concert-wallet.md) · [Save a memory](guides/concert-memories.md) · [Collect an autograph](guides/collecting-autographs.md) · [Connect with people](guides/connecting-with-people.md) · [Music matching](guides/music-matching.md) · [Humour and concert style](guides/humour-and-personality.md) · [Find a concert](guides/finding-concerts.md) · [Messages and communities](guides/messages-and-communities.md)
+
+**Artists:** [Apply](guides/artist-onboarding.md) · [Artist studio](guides/autograph-studio.md) · [Issue autographs](guides/issuing-autographs.md) · [Manage your team](guides/artist-team.md)
+
+**Staff:** [Administration handbook](guides/admin-handbook.md) · [Autograph disputes](guides/autograph-disputes.md) · [Moderation and support](guides/moderation-and-support.md) · [Relationships](guides/crm.md) · [Content](guides/cms.md) · [Campaigns](guides/campaigns.md) · [Marketing calendar](guides/marketing-calendar.md) · [Automations](guides/automations.md) · [AI marketing team](guides/ai-marketing.md)
+
+## Developers
+
+[Setup](developer/setup.md) · [Architecture](developer/architecture.md) · [Environment variables](developer/environment.md) · [Data model](developer/data-model.md) · [Security rules](developer/security-rules.md) · [API](developer/api.md) · [AI](developer/ai.md) · [Integrations](developer/integrations.md) · [Errors and logging](developer/errors-and-logging.md) · [Testing](developer/testing.md) · [CI/CD](developer/ci-cd.md) · [Deployment](developer/deployment.md) · [Backup and recovery](developer/backup-and-recovery.md) · [Troubleshooting](developer/troubleshooting.md) · [Decisions](decisions/README.md) · [Technical assessment](product/technical-assessment.md)
+
+## Platforms
+
+[Web](platforms/web.md) · [Android](platforms/android.md) · [iOS](platforms/ios.md) · [Windows](platforms/windows.md) · [macOS](platforms/macos.md) · [Linux](platforms/linux.md)
