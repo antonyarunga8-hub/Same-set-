@@ -12,7 +12,7 @@
 
 `.github/workflows/platforms.yml` compiles the Windows, macOS, Linux, Android and iOS shells. It runs on `platform/**` branches or when someone starts it. Nothing it builds is signed.
 
-`.github/workflows/screenshots.yml` captures the documentation screenshots from the running app on a `screenshots/**` branch and commits them there. It is the only workflow that can write to the repository, and it refuses to run on `main`.
+`.github/workflows/screenshots.yml` captures the screenshots from the running app, and one of the Linux desktop app, on a `screenshots/**` branch and commits them there. It is the only workflow that can write to the repository, and it refuses to run on `main`.
 
 ## Deployment from GitHub
 

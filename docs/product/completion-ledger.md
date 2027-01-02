@@ -27,7 +27,7 @@ What is finished, what is not, and how we know. Update this file with every rele
 
 ## Quality
 
-Checked on 2 January 2027, on GitHub's machines, for commit `a7def8e`.
+Checked on 2 January 2027, on GitHub's machines. The [Actions page](https://github.com/antonyarunga8-hub/Same-set-/actions) has the newest results.
 
 | Check | State |
 |---|---|
@@ -36,7 +36,8 @@ Checked on 2 January 2027, on GitHub's machines, for commit `a7def8e`.
 | Browser journeys, Chromium | 9 of 9 passed. Locally, the last full run stopped at the signing table when a request hung. The app now times out such requests and no longer waits for them |
 | Lint, types, production build, deployment files, secret scan | Passed |
 | Known vulnerabilities in shipped packages | None high. One moderate: `uuid` inside `firebase-admin`, in a function we do not call. Update when Google does |
-| Screenshots | 31 captured from the running app and looked at |
+| Screenshots | 104 captured from the running app in its real empty state (15 are also copied into the featured and mobile folders), and 32 for the guides with test data. Every main page is opened on a computer and a phone and fails the run if it scrolls sideways, breaks or does not load. Passed |
+| Logo and icons | Done. 15 versions as vector SVG and PNG, in the web app, the desktop icons and the phone projects. No trademark search |
 | Load, Safari, Firefox, real devices, assistive technology | Not done |
 | Outside security review | Not done |
 
@@ -45,7 +46,8 @@ Checked on 2 January 2027, on GitHub's machines, for commit `a7def8e`.
 | Platform | State |
 |---|---|
 | Web and PWA | Built and tested in Chromium |
-| Windows, macOS, Linux | Compile and package in GitHub Actions. Unsigned. Nobody has used the installed apps, and there is no desktop screenshot |
+| Linux | Compiles and packages in GitHub Actions. Opens there and shows the homepage. Unsigned, and nobody has used it |
+| Windows, macOS | Compile and package in GitHub Actions. Unsigned. Nobody has opened the installed apps |
 | Android | Debug app compiles in GitHub Actions. Never run on a phone or emulator |
 | iOS | Compiles for the simulator in GitHub Actions, unsigned. Never run |
 
@@ -57,7 +59,8 @@ Checked on 2 January 2027, on GitHub's machines, for commit `a7def8e`.
 | CI | Running and passing |
 | Deployment | Not done. Needs a Firebase project on a paid plan |
 | Licence | Not chosen by the owner |
-| Repository description, topics and default branch | Need the owner's GitHub sign-in |
+| Repository description and topics | Done |
+| Default branch | Still `build/v0.1`, kept equal to `main`. The owner can switch it to `main` in the repository settings |
 
 ## Open items, in order
 

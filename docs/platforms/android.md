@@ -20,7 +20,7 @@ pnpm --filter @same-set/mobile open:android
 5. Add App Links so scanned codes open the app. Host `assetlinks.json` with your signing fingerprint.
 6. Register the app in Firebase App Check with Play Integrity, and connect it through the Capacitor App Check plugin. Until then the API refuses the app when App Check is enforced.
 7. For push, add the Capacitor push plugin and `google-services.json`. Web push does not work inside the shell.
-8. Create icons from `assets/brand/app-icon-1024.png`.
+8. Run `node scripts/mobile-branding.mjs` to put in the icon and launch screen.
 9. Create an upload key and keep it out of the repository. Build an App Bundle and use the internal testing track.
 
 ## Test on a device

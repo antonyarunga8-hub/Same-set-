@@ -8,6 +8,12 @@
 | Running Same Set | [Operations](operations/README.md) |
 | Checking what is finished | [Completion ledger](product/completion-ledger.md) |
 
+## Overview
+
+[Product overview](PRODUCT_OVERVIEW.md) · [Features](FEATURES.md) · [User guides by role](USER_GUIDES.md) · [Architecture](ARCHITECTURE.md) · [Development setup](DEVELOPMENT_SETUP.md) · [Testing](TESTING.md) · [Deployment](DEPLOYMENT.md) · [Cross-platform support](CROSS_PLATFORM_SUPPORT.md) · [Security and privacy](SECURITY_AND_PRIVACY.md) · [Known limitations](KNOWN_LIMITATIONS.md)
+
+**Brand and pictures:** [Brand guidelines](brand/BRAND_GUIDELINES.md) · [Asset index](../assets/ASSET_INDEX.md) · [Screenshot index](../assets/screenshots/SCREENSHOT_INDEX.md)
+
 ## Guides
 
 **Everyone:** [Getting started](guides/getting-started.md) · [Privacy and your data](guides/privacy-and-your-data.md) · [Terms](guides/terms.md) · [Check an autograph](guides/verifying-autographs.md) · [Artist verification](guides/artist-verification.md)

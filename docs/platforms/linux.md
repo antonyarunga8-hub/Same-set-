@@ -1,6 +1,6 @@
 # Linux
 
-**Status: compiles and packages in GitHub Actions**, on Ubuntu 22.04. Nobody has used the installed app yet. Use the **Platforms** workflow, or build on Linux.
+**Status: compiles, packages and opens in GitHub Actions**, on Ubuntu 22.04. [This picture](../../assets/screenshots/desktop/linux-desktop-app.jpg) is its window, showing the homepage without a server. Nobody has used the installed app yet. Use the **Platforms** workflow, or build on Linux.
 
 Install the system packages first (Debian and Ubuntu):
 

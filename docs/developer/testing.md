@@ -5,7 +5,7 @@
 | Unit | `pnpm test` | Matching, roles, sealing format, calendar, conditions |
 | Rules and integration | `pnpm test:emulated` | Security rules, and the real API on emulators: permissions, signing, tampering, privacy, automation, moderation, deletion |
 | Browser | `pnpm test:e2e` | Whole journeys in Chromium against the running app |
-| Screenshots | `pnpm screenshots` | Captures `assets/screenshots` from the running app |
+| Screenshots | `pnpm screenshots` | Opens every main page on a computer and a phone, fails on script errors, failed loads and sideways scrolling, and captures `assets/screenshots` |
 
 All of them use synthetic people on `example.test` addresses and the project ID `demo-same-set`, which Firebase will not connect to a real project.
 

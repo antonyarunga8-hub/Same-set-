@@ -43,12 +43,12 @@ A yellow strip says this is a test environment. The fan account has concert card
 | `tests` | Rules, integration and browser tests, fixtures, screenshots |
 | `docs` | Documentation. `docs/guides` also appears inside the app |
 | `assets` | Brand files, screenshots and the marketing calendar |
-| `scripts` | Emulator launcher, index generator, icons, signing key |
+| `scripts` | Emulator launcher, index generator, logo and icons, signing key |
 
 ## After changing something
 
 - API code: run `pnpm build:functions`. The emulator reloads it.
 - A field with a filter in `resources.ts`, or a new query: run `pnpm indexes`.
-- The icon: run `pnpm icons`.
+- The logo or an icon: change `scripts/brand/build.mjs`, then run `pnpm brand`.
 
 See [Troubleshooting](troubleshooting.md) if something does not start.
