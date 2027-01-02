@@ -14,30 +14,30 @@ Screenshots show a test environment. Every person, artist and event in them is s
 | [screenshots/admin/moderation-queue.jpg](screenshots/admin/moderation-queue.jpg) | jpeg | 1440 x 900 | 91 KB | Captured from the running app with synthetic data |
 | [screenshots/ai-matching/music-and-humour-matching.jpg](screenshots/ai-matching/music-and-humour-matching.jpg) | jpeg | 1440 x 900 | 80 KB | Captured from the running app with synthetic data |
 | [screenshots/artist-dashboard/artist-dashboard.jpg](screenshots/artist-dashboard/artist-dashboard.jpg) | jpeg | 1440 x 900 | 95 KB | Captured from the running app with synthetic data |
-| [screenshots/autograph-studio/issued-autographs.jpg](screenshots/autograph-studio/issued-autographs.jpg) | jpeg | 1440 x 900 | 94 KB | Captured from the running app with synthetic data |
+| [screenshots/autograph-studio/issued-autographs.jpg](screenshots/autograph-studio/issued-autographs.jpg) | jpeg | 1440 x 900 | 93 KB | Captured from the running app with synthetic data |
 | [screenshots/autograph-studio/signing-an-autograph.jpg](screenshots/autograph-studio/signing-an-autograph.jpg) | jpeg | 1440 x 900 | 69 KB | Captured from the running app with synthetic data |
 | [screenshots/autograph-studio/signing-table.jpg](screenshots/autograph-studio/signing-table.jpg) | jpeg | 1440 x 900 | 103 KB | Captured from the running app with synthetic data |
 | [screenshots/cms/content-editor.jpg](screenshots/cms/content-editor.jpg) | jpeg | 1440 x 900 | 93 KB | Captured from the running app with synthetic data |
 | [screenshots/cms/content-list.jpg](screenshots/cms/content-list.jpg) | jpeg | 1440 x 900 | 90 KB | Captured from the running app with synthetic data |
-| [screenshots/concert-wallet/concert-memory-with-autograph.jpg](screenshots/concert-wallet/concert-memory-with-autograph.jpg) | jpeg | 1440 x 900 | 143 KB | Captured from the running app with synthetic data |
-| [screenshots/concert-wallet/concert-wallet-dashboard.jpg](screenshots/concert-wallet/concert-wallet-dashboard.jpg) | jpeg | 1440 x 900 | 112 KB | Captured from the running app with synthetic data |
-| [screenshots/concert-wallet/concert-wallet-light-theme.jpg](screenshots/concert-wallet/concert-wallet-light-theme.jpg) | jpeg | 1440 x 900 | 118 KB | Captured from the running app with synthetic data |
+| [screenshots/concert-wallet/concert-memory-with-autograph.jpg](screenshots/concert-wallet/concert-memory-with-autograph.jpg) | jpeg | 1440 x 900 | 142 KB | Captured from the running app with synthetic data |
+| [screenshots/concert-wallet/concert-wallet-dashboard.jpg](screenshots/concert-wallet/concert-wallet-dashboard.jpg) | jpeg | 1440 x 900 | 113 KB | Captured from the running app with synthetic data |
+| [screenshots/concert-wallet/concert-wallet-light-theme.jpg](screenshots/concert-wallet/concert-wallet-light-theme.jpg) | jpeg | 1440 x 900 | 119 KB | Captured from the running app with synthetic data |
 | [screenshots/concert-wallet/lifetime-music-timeline.jpg](screenshots/concert-wallet/lifetime-music-timeline.jpg) | jpeg | 1440 x 900 | 94 KB | Captured from the running app with synthetic data |
 | [screenshots/crm/campaigns.jpg](screenshots/crm/campaigns.jpg) | jpeg | 1440 x 900 | 129 KB | Captured from the running app with synthetic data |
 | [screenshots/crm/marketing-calendar.jpg](screenshots/crm/marketing-calendar.jpg) | jpeg | 1440 x 900 | 134 KB | Captured from the running app with synthetic data |
 | [screenshots/crm/relationships.jpg](screenshots/crm/relationships.jpg) | jpeg | 1440 x 900 | 118 KB | Captured from the running app with synthetic data |
-| [screenshots/fan-dashboard/fan-dashboard.jpg](screenshots/fan-dashboard/fan-dashboard.jpg) | jpeg | 1440 x 900 | 152 KB | Captured from the running app with synthetic data |
-| [screenshots/mobile/mobile-concert-card.jpg](screenshots/mobile/mobile-concert-card.jpg) | jpeg | 780 x 1688 | 132 KB | Captured from the running app with synthetic data |
+| [screenshots/fan-dashboard/fan-dashboard.jpg](screenshots/fan-dashboard/fan-dashboard.jpg) | jpeg | 1440 x 900 | 153 KB | Captured from the running app with synthetic data |
+| [screenshots/mobile/mobile-concert-card.jpg](screenshots/mobile/mobile-concert-card.jpg) | jpeg | 780 x 1688 | 131 KB | Captured from the running app with synthetic data |
 | [screenshots/mobile/mobile-home.jpg](screenshots/mobile/mobile-home.jpg) | jpeg | 780 x 1688 | 139 KB | Captured from the running app with synthetic data |
-| [screenshots/mobile/mobile-wallet.jpg](screenshots/mobile/mobile-wallet.jpg) | jpeg | 780 x 1688 | 160 KB | Captured from the running app with synthetic data |
+| [screenshots/mobile/mobile-wallet.jpg](screenshots/mobile/mobile-wallet.jpg) | jpeg | 780 x 1688 | 162 KB | Captured from the running app with synthetic data |
 | [screenshots/social-connections/community-feed.jpg](screenshots/social-connections/community-feed.jpg) | jpeg | 1440 x 900 | 86 KB | Captured from the running app with synthetic data |
 | [screenshots/social-connections/connections.jpg](screenshots/social-connections/connections.jpg) | jpeg | 1440 x 900 | 56 KB | Captured from the running app with synthetic data |
-| [screenshots/social-connections/messages.jpg](screenshots/social-connections/messages.jpg) | jpeg | 1440 x 900 | 75 KB | Captured from the running app with synthetic data |
-| [screenshots/web/artist-profile.jpg](screenshots/web/artist-profile.jpg) | jpeg | 1440 x 900 | 103 KB | Captured from the running app with synthetic data |
-| [screenshots/web/autograph-verification.jpg](screenshots/web/autograph-verification.jpg) | jpeg | 1440 x 900 | 85 KB | Captured from the running app with synthetic data |
+| [screenshots/social-connections/messages.jpg](screenshots/social-connections/messages.jpg) | jpeg | 1440 x 900 | 77 KB | Captured from the running app with synthetic data |
+| [screenshots/web/artist-profile.jpg](screenshots/web/artist-profile.jpg) | jpeg | 1440 x 900 | 104 KB | Captured from the running app with synthetic data |
+| [screenshots/web/autograph-verification.jpg](screenshots/web/autograph-verification.jpg) | jpeg | 1440 x 900 | 84 KB | Captured from the running app with synthetic data |
 | [screenshots/web/concert-discovery.jpg](screenshots/web/concert-discovery.jpg) | jpeg | 1440 x 900 | 96 KB | Captured from the running app with synthetic data |
 | [screenshots/web/homepage.jpg](screenshots/web/homepage.jpg) | jpeg | 1440 x 900 | 96 KB | Captured from the running app with synthetic data |
 | [screenshots/web/registration.jpg](screenshots/web/registration.jpg) | jpeg | 1440 x 900 | 64 KB | Captured from the running app with synthetic data |
-| [wallet-cards/shared-concert-card.jpg](wallet-cards/shared-concert-card.jpg) | jpeg | 1000 x 1400 | 148 KB | Exported by the app itself |
+| [wallet-cards/shared-concert-card.jpg](wallet-cards/shared-concert-card.jpg) | jpeg | 1000 x 1400 | 149 KB | Exported by the app itself |
 
 Fonts: Anybody and Familjen Grotesk, both under the SIL Open Font License 1.1, installed from npm. Interface icons: Lucide, ISC licence.
