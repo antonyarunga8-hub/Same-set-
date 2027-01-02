@@ -62,6 +62,22 @@ Errors look like `{ "error": "A sentence for people", "code": "a_code_for_progra
 
 `GET /matches`, `GET /matches/:uid`, `POST /matches/:uid/starters`, `GET /connections`, `POST|DELETE /connections/:uid`, `POST /connections/:uid/accept`, `POST|DELETE /blocks/:uid`, `GET /conversations`, `POST /messages/:uid`, `POST /conversations/:uid/(read|accept|decline)`, `GET /feed`, `POST /posts`, `DELETE /posts/:id`, `POST /posts/:id/react`, `GET|POST /posts/:id/comments`, `GET|POST /communities`, `POST /communities/:id/(join|leave)`, `POST /follow/:artistId`, `GET /following`, `POST /reports`
 
+## Music
+
+`GET /music`, `PUT /music/prefs`, `POST /music/:provider/start`, `/finish`, `POST /music/:provider/sync/:stage` (one part per request, so progress is real), `DELETE /music/:provider`, `POST /music/import`, `/import/done`, `GET /music/analytics?from=&to=&by=&source=`, `GET /people/:handle/music`
+
+## Payments
+
+`GET /pay`, `POST /pay/checkout` (send the same `requestId` again and you get the same payment), `GET /pay/payments/:id` (asks the provider), `POST /pay/memberships/:id/(cancel|resume)`, `DELETE /pay/memberships/:id/card`, `POST /pay/passes/:code/use`, `GET /studio/:id/earnings`, `PUT /studio/:id/payout-method`, `POST /studio/:id/payouts`
+
+Webhooks: `POST /public/hooks/(paystack|paypal)`, `POST /public/hooks/mpesa/:id/:code`. Each is checked, then used only as a reason to ask the provider.
+
+## Academy
+
+`GET /academy`, `/academy/courses/:slug`, `POST …/enrol`, `…/lessons/:id`, `…/quiz/:id`, `POST /academy/attempts/:id`, `GET|POST …/practical/:id`, `PUT /academy/me`, `POST /academy/sessions`, `GET|POST /academy/portfolio`, `POST /academy/tutor`, `POST /academy/certificates`, `GET /verify/certificate/:code` (public), `GET|POST /academy/mentoring`, `POST /academy/cohorts/join`
+
+Files: `POST /files?purpose=&rights=&name=` with the file as the body, `GET|DELETE /files/:id`, `GET /sounds`, `PUT /sounds/saved`
+
 ## Staff
 
 `/staff/r/:resource` works the same for `crm`, `tickets`, `venues`, `events`, `content`, `campaigns`, `calendar` and `automations`:
@@ -73,6 +89,8 @@ Errors look like `{ "error": "A sentence for people", "code": "a_code_for_progra
 | `GET|PATCH /staff/r/:resource/:id` | Read with history, or change |
 | `POST /staff/r/:resource/:id/note` | Log a contact |
 
-Others: `/staff/applications`, `/staff/artists/:id/verification`, `/staff/users`, `/staff/reports`, `/staff/autographs`, `/staff/media`, `/staff/audit`, `/staff/analytics`, `/staff/ai`, `/staff/events/import`, `/staff/automations/(install|runs|tick|test)`, `/staff/calendar/install`, `/staff/r/content/:id/restore/:version`.
+`sounds` and `offers` are two more of these resources.
+
+Others: `/staff/applications`, `/staff/artists/:id/verification`, `/staff/users`, `/staff/reports`, `/staff/autographs`, `/staff/media`, `/staff/audit`, `/staff/analytics`, `/staff/ai`, `/staff/events/import`, `/staff/automations/(install|runs|tick|test)`, `/staff/calendar/install`, `/staff/music`, `/staff/finance/(payments|refunds|payouts|reconcile|alerts)`, `/staff/academy/(queue|submissions|cohorts|certificates|courses|analytics|install)`, `/staff/r/content/:id/restore/:version`.
 
 Request shapes are the zod schemas in `packages/core/src/schemas.ts` and `resources.ts`.

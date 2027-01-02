@@ -18,11 +18,17 @@
 
 **Everyone:** [Getting started](guides/getting-started.md) · [Privacy and your data](guides/privacy-and-your-data.md) · [Terms](guides/terms.md) · [Check an autograph](guides/verifying-autographs.md) · [Artist verification](guides/artist-verification.md)
 
-**Fans:** [Create your account](guides/fan-registration.md) · [Concert wallet](guides/concert-wallet.md) · [Save a memory](guides/concert-memories.md) · [Collect an autograph](guides/collecting-autographs.md) · [Connect with people](guides/connecting-with-people.md) · [Music matching](guides/music-matching.md) · [Humour and concert style](guides/humour-and-personality.md) · [Find a concert](guides/finding-concerts.md) · [Messages and communities](guides/messages-and-communities.md)
+**Fans:** [Create your account](guides/fan-registration.md) · [Concert wallet](guides/concert-wallet.md) · [Save a memory](guides/concert-memories.md) · [Collect an autograph](guides/collecting-autographs.md) · [Connect with people](guides/connecting-with-people.md) · [Humour and concert style](guides/humour-and-personality.md) · [Find a concert](guides/finding-concerts.md) · [Messages and communities](guides/messages-and-communities.md)
 
-**Artists:** [Apply](guides/artist-onboarding.md) · [Artist studio](guides/autograph-studio.md) · [Issue autographs](guides/issuing-autographs.md) · [Manage your team](guides/artist-team.md)
+**Music:** [Spotify](guides/connecting-spotify.md) · [Apple Music](guides/connecting-apple-music.md) · [Shazam](guides/shazam.md) · [Syncing](guides/music-synchronization.md) · [Your listening](guides/listening-analytics.md) · [Same Set Match](guides/music-matching.md) · [Music privacy](guides/music-privacy.md)
 
-**Staff:** [Administration handbook](guides/admin-handbook.md) · [Autograph disputes](guides/autograph-disputes.md) · [Moderation and support](guides/moderation-and-support.md) · [Relationships](guides/crm.md) · [Content](guides/cms.md) · [Campaigns](guides/campaigns.md) · [Marketing calendar](guides/marketing-calendar.md) · [Automations](guides/automations.md) · [AI marketing team](guides/ai-marketing.md)
+**Paying:** [Ways to pay](guides/payment-methods.md) · [Cards](guides/paying-by-card.md) · [Apple Pay](guides/apple-pay.md) · [M-Pesa](guides/mpesa.md) · [Airtel Money](guides/airtel-money.md) · [PayPal](guides/paypal.md) · [Plans](guides/subscriptions.md) · [Refunds](guides/refunds-and-billing.md) · [Fix a problem](guides/troubleshooting.md)
+
+**Academy:** [Learn](guides/academy-students.md) · [DJ Studio](guides/dj-studio.md) · [Checkpoints](guides/academy-assessment.md) · [AI tutor](guides/ai-tutor.md) · [Artist development](guides/artist-development.md) · [Sound library](guides/sound-library.md)
+
+**Artists:** [Apply](guides/artist-onboarding.md) · [Artist studio](guides/autograph-studio.md) · [Issue autographs](guides/issuing-autographs.md) · [Manage your team](guides/artist-team.md) · [Earnings](guides/artist-payouts.md) · [Payoneer](guides/payoneer.md)
+
+**Staff:** [Administration handbook](guides/admin-handbook.md) · [Finance](guides/finance-handbook.md) · [Teaching](guides/academy-instructors.md) · [Licensing sounds](guides/asset-licensing.md) · [Autograph disputes](guides/autograph-disputes.md) · [Moderation and support](guides/moderation-and-support.md) · [Relationships](guides/crm.md) · [Content](guides/cms.md) · [Campaigns](guides/campaigns.md) · [Marketing calendar](guides/marketing-calendar.md) · [Automations](guides/automations.md) · [AI marketing team](guides/ai-marketing.md)
 
 ## Developers
 
@@ -30,4 +36,4 @@
 
 ## Platforms
 
-[Web](platforms/web.md) · [Android](platforms/android.md) · [iOS](platforms/ios.md) · [Windows](platforms/windows.md) · [macOS](platforms/macos.md) · [Linux](platforms/linux.md)
+[Web](platforms/web.md) · [Audio and devices](platforms/audio.md) · [Android](platforms/android.md) · [iOS](platforms/ios.md) · [Windows](platforms/windows.md) · [macOS](platforms/macos.md) · [Linux](platforms/linux.md)

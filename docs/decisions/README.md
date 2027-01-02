@@ -65,3 +65,43 @@ Each record says what was chosen, why, and what it costs.
 **Why:** No licensed photography exists, and using artist images without rights is not acceptable.
 
 **Cost:** Cards do not show the actual show unless the fan adds a photo.
+
+## 9. Real listening time comes from files, not connections
+
+**Chosen:** Analytics count plays from files members download from Spotify and Apple. Connected accounts show lists only.
+
+**Why:** Neither service supplies listening time to apps, and Spotify forbids analysing what it does supply. An estimate would look like a fact.
+
+**Cost:** Members must ask for a file and wait for it.
+
+## 10. Ask the provider, every time
+
+**Chosen:** A payment succeeds only when our server asks the provider and the amount matches. Webhooks and browsers only prompt the question.
+
+**Why:** Webhooks can be forged, M-Pesa does not sign its own, and a return address proves nothing.
+
+**Cost:** One more request for each payment, and a few seconds of waiting.
+
+## 11. Hosted payment pages
+
+**Chosen:** Paystack and PayPal collect payment details on their own pages.
+
+**Why:** Card numbers never touch Same Set, which keeps the security burden small.
+
+**Cost:** Members leave the app for a moment, and we do not control the look of that page.
+
+## 12. Practice music made by our own code
+
+**Chosen:** The practice tracks, loops and stems are generated from instructions in `packages/core/src/tracks.ts`.
+
+**Why:** Every sound has a certain owner. Tempo, key and beats are known exactly, so the studio's analysis can be tested against the truth.
+
+**Cost:** They sound like practice material, not records.
+
+## 13. Courses need two people
+
+**Chosen:** Nobody can verify or publish a course they edited, and the starter courses arrive under review.
+
+**Why:** Teaching a mistake to many people is worse than opening a week later.
+
+**Cost:** A team of one cannot open a course.

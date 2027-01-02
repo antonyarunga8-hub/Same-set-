@@ -28,6 +28,14 @@ Put these in `apps/functions/.env.<project-id>`. They are copied into the deploy
 | `AI_INPUT_USD_PER_MTOK`, `AI_OUTPUT_USD_PER_MTOK` | `4`, `20` | Prices used for the budget. Update when prices change |
 | `AUTOGRAPH_PREVIOUS_PUBLIC_KEYS` | empty | Old public keys, comma separated, after a rotation |
 | `USE_AI_SECRET`, `USE_TICKETMASTER_SECRET` | `false` | Set to `true` once the secret exists |
+| `PUBLIC_ORIGIN` | none | The public address. Payments return here, and M-Pesa sends its answers here |
+| `WEB_ORIGINS` | empty | Extra addresses that may call the API from a browser, for the shells |
+| `SPOTIFY_CLIENT_ID`, `SPOTIFY_REDIRECT_URI` | empty | The address must end in `/app/music/spotify` and match Spotify's dashboard exactly |
+| `APPLE_TEAM_ID`, `APPLE_MUSIC_KEY_ID` | empty | From the Apple Developer account |
+| `MPESA_CONSUMER_KEY`, `MPESA_SHORTCODE`, `MPESA_TILL` | empty | From Safaricom Daraja. Set the till only for Buy Goods |
+| `PAYPAL_CLIENT_ID`, `PAYPAL_WEBHOOK_ID` | empty | From the PayPal developer dashboard |
+| `MPESA_LIVE`, `PAYPAL_LIVE` | `false` | `true` moves from the provider's test system to real money |
+| `USE_SPOTIFY_SECRET`, `USE_APPLE_MUSIC_SECRET`, `USE_PAYSTACK_SECRET`, `USE_PAYSTACK_WEBHOOK_SECRET`, `USE_MPESA_SECRET`, `USE_PAYPAL_SECRET` | `false` | Set each to `true` once its secrets exist |
 
 ## Secrets
 
@@ -37,7 +45,19 @@ Stored in Google Secret Manager.
 node scripts/new-signing-key.mjs | firebase functions:secrets:set AUTOGRAPH_SIGNING_KEY --data-file -
 firebase functions:secrets:set ANTHROPIC_API_KEY
 firebase functions:secrets:set TICKETMASTER_API_KEY
+node -e "process.stdout.write(require('crypto').randomBytes(32).toString('base64'))" | firebase functions:secrets:set TOKEN_ENCRYPTION_KEY --data-file -
+firebase functions:secrets:set SPOTIFY_CLIENT_SECRET
+firebase functions:secrets:set APPLE_MUSIC_PRIVATE_KEY
+firebase functions:secrets:set PAYSTACK_SECRET_KEY
+firebase functions:secrets:set PAYSTACK_WEBHOOK_SECRET
+firebase functions:secrets:set MPESA_CONSUMER_SECRET
+firebase functions:secrets:set MPESA_PASSKEY
+firebase functions:secrets:set PAYPAL_CLIENT_SECRET
 ```
+
+Set only the ones you use. `APPLE_MUSIC_PRIVATE_KEY` is the `.p8` file in base64.
+
+`TOKEN_ENCRYPTION_KEY` locks music tokens, saved card codes and payout details. If it is lost or changed, members must connect their music again, renewals need a new payment, and artists must enter payout details again.
 
 `AUTOGRAPH_SIGNING_KEY` is the most valuable secret in the system. Whoever holds it can forge autographs. Give access to the functions service account and nobody else.
 

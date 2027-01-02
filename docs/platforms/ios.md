@@ -12,6 +12,10 @@
 6. Use App Attest for App Check, and the Capacitor push plugin with an APNs key for push.
 7. Test on an iPhone and an iPad with Apple Pencil, then send to TestFlight.
 
+## Paying
+
+Apple requires digital purchases in an iPhone app to use in-app purchase, which is not built. The app hides everything for sale. Music accounts are connected on the website.
+
 ## Review risks
 
 Apple may reject a thin web shell. Native camera scanning and push help. Account deletion, blocking, reporting and moderation are required for social apps, and exist.

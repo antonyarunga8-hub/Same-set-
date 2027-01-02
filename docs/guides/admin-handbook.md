@@ -25,6 +25,8 @@ How the admin area works, who can do what, and the daily routine.
 | Support Agent | Tickets, and reading contacts and members |
 | Moderator | Reports and suspensions through reports |
 | Analyst | Read-only figures and contacts |
+| Finance Viewer, Finance Manager | Payments. See the [finance handbook](finance-handbook.md) |
+| Academy Editor, Reviewer, Instructor, Mentor, Administrator | Courses and learners. See [Teach in the Academy](academy-instructors.md) |
 
 The server checks every request. Hiding a menu is never the protection.
 
@@ -42,6 +44,9 @@ You cannot change your own roles, and the last Super Administrator cannot be rem
 3. **Support**: answer, then set a status.
 4. **Artist verification**: see [How artist verification works](artist-verification.md).
 5. **Automation runs**: retry or investigate anything marked Failed.
+6. **Music connections**: see whether Spotify and Apple Music are answering. It shows failures and consent changes, never what anyone listens to.
+7. **Payments**: alerts first, then refunds and payouts. Finance roles only.
+8. **Teaching**: work waiting for review. Oldest first.
 
 ## What you should see
 

@@ -9,6 +9,8 @@ Purpose: keep personal data only as long as there is a reason. Periods below are
 | Relationship records with no contact | 24 months, then archive or delete | Manual review each quarter |
 | Exports on staff computers | 30 days | Each person |
 | Automation history | 90 days | Not automated yet |
+| Payments, refunds, payouts | As long as tax law requires. Ask an accountant | Kept after account deletion, without the profile |
+| Practical work files | Until the learner deletes them or the account | Automatic on request |
 | Audit log, autographs | Kept | Needed to prove history |
 
 ## When someone asks for deletion

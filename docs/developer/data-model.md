@@ -25,6 +25,20 @@ Clients read `notifications`, their own `conversations` and `messages`, publishe
 | `reports/{id}`, `tickets/{id}` | status, subject | | Reporter's or requester's account deleted |
 | `crmContacts`, `campaigns`, `calendar`, `content`, `venues`, `automations` | Defined in `resources.ts` | `history/{id}` on each | Archived, not deleted |
 | `outbox`, `automationRuns` | type, status, attempts | Run per event and automation | See retention |
+| `musicConnections/{uid}_{provider}` | status, account, sealed tokens, stages | `musicData` per part | Disconnected, or account deleted |
+| `musicPlays/{…}` | uid, source, month, plays | Read for analytics | File deleted, or account deleted |
+| `musicPrefs/{uid}`, `consentEvents/{id}` | What Match and the profile may use, and when it changed | | Account deleted |
+| `offers/{id}` | price, currency, interval, unlocks, stock | Defined in `resources.ts` | Archived |
+| `payments/{id}`, `refunds/{id}` | amount in cents, provider, state, receipt | Offer, earnings | Never. Kept as financial records |
+| `memberships/{uid}_{kind}`, `entitlements/{payment}` | status, endsAt, sealed card code, pass | Payment | Account deleted |
+| `earnings/{payment}`, `payouts/{id}`, `payoutMethods/{artist}` | amount, status, sealed details | Artist | Never |
+| `financeAlerts`, `reconciliations` | kind, open, differences | Payment | Never |
+| `courses/{slug}`, `courseVersions/{…}` | draft, state, liveVersion | `history/{id}` | Archived |
+| `enrolments/{uid}_{slug}`, `attempts`, `submissions` | checkpoints, answers, review | Course, file | Account deleted |
+| `practiceLog`, `studioSessions`, `learners`, `tutorTurns`, `portfolioItems` | The learner's own record | | Account deleted |
+| `certificates/{id}` | payloadJson, seal, code, status | Learner, course | Account deleted. Otherwise revoked, not erased |
+| `files/{id}`, `sounds/{id}` | type, rights, licence, path | Private file in Storage | Owner deletes, or archived |
+| `cohorts`, `mentoring` | code, members; topic, when, notes | Learners, mentor | |
 | `auditEvents/{id}` | actor, action, target, details, at | | Never |
 | `aiUsage`, `aiBudget`, `aiDrafts` | tokens, cost, text | | `aiUsage` with the account |
 | `rateLimits/{key}` | count, expiresAt | | By Firestore TTL |
@@ -33,7 +47,7 @@ A pair ID is two user IDs sorted and joined with `_`, so a relationship can exis
 
 ## Indexes
 
-`pnpm indexes` writes `firestore.indexes.json` from the same definitions that build the queries. It produces 124 composite indexes. Firestore allows 1,000 on a project with billing.
+`pnpm indexes` writes `firestore.indexes.json` from the same definitions that build the queries. It produces 164 composite indexes. Firestore allows 1,000 on a project with billing.
 
 Uncapped scans are avoided: each list has a limit, and long lists use cursors.
 

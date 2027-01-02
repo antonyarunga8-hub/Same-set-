@@ -25,6 +25,10 @@ Each wallet card has its own setting too.
 | Email and sign-in details | So you can sign in | You delete your account |
 | Profile, wallet, photos, posts | The service itself | You remove them or delete your account |
 | Messages | The service itself | You delete your account. The text you sent is then erased |
+| Music you connected or added | Your listening page, and Match if you allow it | You disconnect or delete it, or delete your account |
+| Academy work, results and questions to the tutor | Teaching and feedback | You delete your account |
+| Certificates | So others can check them | You delete your account. Their codes then stop working |
+| Payments and refunds | Receipts, refunds and accounts | Kept as financial records, without your profile |
 | Autograph records | So anyone can verify them | Kept. They hold a random ID that no longer points to you |
 | Log of staff and security actions | Accountability | Kept, without your profile |
 
@@ -44,7 +48,7 @@ This cannot be undone. If you own a verified artist, contact support first so yo
 
 ## AI
 
-AI features use Anthropic's Claude. When you ask for conversation ideas we send the interests you share with that person. We never send messages, notes or names. Our team also uses AI to draft marketing, which a person must review.
+AI features use Anthropic's Claude. When you ask for conversation ideas we send the interests you share with that person. We never send messages, notes or names. The [Academy tutor](ai-tutor.md) receives your question, the course and your results in it. Our team also uses AI to draft marketing, which a person must review.
 
 ## If something goes wrong
 

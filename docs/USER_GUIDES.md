@@ -13,11 +13,35 @@ Short, practical guides. The same files appear inside the app under **Help**, so
 7. [Connect with people](guides/connecting-with-people.md) and [talk to them](guides/messages-and-communities.md)
 8. [Control your privacy](guides/privacy-and-your-data.md)
 
+## Your music
+
+1. [Connect Spotify](guides/connecting-spotify.md) or [Apple Music](guides/connecting-apple-music.md), and [add Shazam songs](guides/shazam.md)
+2. [How syncing works](guides/music-synchronization.md)
+3. [See your listening](guides/listening-analytics.md)
+4. [Same Set Match](guides/music-matching.md)
+5. [Music privacy and consent](guides/music-privacy.md)
+
+## Paying
+
+1. [Ways to pay](guides/payment-methods.md): [card](guides/paying-by-card.md), [M-Pesa](guides/mpesa.md), [Airtel Money](guides/airtel-money.md), [PayPal](guides/paypal.md), [Apple Pay](guides/apple-pay.md)
+2. [Plans and renewals](guides/subscriptions.md)
+3. [Refunds and billing history](guides/refunds-and-billing.md)
+4. [Fix a problem](guides/troubleshooting.md)
+
+## Learning
+
+1. [Learn in the Academy](guides/academy-students.md)
+2. [Use the DJ Studio](guides/dj-studio.md) and the [sound library](guides/sound-library.md)
+3. [Checkpoints, feedback and retakes](guides/academy-assessment.md)
+4. [Use the AI tutor](guides/ai-tutor.md)
+5. [Plan your artist development](guides/artist-development.md)
+
 ## Artists
 
 1. [Apply](guides/artist-onboarding.md), and see [how verification works](guides/artist-verification.md)
 2. [Set up your studio](guides/autograph-studio.md)
 3. [Issue autographs](guides/issuing-autographs.md)
+4. [Earnings and payouts](guides/artist-payouts.md), and [Payoneer](guides/payoneer.md)
 
 ## Artist teams
 
@@ -31,6 +55,15 @@ Short, practical guides. The same files appear inside the app under **Help**, so
 3. [Handle an autograph dispute](guides/autograph-disputes.md)
 4. [Automations](guides/automations.md)
 5. [What to do in a security incident](operations/security-incident.md)
+
+## Finance
+
+1. [Finance handbook](guides/finance-handbook.md)
+
+## Instructors and reviewers
+
+1. [Teach in the Academy](guides/academy-instructors.md)
+2. [License a sound correctly](guides/asset-licensing.md)
 
 ## CRM operators
 

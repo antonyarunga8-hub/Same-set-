@@ -12,6 +12,8 @@ One web app runs everywhere. The desktop and phone apps are thin shells around i
 | [Android](platforms/android.md) | Capacitor 9 | A debug app compiles on GitHub | First run, App Check, push, store listing |
 | [iOS](platforms/ios.md) | Capacitor 9 | Compiles for the simulator on GitHub | First run, signing, App Check, push, store listing |
 
+The DJ Studio has been tested only in Chromium. See [audio, browsers and devices](platforms/audio.md). Connecting Spotify or Apple Music happens on the website and then shows in every app. The iPhone app sells nothing.
+
 Nothing is signed or published, and there are no downloads for members.
 
 ## Icons and launch screens

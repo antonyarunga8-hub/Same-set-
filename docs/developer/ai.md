@@ -1,6 +1,6 @@
 # AI
 
-AI is used in two places: conversation ideas between matched people, and marketing drafts for staff. Matching itself does not use AI.
+AI is used in four places: conversation ideas between matched people, marketing drafts for staff, the Academy tutor, and optional first feedback on practical work. Matching itself does not use AI.
 
 ## Provider
 
@@ -25,6 +25,18 @@ Good to know: `claude-opus-5-6` requires 30-day data retention on the Anthropic 
 ## Privacy
 
 Conversation ideas send only the reasons two people matched, and only if the person asking turned AI on. Names, messages and notes are not sent. Prompts are not logged.
+
+The tutor sends the question, the course's approved lessons and the learner's results in that course. First feedback sends the written part and the measurements. Neither sends names or files.
+
+## Grounding the tutor
+
+- The published lessons are the only ground truth, and each fact must cite a lesson ID
+- The server checks every ID against the course. An answer with no valid citation is shown with a warning
+- Each paragraph is labelled Fact, Idea or Not sure
+- It is told that it cannot hear audio, and not to answer a live quiz question
+- It cannot mark, pass or certify anyone
+
+The tests cover consent, limits and the "not connected" path. **Nobody has reviewed live tutor output.** Do that before telling learners about it.
 
 ## Human approval
 

@@ -1,6 +1,20 @@
 # Changelog
 
-## Unreleased
+## 0.3.0 (2 January 2027)
+
+Still not deployed. Music and payment services are tested against local stand-ins, never with real keys.
+
+- My Music: connect Spotify and Apple Music, a sync screen that shows real progress, listening analytics from your own history files, and Shazam imports
+- Same Set Match: listening and communities count if both people allow it, with artists and concerts to try together
+- Same Set Wallet: cards and Airtel Money through Paystack, M-Pesa, PayPal, renewals, receipts, refunds and entry passes
+- Artist earnings and payouts
+- Finance area with its own roles, refunds, payouts, alerts and a weekly comparison with providers
+- Academy: seven starter courses, quizzes with new questions on a retake, reviewed practical work, certificates, classes, mentoring and a curriculum editor
+- DJ Studio: two to four decks with real audio, sync, loops, EQ, effects, recording and a measured review
+- Sound library made for Same Set, and an AI tutor that cites its lessons
+- Automated accessibility checks on every new page
+
+Also in this version:
 
 - New logo, app icons, favicon, sharing image and brand guidelines
 - The logo on loading, error, empty and sign-in screens, on cards, and beside the signing table code

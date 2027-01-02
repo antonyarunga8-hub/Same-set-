@@ -11,6 +11,8 @@ A first deployment needs:
 | App Check and the staff second factor turned on, and tested | Developers |
 | Reviewed privacy policy and terms | A lawyer |
 | Optional keys for Claude and Ticketmaster | The owner |
+| Optional accounts with Spotify, Apple, Paystack, Safaricom and PayPal. See [integrations](developer/integrations.md) | The owner |
+| Malware scanning before the public can upload audio | Developers |
 
 Follow the [step-by-step deployment](developer/deployment.md), with [every setting explained](developer/environment.md). It includes how to check the result and how to go back. [CI/CD](developer/ci-cd.md) explains how to deploy from GitHub later without storing a service account key.
 
