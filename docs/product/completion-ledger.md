@@ -54,7 +54,7 @@ Checked on 2 January 2027, on GitHub's machines. The [Actions page](https://gith
 | Accessibility, axe with WCAG 2.1 A and AA | No faults on the new pages. Not run on older pages. Not tried with a screen reader |
 | Lint, types, production build, deployment files, secret scan | Passed |
 | Known vulnerabilities in shipped packages | None high. One moderate: `uuid` inside `firebase-admin`, in a function we do not call. Update when Google does |
-| Screenshots | 104 captured from the running app in its real empty state (15 are also copied into the featured and mobile folders), and 32 for the guides with test data. Every main page is opened on a computer and a phone and fails the run if it scrolls sideways, breaks or does not load. Passed |
+| Screenshots | 165 captured from the running app in its real empty state (19 of them are copies in the featured and mobile folders), and 74 for the guides with test data. Every main page is opened on a computer and a phone and fails the run if it scrolls sideways, breaks or does not load. Passed |
 | Logo and icons | Done. 15 versions as vector SVG and PNG, in the web app, the desktop icons and the phone projects. No trademark search |
 | Load, Safari, Firefox, real devices, assistive technology | Not done |
 | Outside security review | Not done |
