@@ -9,7 +9,7 @@ import {
   verify,
   type KeyObject,
 } from 'node:crypto';
-import { canonicalize, type SignedPayload } from '@same-set/core';
+import { canonicalize, type CertificatePayload, type SignedPayload } from '@same-set/core';
 import { db, EMULATED, env } from './env';
 import { fail, type Doc } from './lib';
 
@@ -48,7 +48,7 @@ export async function publicKeys(): Promise<Record<string, string>> {
   out[c.kid] = c.pub;
   return out;
 }
-export async function seal(payload: SignedPayload) {
+export async function seal(payload: SignedPayload | CertificatePayload) {
   const { key, kid } = await current(),
     bytes = Buffer.from(canonicalize(payload));
   return {

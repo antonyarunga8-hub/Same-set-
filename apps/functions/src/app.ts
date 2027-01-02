@@ -6,6 +6,10 @@ import { appCheck, HttpError, identify } from './lib';
 import { account } from './routes/account';
 import { artists } from './routes/artists';
 import { pub } from './routes/public';
+import { academy } from './routes/academy';
+import { files } from './routes/files';
+import { music } from './routes/music';
+import { hooks, pay } from './routes/pay';
 import { social } from './routes/social';
 import { admin } from './routes/staff';
 import { wallet } from './routes/wallet';
@@ -18,10 +22,11 @@ app.use((_req, res, next) => {
   next();
 });
 app.use(shells);
+app.use(hooks); // before the JSON reader: webhook signatures cover the exact bytes
 // JSON only: a cross-site form cannot send this type, and no cookies are used, so CSRF has nothing to ride on.
 app.use(express.json({ limit: '11mb', type: 'application/json' }));
 const api = express.Router();
-api.use(appCheck, identify, pub, account, wallet, artists, social, admin);
+api.use(appCheck, identify, pub, account, wallet, artists, social, music, pay, academy, files, admin);
 app.use('/api', api);
 app.use((_req, _res) => {
   throw new HttpError(404, 'Not found.', 'not_found');

@@ -32,8 +32,30 @@ add('content', A('status'), A('publishAt'));
 add('automationRuns', A('status'), A('nextAt'));
 add('automationRuns', A('status'), A('leaseUntil'));
 add('outbox', A('status'), A('at'));
-for (const f of ['eventIds', 'concerts', 'profile.genres', 'profile.favouriteArtists', 'profile.humour'])
+for (const f of [
+  'eventIds',
+  'concerts',
+  'profile.genres',
+  'profile.favouriteArtists',
+  'profile.humour',
+  'listening.artists',
+  'communities',
+])
   add('matchIndex', A('discoverable'), C(f));
+add('musicConnections', A('status'), A('lastSyncAt'));
+add('payments', A('uid'), D('at'));
+add('payments', A('uid'), A('state'), A('updatedAt'));
+add('payments', A('state'), A('at'));
+add('payments', A('state'), D('at'));
+add('payments', A('state'), A('paidAt'));
+add('refunds', A('status'), A('updatedAt'));
+add('earnings', A('status'), A('availableAt'));
+add('memberships', A('autoRenew'), A('renewAt'));
+add('memberships', A('status'), A('endsAt'));
+add('submissions', A('uid'), D('at'));
+add('submissions', A('status'), A('at'));
+add('studioSessions', A('uid'), D('at'));
+add('practiceLog', A('uid'), D('at'));
 
 const group = (collectionGroup: string, fieldPath: string) => ({
   collectionGroup,
@@ -52,6 +74,7 @@ const fieldOverrides = [
   group('reactions', 'uid'),
   group('members', 'uid'),
   { collectionGroup: 'rateLimits', fieldPath: 'expiresAt', ttl: true, indexes: [] },
+  { collectionGroup: 'oauthStates', fieldPath: 'expiresAt', ttl: true, indexes: [] },
 ];
 writeFileSync('firestore.indexes.json', `${JSON.stringify({ indexes, fieldOverrides }, null, 2)}\n`);
 console.log(`${indexes.length} composite indexes, ${fieldOverrides.length} field overrides.`);

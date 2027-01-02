@@ -1,9 +1,10 @@
 import { Router } from 'express';
 import { FieldValue } from 'firebase-admin/firestore';
 import { z } from 'zod';
-import { match, postSchema, reportSchema, sharedStarters, type MatchSubject } from '@same-set/core';
+import { artistsToTry, match, postSchema, reportSchema, sharedStarters, type MatchSubject } from '@same-set/core';
 import { db } from '../env';
 import { ai } from '../ai';
+import { reindex } from '../engine';
 import {
   artistAccess,
   blocked,
@@ -50,6 +51,9 @@ social.get('/matches', async (req, res) => {
     mine.profile.genres.length && I.where('profile.genres', 'array-contains-any', mine.profile.genres).limit(200),
     mine.profile.favouriteArtists.length &&
       I.where('profile.favouriteArtists', 'array-contains-any', mine.profile.favouriteArtists).limit(200),
+    mine.listening?.artists.length &&
+      I.where('listening.artists', 'array-contains-any', mine.listening.artists.slice(0, 30)).limit(200),
+    mine.communities?.length && I.where('communities', 'array-contains-any', mine.communities.slice(0, 30)).limit(200),
     mine.concerts.length && I.where('concerts', 'array-contains-any', mine.concerts.slice(0, 30)).limit(200),
     mine.profile.humour.length && I.where('profile.humour', 'array-contains-any', mine.profile.humour).limit(100),
   ];
@@ -57,8 +61,28 @@ social.get('/matches', async (req, res) => {
   const [bl, cx] = await Promise.all([blockSet(c.uid), links(c.uid)]);
   const known = new Set(cx.map((x) => other(x, c.uid)));
   const acc = new Set(cx.filter((x) => x.status === 'accepted').map((x) => other(x, c.uid)));
-  const top = [...found.values()]
-    .filter((d) => d.id !== c.uid && !bl.has(d.id) && !known.has(d.id))
+  // Both people's choice of audience must allow it.
+  const my = mine as unknown as Doc;
+  const near = new Map<string, boolean>();
+  const friend = async (d: Doc) => {
+    if (!near.has(d.id))
+      near.set(
+        d.id,
+        acc.size > 0 && (await links(d.id)).some((x) => x.status === 'accepted' && acc.has(other(x, d.id))),
+      );
+    return near.get(d.id)!;
+  };
+  const fits = async (a: Doc, b: Doc, d: Doc) =>
+    a.audience === 'communities'
+      ? (a.groupIds ?? []).some((g: string) => (b.groupIds ?? []).includes(g))
+      : a.audience === 'mutual'
+        ? friend(d)
+        : true;
+  const open: Doc[] = [];
+  for (const d of found.values())
+    if (d.id !== c.uid && !bl.has(d.id) && !known.has(d.id) && (await fits(d, my, d)) && (await fits(my, d, d)))
+      open.push(d);
+  const top = open
     .map((d) => ({ d, m: match(mine, d as unknown as MatchSubject) }))
     .filter((x) => x.m.score > 0)
     .sort((a, b) => b.m.score - a.m.score)
@@ -69,9 +93,36 @@ social.get('/matches', async (req, res) => {
       acc.size ? (await links(d.id)).filter((x) => x.status === 'accepted' && acc.has(other(x, d.id))).length : 0,
     ),
   );
+  const today = now().slice(0, 10);
+  const acts = [
+    ...new Set(
+      top.flatMap(({ m }) =>
+        m.dimensions.flatMap((x) => (['music', 'listening', 'concerts'].includes(x.key) ? x.shared : [])),
+      ),
+    ),
+  ].slice(0, 30);
+  const events = acts.length
+    ? (await rows(db.collection('events').where('artistName', 'in', acts).limit(100))).filter(
+        (e) => e.status === 'published' && e.date >= today && !e.archived,
+      )
+    : [];
   res.json({
     enabled: true,
-    matches: top.map(({ d, m }, i) => ({ person: who(d.id), ...m, starters: sharedStarters(m), mutual: mutual[i] })),
+    compared: open.length,
+    matches: top.map(({ d, m }, i) => {
+      const sh = new Set(m.dimensions.flatMap((x) => x.shared));
+      return {
+        person: who(d.id),
+        ...m,
+        starters: sharedStarters(m),
+        mutual: mutual[i],
+        tryArtists: artistsToTry(mine, d as unknown as MatchSubject),
+        events: events
+          .filter((e) => sh.has(e.artistName))
+          .slice(0, 2)
+          .map((e) => ({ id: e.id, title: e.title, artistName: e.artistName, date: e.date, city: e.city })),
+      };
+    }),
   });
 });
 social.get('/matches/:uid', async (req, res) => {
@@ -478,6 +529,7 @@ social.post('/communities/:id/:action', async (req, res) => {
     else t.delete(m);
     t.update(ref, { memberCount: FieldValue.increment(a === 'join' ? 1 : -1) });
   });
+  await reindex(c.uid);
   res.json({ ok: true });
 });
 

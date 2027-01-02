@@ -1,8 +1,9 @@
 import { FieldValue } from 'firebase-admin/firestore';
 import { logger } from 'firebase-functions';
-import { conditionsMet, DEFAULT_SETTINGS, fill, searchTokens, type Action } from '@same-set/core';
+import { conditionsMet, DEFAULT_SETTINGS, fill, musicPrefsSchema, searchTokens, type Action } from '@same-set/core';
 import { db } from './env';
-import { audit, blocked, getDoc, notify, now, pairId, rows, type Doc } from './lib';
+import { listeningFor } from './music';
+import { audit, blocked, getDoc, getMany, notify, now, pairId, rows, type Doc } from './lib';
 
 const MAX_ATTEMPTS = 4;
 const stamp = () => ({
@@ -268,6 +269,13 @@ export async function reindex(uid: string) {
   ]);
   if (!u || !p) return;
   const s = { ...DEFAULT_SETTINGS, ...u.settings };
+  const mp = musicPrefsSchema.parse((await getDoc(`musicPrefs/${uid}`))?.prefs ?? {});
+  const [listening, groups] = await Promise.all([
+    mp.match.service || mp.match.history ? listeningFor(uid, mp.match, mp.hiddenArtists) : undefined,
+    db.collectionGroup('members').where('uid', '==', uid).get(),
+  ]);
+  const ids = groups.docs.map((d) => d.ref.parent.parent!.id);
+  const names = [...(await getMany('communities', ids)).values()].map((x) => x.name as string);
   await db.doc(`matchIndex/${uid}`).set({
     discoverable: s.discoverable && u.status === 'active',
     settings: {
@@ -285,6 +293,11 @@ export async function reindex(uid: string) {
     concerts: s.matchOnConcerts ? cards.map((c) => c.eventId ?? `${c.artistName.toLowerCase()}|${c.date}`) : [],
     concertArtists: s.matchOnConcerts ? [...new Set(cards.map((c) => c.artistName))] : [],
     eventIds: s.matchOnConcerts ? cards.map((c) => c.eventId).filter(Boolean) : [],
+    ...(listening ? { listening } : {}),
+    communities: mp.match.communities ? names : [],
+    // Used only to honour "people in my communities". It is never shown to anyone.
+    groupIds: ids,
+    audience: mp.audience,
     updatedAt: now(),
   });
 }

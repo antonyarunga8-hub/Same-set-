@@ -1,3 +1,4 @@
+import { gunzipSync } from 'node:zlib';
 import { Router } from 'express';
 import { FieldValue } from 'firebase-admin/firestore';
 import { z } from 'zod';
@@ -166,7 +167,38 @@ const OWNED: [string, string][] = [
   ['autographRequests', 'fanUid'],
   ['aiUsage', 'uid'],
   ['artistApplications', 'uid'],
+  ['musicData', 'uid'],
+  ['musicPlays', 'uid'],
+  ['musicConnections', 'uid'],
+  ['musicPrefs', 'uid'],
+  ['consentEvents', 'uid'],
+  ['learners', 'uid'],
+  ['enrolments', 'uid'],
+  ['attempts', 'uid'],
+  ['submissions', 'uid'],
+  ['practiceLog', 'uid'],
+  ['studioSessions', 'uid'],
+  ['portfolioItems', 'uid'],
+  ['tutorTurns', 'uid'],
+  ['mentoring', 'uid'],
+  ['certificates', 'uid'],
+  ['soundShelves', 'uid'],
+  ['files', 'ownerUid'],
+  ['entitlements', 'uid'],
+  ['memberships', 'uid'],
 ];
+/** Tax and accounting rules require payment records to be kept, so they are exported but not deleted with the account. */
+const KEPT: [string, string][] = [
+  ['payments', 'uid'],
+  ['refunds', 'uid'],
+];
+/** Secrets never leave the server, and packed plays are opened so the export can be read. */
+function readable(col: string, d: Doc): Doc {
+  if (col === 'musicPlays')
+    return { source: d.source, month: d.month, plays: JSON.parse(gunzipSync(d.data).toString()) };
+  const { token: _, card: __, asked, ...x } = d;
+  return asked ? { ...x, asked: d.submittedAt ? asked : asked.map((q: Doc) => q.prompt) } : x;
+}
 account.get('/me/export', async (req, res) => {
   const c = me(req);
   await limit(`export:${c.uid}`, 5, 86400);
@@ -175,7 +207,8 @@ account.get('/me/export', async (req, res) => {
     user: { ...c.user, pushTokens: undefined, tokens: undefined },
     profile: await getDoc(`profiles/${c.uid}`),
   };
-  for (const [col, k] of OWNED) out[col] = await rows(db.collection(col).where(k, '==', c.uid));
+  for (const [col, k] of [...OWNED, ...KEPT])
+    out[col] = (await rows(db.collection(col).where(k, '==', c.uid))).map((d) => readable(col, d));
   out.autographs = await rows(db.collection('autographs').where('recipientUid', '==', c.uid));
   out.connections = await rows(db.collection('connections').where('members', 'array-contains', c.uid));
   out.messagesSent = (await db.collectionGroup('messages').where('from', '==', c.uid).get()).docs.map(row);
@@ -191,12 +224,14 @@ account.delete('/me', async (req, res) => {
     (await rows(db.collection('artists').where('ownerUid', '==', c.uid).where('verified', '==', true).limit(1))).length
   )
     fail(409, 'You own a verified artist. Contact support to transfer or close it first.', 'owns_artist');
+  if ((await rows(db.collection('payments').where('uid', '==', c.uid).where('state', '==', 'pending').limit(1))).length)
+    fail(409, 'A payment is still being completed. Try again in a few minutes.', 'payment_pending');
   const w = db.bulkWriter();
   const handle = (await getDoc(`profiles/${c.uid}`))?.handle;
   for (const [col, k] of OWNED) {
     const q = await db.collection(col).where(k, '==', c.uid).get();
     for (const d of q.docs) {
-      if (col === 'media') await bucket().file(d.data().path).delete({ ignoreNotFound: true });
+      if (col === 'media' || col === 'files') await bucket().file(d.data().path).delete({ ignoreNotFound: true });
       if (col === 'posts' || col === 'walletCards') await db.recursiveDelete(d.ref, w);
       else void w.delete(d.ref);
     }
@@ -218,6 +253,8 @@ account.delete('/me', async (req, res) => {
     void w.update(d.ref, { preview: '' });
   for (const k of ['by', 'target'])
     for (const d of (await db.collection('blocks').where(k, '==', c.uid).get()).docs) void w.delete(d.ref);
+  for (const d of (await db.collection('cohorts').where('members', 'array-contains', c.uid).get()).docs)
+    void w.update(d.ref, { members: FieldValue.arrayRemove(c.uid) });
   // Autographs stay: the sealed record holds only a random ID, which no longer leads to a person.
   for (const p of [
     `users/${c.uid}`,
