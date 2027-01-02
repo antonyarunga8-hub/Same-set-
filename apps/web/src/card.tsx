@@ -181,11 +181,14 @@ export function Pass({ card, to, live }: { card: Card; to?: string; live?: boole
       <StageArt seed={card.recordNo} />
       <span className="pass-body">
         <span className="flex items-start justify-between gap-2">
-          <span className="pass-name" style={{ fontSize: nameSize(card.artistName, card.favourite ? 68 : 86) }}>
+          <span className="pass-name" style={{ fontSize: nameSize(card.artistName, card.favourite ? 62 : 84) }}>
             {card.artistName}
           </span>
           {card.favourite && (
-            <Star aria-label="Favourite" className="shrink-0 fill-[#ffc069] text-[#ffc069]" size={20} />
+            <Star
+              aria-label="Favourite"
+              className="size-[11cqw] max-h-6 max-w-6 shrink-0 fill-[#ffc069] text-[#ffc069]"
+            />
           )}
         </span>
         {sig && (

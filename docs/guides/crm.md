@@ -4,6 +4,8 @@ Audience: Staff
 
 Keep track of artists, venues, promoters, partners and leads.
 
+![The relationships list](../../assets/screenshots/crm/relationships.jpg)
+
 ## Before you start
 
 Reading needs any role with **crm.read**. Changing needs **Operations Manager** or **Artist Manager**. Export needs **Super Administrator**.

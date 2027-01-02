@@ -4,6 +4,8 @@ Audience: Staff
 
 Handle reports and tickets fairly and consistently.
 
+![The moderation queue](../../assets/screenshots/admin/moderation-queue.jpg)
+
 ## Before you start
 
 Moderation needs the **Moderator** role. Tickets need **Support Agent** or **Operations Manager**.

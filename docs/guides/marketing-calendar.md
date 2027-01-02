@@ -4,6 +4,8 @@ Audience: Staff
 
 A ready plan for 26 weeks, from January to June 2027, that you can change.
 
+![The marketing calendar](../../assets/screenshots/crm/marketing-calendar.jpg)
+
 ## Before you start
 
 You need **Content Editor** or **Marketing Manager**.

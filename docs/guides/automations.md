@@ -4,6 +4,8 @@ Audience: Staff
 
 An automation waits for something to happen, checks conditions, then acts.
 
+![Automation runs](../../assets/screenshots/admin/automation-runs.jpg)
+
 ## Before you start
 
 You need **Operations Manager**, **Platform Administrator** or **Super Administrator**.

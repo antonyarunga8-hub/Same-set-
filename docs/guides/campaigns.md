@@ -4,6 +4,8 @@ Audience: Staff
 
 Group marketing work under one objective and get it approved.
 
+![The campaign list](../../assets/screenshots/crm/campaigns.jpg)
+
 ## Before you start
 
 **Content Editor** and **Marketing Manager** can plan. Only **Marketing Manager** and **Super Administrator** can approve.

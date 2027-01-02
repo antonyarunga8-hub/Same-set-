@@ -4,6 +4,8 @@ Audience: Fans
 
 Matching compares what you and another person both chose to share. Nothing is guessed.
 
+![Matches with their reasons](../../assets/screenshots/ai-matching/music-and-humour-matching.jpg)
+
 ## Before you start
 
 Open **Settings** and turn on **Show me to people who share my music**. Then add favourite artists, songs and genres to your profile.

@@ -4,6 +4,8 @@ Audience: Fans
 
 How to register, confirm your email and protect your account.
 
+![Creating an account](../../assets/screenshots/web/registration.jpg)
+
 ## Before you start
 
 - You are 18 or older

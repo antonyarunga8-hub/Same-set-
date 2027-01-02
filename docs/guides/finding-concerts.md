@@ -4,6 +4,8 @@ Audience: Fans
 
 Search listings and see where each one came from.
 
+![Concert listings and their sources](../../assets/screenshots/web/concert-discovery.jpg)
+
 ## Before you start
 
 You can browse without an account. You need one to save or send in a concert.

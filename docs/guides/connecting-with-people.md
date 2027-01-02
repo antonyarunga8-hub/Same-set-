@@ -4,6 +4,8 @@ Audience: Fans
 
 Send requests, accept them, and stay in control of who reaches you.
 
+![Your connections](../../assets/screenshots/social-connections/connections.jpg)
+
 ## Before you start
 
 Confirm your email.

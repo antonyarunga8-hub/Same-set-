@@ -4,6 +4,8 @@ Audience: Everyone
 
 Anyone can check a Same Set autograph, with no account.
 
+![A genuine autograph](../../assets/screenshots/web/autograph-verification.jpg)
+
 ## Before you start
 
 You need the QR code on the card, the verification link, or the autograph ID.

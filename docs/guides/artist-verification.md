@@ -4,6 +4,8 @@ Audience: Everyone
 
 Every artist page on Same Set is approved by a person. This guide explains what we check, and how staff carry it out.
 
+![The verification queue](../../assets/screenshots/admin/artist-verification.jpg)
+
 ## What the tick means
 
 A trained reviewer confirmed, from at least two independent signals, that the account belongs to the artist or someone who speaks for them. It is not an endorsement.

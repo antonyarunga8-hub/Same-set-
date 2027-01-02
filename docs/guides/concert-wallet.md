@@ -4,6 +4,8 @@ Audience: Fans
 
 The wallet holds one card for each concert you have been to. This guide covers adding, finding, sharing and downloading cards.
 
+![The concert wallet](../../assets/screenshots/concert-wallet/concert-wallet-dashboard.jpg)
+
 ## Before you start
 
 You need an account.

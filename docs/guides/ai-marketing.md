@@ -4,6 +4,8 @@ Audience: Staff
 
 Eight assistants that draft. People decide.
 
+![The AI marketing team before a key is added](../../assets/screenshots/admin/ai-marketing-team.jpg)
+
 ## Before you start
 
 - **Marketing Manager** or **Super Administrator**

@@ -1278,7 +1278,7 @@ function Thread({ me, person, conv }: { me: Me; person: any; conv: any }) {
   return (
     <section
       aria-label={`Conversation with ${person.displayName}`}
-      className="panel flex h-[calc(100dvh-13rem)] min-h-96 flex-col md:h-[calc(100dvh-9rem)]"
+      className="panel flex h-[calc(100dvh-13rem)] min-h-96 flex-col md:h-[calc(100dvh-14.5rem-var(--strip,0px))]"
     >
       <header className="flex items-center gap-3 border-b border-line px-5 py-3">
         <button className="link md:hidden" onClick={() => go('/app/messages')}>

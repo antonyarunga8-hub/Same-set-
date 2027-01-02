@@ -82,9 +82,10 @@ Accounts start private. Matching, marketing, measurement and AI are off until so
 
 | Platform | Status |
 |---|---|
-| Web and PWA | Built and tested in Chromium |
-| Windows, macOS, Linux | See [Windows](docs/platforms/windows.md), [macOS](docs/platforms/macos.md), [Linux](docs/platforms/linux.md) |
-| Android, iOS | Prepared, not compiled. [Android](docs/platforms/android.md), [iOS](docs/platforms/ios.md) |
+| Web and PWA | Built, and tested in Chromium |
+| Windows, macOS, Linux | Compile in GitHub Actions. Unsigned, and not used by anyone yet. [Windows](docs/platforms/windows.md), [macOS](docs/platforms/macos.md), [Linux](docs/platforms/linux.md) |
+| Android | A debug app compiles in GitHub Actions. Not run on a phone yet. [Android](docs/platforms/android.md) |
+| iOS | Configured, not compiled yet. [iOS](docs/platforms/ios.md) |
 
 ## Tests
 
@@ -109,7 +110,7 @@ Not deployed yet. It needs a Firebase project on a paid plan, which is the owner
 1. Create a Firebase project, deploy to staging, test the second factor, App Check and push
 2. Test on Safari, Firefox and real phones, and with people who use assistive technology
 3. Legal review of privacy, terms and retention
-4. Compile and test the phone apps, and sign the desktop apps
+4. Test the phone and desktop apps on real devices, then sign them
 5. Connect live AI and ticketing keys, and review their output
 
 ## Contributing

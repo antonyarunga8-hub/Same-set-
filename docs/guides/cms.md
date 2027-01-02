@@ -4,6 +4,8 @@ Audience: Staff
 
 Create pages, stories, help entries and the homepage.
 
+![Editing an entry](../../assets/screenshots/cms/content-editor.jpg)
+
 ## Before you start
 
 **Content Editor** can write. Only **Marketing Manager** and **Super Administrator** can approve, schedule or publish.

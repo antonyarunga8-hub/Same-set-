@@ -4,6 +4,8 @@ Audience: Artists
 
 Your workspace for events, signing, requests and your team.
 
+![The artist studio](../../assets/screenshots/artist-dashboard/artist-dashboard.jpg)
+
 ## Before you start
 
 Your artist must be verified, or the owner must have added you to the team. You only see the sections you have permission for.

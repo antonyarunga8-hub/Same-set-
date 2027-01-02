@@ -4,6 +4,8 @@ Audience: Staff
 
 How the admin area works, who can do what, and the daily routine.
 
+![The admin overview](../../assets/screenshots/admin/admin-overview.jpg)
+
 ## Before you start
 
 - A Same Set account with a staff role

@@ -4,6 +4,8 @@ Audience: Fans
 
 Talk one to one, or with a group.
 
+![A conversation](../../assets/screenshots/social-connections/messages.jpg)
+
 ## Before you start
 
 Confirm your email. To message someone freely, connect with them first.

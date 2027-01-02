@@ -4,6 +4,8 @@ Audience: Fans
 
 A card is the ticket stub. The memory is the part only you can write.
 
+![A concert card with its memory and autograph](../../assets/screenshots/concert-wallet/concert-memory-with-autograph.jpg)
+
 ## Before you start
 
 Open a card in your wallet and choose **Edit**.
