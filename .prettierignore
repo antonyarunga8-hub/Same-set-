@@ -6,3 +6,4 @@ apps/mobile/ios
 apps/desktop/gen
 firestore.indexes.json
 *.md
+apps/web/src/brand-paths.ts

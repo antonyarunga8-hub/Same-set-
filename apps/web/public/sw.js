@@ -1,10 +1,10 @@
 // App shell offline, network first for pages. API responses are never cached: they are private.
-const CACHE = 'same-set-v1';
+const CACHE = 'same-set-v2';
 self.addEventListener('install', (e) => {
   e.waitUntil(
     caches
       .open(CACHE)
-      .then((c) => c.addAll(['/', '/manifest.webmanifest', '/icon.svg']))
+      .then((c) => c.addAll(['/', '/manifest.webmanifest', '/favicon.svg']))
       .then(() => self.skipWaiting()),
   );
 });
