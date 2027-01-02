@@ -4,7 +4,8 @@ Audience: Staff
 
 A ready plan for 26 weeks, from January to June 2027, that you can change.
 
-![The marketing calendar](../../assets/screenshots/crm/marketing-calendar.jpg)
+![The marketing calendar](../../assets/screenshots/test-fixtures/crm/marketing-calendar.jpg)
+*Test environment. The people, artists and events shown are synthetic.*
 
 ## Before you start
 

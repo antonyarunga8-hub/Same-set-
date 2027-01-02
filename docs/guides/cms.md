@@ -4,7 +4,8 @@ Audience: Staff
 
 Create pages, stories, help entries and the homepage.
 
-![Editing an entry](../../assets/screenshots/cms/content-editor.jpg)
+![Editing an entry](../../assets/screenshots/test-fixtures/cms/content-editor.jpg)
+*Test environment. The people, artists and events shown are synthetic.*
 
 ## Before you start
 

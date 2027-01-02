@@ -4,7 +4,8 @@ Audience: Fans
 
 Search listings and see where each one came from.
 
-![Concert listings and their sources](../../assets/screenshots/web/concert-discovery.jpg)
+![Concert listings and their sources](../../assets/screenshots/test-fixtures/web/concert-discovery.jpg)
+*Test environment. The people, artists and events shown are synthetic.*
 
 ## Before you start
 

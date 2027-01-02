@@ -4,7 +4,8 @@ Audience: Staff
 
 Handle reports and tickets fairly and consistently.
 
-![The moderation queue](../../assets/screenshots/admin/moderation-queue.jpg)
+![The moderation queue](../../assets/screenshots/test-fixtures/admin/moderation-queue.jpg)
+*Test environment. The people, artists and events shown are synthetic.*
 
 ## Before you start
 

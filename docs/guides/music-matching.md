@@ -4,7 +4,8 @@ Audience: Fans
 
 Matching compares what you and another person both chose to share. Nothing is guessed.
 
-![Matches with their reasons](../../assets/screenshots/ai-matching/music-and-humour-matching.jpg)
+![Matches with their reasons](../../assets/screenshots/test-fixtures/ai-matching/music-and-humour-matching.jpg)
+*Test environment. The people, artists and events shown are synthetic.*
 
 ## Before you start
 

@@ -4,7 +4,8 @@ Audience: Staff
 
 Keep track of artists, venues, promoters, partners and leads.
 
-![The relationships list](../../assets/screenshots/crm/relationships.jpg)
+![The relationships list](../../assets/screenshots/test-fixtures/crm/relationships.jpg)
+*Test environment. The people, artists and events shown are synthetic.*
 
 ## Before you start
 

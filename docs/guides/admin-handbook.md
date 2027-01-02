@@ -4,7 +4,8 @@ Audience: Staff
 
 How the admin area works, who can do what, and the daily routine.
 
-![The admin overview](../../assets/screenshots/admin/admin-overview.jpg)
+![The admin overview](../../assets/screenshots/test-fixtures/admin/admin-overview.jpg)
+*Test environment. The people, artists and events shown are synthetic.*
 
 ## Before you start
 

@@ -4,7 +4,8 @@ Audience: Staff
 
 Group marketing work under one objective and get it approved.
 
-![The campaign list](../../assets/screenshots/crm/campaigns.jpg)
+![The campaign list](../../assets/screenshots/test-fixtures/crm/campaigns.jpg)
+*Test environment. The people, artists and events shown are synthetic.*
 
 ## Before you start
 

@@ -4,7 +4,8 @@ Audience: Artists
 
 Sign for fans at a table or remotely. Each signature becomes a sealed record.
 
-![Signing for a fan](../../assets/screenshots/autograph-studio/signing-an-autograph.jpg)
+![Signing for a fan](../../assets/screenshots/test-fixtures/autograph-studio/signing-an-autograph.jpg)
+*Test environment. The people, artists and events shown are synthetic.*
 
 ## Before you start
 

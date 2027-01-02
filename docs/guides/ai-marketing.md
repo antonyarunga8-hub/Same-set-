@@ -4,7 +4,8 @@ Audience: Staff
 
 Eight assistants that draft. People decide.
 
-![The AI marketing team before a key is added](../../assets/screenshots/admin/ai-marketing-team.jpg)
+![The AI marketing team before a key is added](../../assets/screenshots/test-fixtures/admin/ai-marketing-team.jpg)
+*Test environment. The people, artists and events shown are synthetic.*
 
 ## Before you start
 

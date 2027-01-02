@@ -4,7 +4,8 @@ Audience: Fans
 
 Send requests, accept them, and stay in control of who reaches you.
 
-![Your connections](../../assets/screenshots/social-connections/connections.jpg)
+![Your connections](../../assets/screenshots/test-fixtures/social-connections/connections.jpg)
+*Test environment. The people, artists and events shown are synthetic.*
 
 ## Before you start
 

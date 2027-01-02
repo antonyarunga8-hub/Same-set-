@@ -4,7 +4,8 @@ Audience: Fans
 
 Talk one to one, or with a group.
 
-![A conversation](../../assets/screenshots/social-connections/messages.jpg)
+![A conversation](../../assets/screenshots/test-fixtures/social-connections/messages.jpg)
+*Test environment. The people, artists and events shown are synthetic.*
 
 ## Before you start
 

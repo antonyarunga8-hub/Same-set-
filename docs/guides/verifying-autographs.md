@@ -4,7 +4,8 @@ Audience: Everyone
 
 Anyone can check a Same Set autograph, with no account.
 
-![A genuine autograph](../../assets/screenshots/web/autograph-verification.jpg)
+![A genuine autograph](../../assets/screenshots/test-fixtures/web/autograph-verification.jpg)
+*Test environment. The people, artists and events shown are synthetic.*
 
 ## Before you start
 

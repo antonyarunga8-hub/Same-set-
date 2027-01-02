@@ -4,7 +4,8 @@ Audience: Fans
 
 How to register, confirm your email and protect your account.
 
-![Creating an account](../../assets/screenshots/web/registration.jpg)
+![Creating an account](../../assets/screenshots/test-fixtures/web/registration.jpg)
+*Test environment. The people, artists and events shown are synthetic.*
 
 ## Before you start
 

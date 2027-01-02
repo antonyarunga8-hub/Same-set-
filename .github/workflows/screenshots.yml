@@ -1,4 +1,4 @@
-# Captures the documentation screenshots from the running app, with synthetic data, and commits them to the branch it ran on.
+# Captures the documentation screenshots from the running app, and commits them to the branch it ran on.
 # It cannot run on main. Start it by hand on a working branch, or push to a screenshots/** branch.
 name: Screenshots
 on:
@@ -31,5 +31,40 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add assets
-          git diff --cached --quiet || git commit -m 'docs: refresh screenshots from the running app'
+          git diff --cached --quiet || git commit -m 'assets(screenshots): refresh JPEG captures from the running app'
+          git push
+
+  # Opens the real Linux program on a virtual screen and photographs its window.
+  desktop:
+    needs: capture
+    runs-on: ubuntu-22.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+        with: { ref: '${{ github.ref_name }}' }
+      - run: sudo apt-get update && sudo apt-get install -y libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev xvfb openbox imagemagick x11-utils
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm --filter @same-set/desktop icons
+      - run: pnpm --filter @same-set/desktop exec tauri build --no-bundle
+        env: { VITE_USE_EMULATORS: 'true' }
+      - name: Capture
+        env: { DISPLAY: ':99', WEBKIT_DISABLE_COMPOSITING_MODE: '1' }
+        run: |
+          Xvfb :99 -screen 0 1440x900x24 > /dev/null 2>&1 &
+          sleep 2; openbox > /dev/null 2>&1 &
+          sleep 1; apps/desktop/src-tauri/target/release/same-set-desktop > app.log 2>&1 &
+          sleep 25; cat app.log
+          xwininfo -root -tree | grep -i 'same set' || { echo "::error::No window opened. $(tail -n 5 app.log | tr '\n' ' ')"; exit 1; }
+          mkdir -p assets/screenshots/desktop
+          import -window root -quality 90 assets/screenshots/desktop/linux-desktop-app.jpg
+          pnpm assets
+      - name: Commit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets
+          git diff --cached --quiet || git commit -m 'assets(screenshots): capture the Linux desktop app'
           git push

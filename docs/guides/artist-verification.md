@@ -4,7 +4,8 @@ Audience: Everyone
 
 Every artist page on Same Set is approved by a person. This guide explains what we check, and how staff carry it out.
 
-![The verification queue](../../assets/screenshots/admin/artist-verification.jpg)
+![The verification queue](../../assets/screenshots/test-fixtures/admin/artist-verification.jpg)
+*Test environment. The people, artists and events shown are synthetic.*
 
 ## What the tick means
 

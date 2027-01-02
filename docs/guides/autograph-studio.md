@@ -4,7 +4,8 @@ Audience: Artists
 
 Your workspace for events, signing, requests and your team.
 
-![The artist studio](../../assets/screenshots/artist-dashboard/artist-dashboard.jpg)
+![The artist studio](../../assets/screenshots/test-fixtures/artist-dashboard/artist-dashboard.jpg)
+*Test environment. The people, artists and events shown are synthetic.*
 
 ## Before you start
 

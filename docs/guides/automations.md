@@ -4,7 +4,8 @@ Audience: Staff
 
 An automation waits for something to happen, checks conditions, then acts.
 
-![Automation runs](../../assets/screenshots/admin/automation-runs.jpg)
+![Automation runs](../../assets/screenshots/test-fixtures/admin/automation-runs.jpg)
+*Test environment. The people, artists and events shown are synthetic.*
 
 ## Before you start
 

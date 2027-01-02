@@ -8,7 +8,8 @@
     "e2e": "playwright test",
     "fixtures": "tsx fixtures.ts",
     "typecheck": "tsc -p .",
-    "screenshots": "tsx screenshots.ts"
+    "screenshots": "tsx screenshots.ts && tsx guide-screenshots.ts && tsx asset-index.ts",
+    "assets": "tsx asset-index.ts"
   },
   "devDependencies": {
     "@firebase/rules-unit-testing": "^5.0.2",
