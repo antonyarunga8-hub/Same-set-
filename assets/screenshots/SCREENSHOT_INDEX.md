@@ -126,6 +126,7 @@ Every picture is a JPEG taken from the running app by a script (`pnpm screenshot
 | [web/stories-mobile.jpg](web/stories-mobile.jpg) | Stories | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | Nothing published |
 | [web/verify-an-autograph-desktop.jpg](web/verify-an-autograph-desktop.jpg) | Autograph verification | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working |  |
 | [web/verify-an-autograph-mobile.jpg](web/verify-an-autograph-mobile.jpg) | Autograph verification | 390 x 844 | 780 x 1688 | 2027-01-02 | Working |  |
+| [desktop/linux-desktop-app.jpg](desktop/linux-desktop-app.jpg) | Linux desktop app | 1440 x 900 | 1440 x 900 | 2027-01-02 | Partly working | The installed program's own window. No server connected |
 
 ## Screens we could not capture
 

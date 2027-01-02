@@ -63,7 +63,7 @@ Source for all of them: `scripts/brand/build.mjs`. See the [brand guidelines](..
 
 ## Screenshots
 
-150 JPEG files, listed one by one in the [screenshot index](screenshots/SCREENSHOT_INDEX.md).
+151 JPEG files, listed one by one in the [screenshot index](screenshots/SCREENSHOT_INDEX.md).
 
 ## Illustrations
 
