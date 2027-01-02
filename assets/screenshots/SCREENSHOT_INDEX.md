@@ -8,6 +8,28 @@ Every picture is a JPEG taken from the running app by a script (`pnpm screenshot
 
 | File | Area | Window | Image in pixels | Captured | Status | Note |
 |---|---|---|---|---|---|---|
+| [academy/academy-home-desktop.jpg](academy/academy-home-desktop.jpg) | Academy | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | No course has been checked and opened |
+| [academy/academy-home-mobile.jpg](academy/academy-home-mobile.jpg) | Academy | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | No course has been checked and opened |
+| [academy/academy-results-desktop.jpg](academy/academy-results-desktop.jpg) | Academy analytics | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | Nobody has joined |
+| [academy/academy-results-mobile.jpg](academy/academy-results-mobile.jpg) | Academy analytics | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | Nobody has joined |
+| [academy/add-a-sound-desktop.jpg](academy/add-a-sound-desktop.jpg) | Asset library | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | A blank form |
+| [academy/add-a-sound-mobile.jpg](academy/add-a-sound-mobile.jpg) | Asset library | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | A blank form |
+| [academy/artist-development-desktop.jpg](academy/artist-development-desktop.jpg) | Artist development | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | A new learner |
+| [academy/artist-development-mobile.jpg](academy/artist-development-mobile.jpg) | Artist development | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | A new learner |
+| [academy/certificate-check-desktop.jpg](academy/certificate-check-desktop.jpg) | Certificate check | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | A code nobody has |
+| [academy/certificate-check-mobile.jpg](academy/certificate-check-mobile.jpg) | Certificate check | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | A code nobody has |
+| [academy/certificates-desktop.jpg](academy/certificates-desktop.jpg) | Certificates | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | None asked for |
+| [academy/certificates-mobile.jpg](academy/certificates-mobile.jpg) | Certificates | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | None asked for |
+| [academy/course-editor-desktop.jpg](academy/course-editor-desktop.jpg) | Academy CMS | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | A course that ships with the app |
+| [academy/course-editor-mobile.jpg](academy/course-editor-mobile.jpg) | Academy CMS | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | A course that ships with the app |
+| [academy/curriculum-desktop.jpg](academy/curriculum-desktop.jpg) | Academy CMS | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | The seven courses that ship with the app, waiting for review |
+| [academy/curriculum-mobile.jpg](academy/curriculum-mobile.jpg) | Academy CMS | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | The seven courses that ship with the app, waiting for review |
+| [academy/instructor-dashboard-desktop.jpg](academy/instructor-dashboard-desktop.jpg) | Instructor dashboard | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | No work waiting |
+| [academy/instructor-dashboard-mobile.jpg](academy/instructor-dashboard-mobile.jpg) | Instructor dashboard | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | No work waiting |
+| [academy/my-learning-desktop.jpg](academy/my-learning-desktop.jpg) | Student dashboard | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | A new learner |
+| [academy/my-learning-mobile.jpg](academy/my-learning-mobile.jpg) | Student dashboard | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | A new learner |
+| [academy/sound-library-desktop.jpg](academy/sound-library-desktop.jpg) | Sound library | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | The sounds that ship with the app |
+| [academy/sound-library-mobile.jpg](academy/sound-library-mobile.jpg) | Sound library | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | The sounds that ship with the app |
 | [admin/admin-overview-desktop.jpg](admin/admin-overview-desktop.jpg) | Admin overview | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | Counts are the test accounts |
 | [admin/admin-overview-mobile.jpg](admin/admin-overview-mobile.jpg) | Admin overview | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | Counts are the test accounts |
 | [admin/artist-verification-desktop.jpg](admin/artist-verification-desktop.jpg) | Artist verification | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | No applications |
@@ -18,10 +40,16 @@ Every picture is a JPEG taken from the running app by a script (`pnpm screenshot
 | [admin/autograph-oversight-mobile.jpg](admin/autograph-oversight-mobile.jpg) | Autograph oversight | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | None issued |
 | [admin/events-desktop.jpg](admin/events-desktop.jpg) | Event management | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | None |
 | [admin/events-mobile.jpg](admin/events-mobile.jpg) | Event management | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | None |
+| [admin/finance-desktop.jpg](admin/finance-desktop.jpg) | Financial administration | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Partly working | No payment keys, no payments |
+| [admin/finance-mobile.jpg](admin/finance-mobile.jpg) | Financial administration | 390 x 844 | 780 x 1688 | 2027-01-02 | Partly working | No payment keys, no payments |
 | [admin/moderation-desktop.jpg](admin/moderation-desktop.jpg) | Moderation | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | Nothing reported |
 | [admin/moderation-mobile.jpg](admin/moderation-mobile.jpg) | Moderation | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | Nothing reported |
+| [admin/music-connections-desktop.jpg](admin/music-connections-desktop.jpg) | Music connections | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Partly working | No keys |
+| [admin/music-connections-mobile.jpg](admin/music-connections-mobile.jpg) | Music connections | 390 x 844 | 780 x 1688 | 2027-01-02 | Partly working | No keys |
 | [admin/people-and-roles-desktop.jpg](admin/people-and-roles-desktop.jpg) | People and roles | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working |  |
 | [admin/people-and-roles-mobile.jpg](admin/people-and-roles-mobile.jpg) | People and roles | 390 x 844 | 780 x 1688 | 2027-01-02 | Working |  |
+| [admin/plans-and-prices-desktop.jpg](admin/plans-and-prices-desktop.jpg) | Plans and prices | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | None. No price is built in |
+| [admin/plans-and-prices-mobile.jpg](admin/plans-and-prices-mobile.jpg) | Plans and prices | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | None. No price is built in |
 | [admin/venues-desktop.jpg](admin/venues-desktop.jpg) | Venue management | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | None |
 | [admin/venues-mobile.jpg](admin/venues-mobile.jpg) | Venue management | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | None |
 | [ai-matching/ai-matching-desktop.jpg](ai-matching/ai-matching-desktop.jpg) | Music matching | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | Off until the member turns it on |
@@ -32,6 +60,8 @@ Every picture is a JPEG taken from the running app by a script (`pnpm screenshot
 | [artist-dashboard/artist-application-mobile.jpg](artist-dashboard/artist-application-mobile.jpg) | Artist application | 390 x 844 | 780 x 1688 | 2027-01-02 | Working |  |
 | [artist-dashboard/artist-dashboard-desktop.jpg](artist-dashboard/artist-dashboard-desktop.jpg) | Artist dashboard | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | Test account in an isolated test environment, not a real artist |
 | [artist-dashboard/artist-dashboard-mobile.jpg](artist-dashboard/artist-dashboard-mobile.jpg) | Artist dashboard | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | Test account in an isolated test environment, not a real artist |
+| [artist-dashboard/artist-earnings-desktop.jpg](artist-dashboard/artist-earnings-desktop.jpg) | Artist earnings | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Partly working | Test account in an isolated test environment, not a real artist. No payment keys |
+| [artist-dashboard/artist-earnings-mobile.jpg](artist-dashboard/artist-earnings-mobile.jpg) | Artist earnings | 390 x 844 | 780 x 1688 | 2027-01-02 | Partly working | Test account in an isolated test environment, not a real artist. No payment keys |
 | [artist-dashboard/artist-events-desktop.jpg](artist-dashboard/artist-events-desktop.jpg) | Artist events | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | Test account in an isolated test environment, not a real artist |
 | [artist-dashboard/artist-events-mobile.jpg](artist-dashboard/artist-events-mobile.jpg) | Artist events | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | Test account in an isolated test environment, not a real artist |
 | [artist-dashboard/artist-news-desktop.jpg](artist-dashboard/artist-news-desktop.jpg) | Artist news | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | Test account in an isolated test environment, not a real artist |
@@ -68,6 +98,11 @@ Every picture is a JPEG taken from the running app by a script (`pnpm screenshot
 | [crm/relationships-mobile.jpg](crm/relationships-mobile.jpg) | CRM | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | No records |
 | [crm/support-desk-desktop.jpg](crm/support-desk-desktop.jpg) | Support desk | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | No tickets |
 | [crm/support-desk-mobile.jpg](crm/support-desk-mobile.jpg) | Support desk | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | No tickets |
+| [dj-studio/decks-and-mixer-desktop.jpg](dj-studio/decks-and-mixer-desktop.jpg) | DJ Studio | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | Two built-in practice tracks, really playing |
+| [dj-studio/decks-and-mixer-mobile.jpg](dj-studio/decks-and-mixer-mobile.jpg) | DJ Studio | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | Two built-in practice tracks, really playing |
+| [dj-studio/dj-studio-desktop.jpg](dj-studio/dj-studio-desktop.jpg) | DJ Studio | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | Before sound is switched on |
+| [dj-studio/dj-studio-mobile.jpg](dj-studio/dj-studio-mobile.jpg) | DJ Studio | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | Before sound is switched on |
+| [dj-studio/mixer-desktop.jpg](dj-studio/mixer-desktop.jpg) | DJ Studio | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | The same mix, further down the page |
 | [event-discovery/event-discovery-desktop.jpg](event-discovery/event-discovery-desktop.jpg) | Event discovery | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | No events listed |
 | [event-discovery/event-discovery-mobile.jpg](event-discovery/event-discovery-mobile.jpg) | Event discovery | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | No events listed |
 | [fan-dashboard/fan-dashboard-desktop.jpg](fan-dashboard/fan-dashboard-desktop.jpg) | Fan dashboard | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | A new account |
@@ -90,6 +125,10 @@ Every picture is a JPEG taken from the running app by a script (`pnpm screenshot
 | [featured/08-connections.jpg](featured/08-connections.jpg) | Connections | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | None yet |
 | [featured/09-event-discovery.jpg](featured/09-event-discovery.jpg) | Event discovery | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | No events listed |
 | [featured/10-admin-overview.jpg](featured/10-admin-overview.jpg) | Admin overview | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | Counts are the test accounts |
+| [featured/11-decks-and-mixer.jpg](featured/11-decks-and-mixer.jpg) | DJ Studio | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | Two built-in practice tracks, really playing |
+| [featured/12-sound-library.jpg](featured/12-sound-library.jpg) | Sound library | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | The sounds that ship with the app |
+| [featured/13-connected-music.jpg](featured/13-connected-music.jpg) | Connected music | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Partly working | No Spotify or Apple Music keys |
+| [featured/14-same-set-wallet.jpg](featured/14-same-set-wallet.jpg) | Same Set Wallet | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Partly working | No payment keys, and nothing for sale |
 | [marketing/ai-marketing-team-desktop.jpg](marketing/ai-marketing-team-desktop.jpg) | AI marketing team | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Partly working | No AI key connected. Live output is untested |
 | [marketing/ai-marketing-team-mobile.jpg](marketing/ai-marketing-team-mobile.jpg) | AI marketing team | 390 x 844 | 780 x 1688 | 2027-01-02 | Partly working | No AI key connected. Live output is untested |
 | [marketing/campaigns-desktop.jpg](marketing/campaigns-desktop.jpg) | Campaigns | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | None |
@@ -103,6 +142,14 @@ Every picture is a JPEG taken from the running app by a script (`pnpm screenshot
 | [mobile/fan-dashboard-mobile.jpg](mobile/fan-dashboard-mobile.jpg) | Fan dashboard | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | A new account |
 | [mobile/homepage-mobile.jpg](mobile/homepage-mobile.jpg) | Homepage | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | The card is the built-in sample |
 | [mobile/messages-mobile.jpg](mobile/messages-mobile.jpg) | Messages | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | No conversations |
+| [music/connected-music-desktop.jpg](music/connected-music-desktop.jpg) | Connected music | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Partly working | No Spotify or Apple Music keys |
+| [music/connected-music-mobile.jpg](music/connected-music-mobile.jpg) | Connected music | 390 x 844 | 780 x 1688 | 2027-01-02 | Partly working | No Spotify or Apple Music keys |
+| [music/listening-analytics-desktop.jpg](music/listening-analytics-desktop.jpg) | Listening analytics | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | No history file added |
+| [music/listening-analytics-mobile.jpg](music/listening-analytics-mobile.jpg) | Listening analytics | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | No history file added |
+| [music/match-and-privacy-desktop.jpg](music/match-and-privacy-desktop.jpg) | Match and music privacy | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | Everything starts off |
+| [music/match-and-privacy-mobile.jpg](music/match-and-privacy-mobile.jpg) | Match and music privacy | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | Everything starts off |
+| [payments/same-set-wallet-desktop.jpg](payments/same-set-wallet-desktop.jpg) | Same Set Wallet | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Partly working | No payment keys, and nothing for sale |
+| [payments/same-set-wallet-mobile.jpg](payments/same-set-wallet-mobile.jpg) | Same Set Wallet | 390 x 844 | 780 x 1688 | 2027-01-02 | Partly working | No payment keys, and nothing for sale |
 | [social-connections/community-desktop.jpg](social-connections/community-desktop.jpg) | Community | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | No posts |
 | [social-connections/community-mobile.jpg](social-connections/community-mobile.jpg) | Community | 390 x 844 | 780 x 1688 | 2027-01-02 | Working | No posts |
 | [social-connections/connections-desktop.jpg](social-connections/connections-desktop.jpg) | Connections | 1440 x 900 | 2160 x 1350 | 2027-01-02 | Working | None yet |
@@ -137,13 +184,31 @@ Every picture is a JPEG taken from the running app by a script (`pnpm screenshot
 | Live AI output | No AI key is connected |
 | Push notifications and the staff second factor | They need a live Firebase project |
 | Imported ticket listings | No Ticketmaster key is connected |
+| A real Spotify or Apple Music account | No keys. The guide pictures use local stand-ins and say so |
+| A real payment, card page, M-Pesa prompt, PayPal or Airtel Money page | No provider account. Those pages belong to the providers |
+| Apple Pay | Nobody has confirmed that it is offered for a Kenyan business |
+| An AI tutor answer | No AI key. The tutor says so |
 | Windows and macOS apps | They compile on GitHub, but nobody has opened them yet |
 | Android and iPhone apps | They compile on GitHub, but have not run on a device. Pictures in `mobile/` are the web app at phone size |
 
 ## Guide pictures with test data
 
-Some guides need to show a feature in use. Those 32 pictures are kept apart in [test-fixtures](test-fixtures) and use the synthetic people, artists and events from `tests/fixtures.ts`. They are never used on the front page, and each guide says so beside the picture.
+Some guides need to show a feature in use. Those 74 pictures are kept apart in [test-fixtures](test-fixtures) and use synthetic people, artists and events. Spotify, Apple Music and the payment companies in them are stand-ins on the same computer, so those pictures are not proof of a live connection. They are never used on the front page, and each guide says so beside the picture.
 
+- [test-fixtures/academy/artist-development.jpg](test-fixtures/academy/artist-development.jpg)
+- [test-fixtures/academy/catalogue.jpg](test-fixtures/academy/catalogue.jpg)
+- [test-fixtures/academy/certificate.jpg](test-fixtures/academy/certificate.jpg)
+- [test-fixtures/academy/course-editor.jpg](test-fixtures/academy/course-editor.jpg)
+- [test-fixtures/academy/course.jpg](test-fixtures/academy/course.jpg)
+- [test-fixtures/academy/curriculum.jpg](test-fixtures/academy/curriculum.jpg)
+- [test-fixtures/academy/lesson.jpg](test-fixtures/academy/lesson.jpg)
+- [test-fixtures/academy/my-learning.jpg](test-fixtures/academy/my-learning.jpg)
+- [test-fixtures/academy/quiz-feedback.jpg](test-fixtures/academy/quiz-feedback.jpg)
+- [test-fixtures/academy/quiz.jpg](test-fixtures/academy/quiz.jpg)
+- [test-fixtures/academy/review.jpg](test-fixtures/academy/review.jpg)
+- [test-fixtures/academy/sound-library.jpg](test-fixtures/academy/sound-library.jpg)
+- [test-fixtures/academy/teaching.jpg](test-fixtures/academy/teaching.jpg)
+- [test-fixtures/academy/work-reviewed.jpg](test-fixtures/academy/work-reviewed.jpg)
 - [test-fixtures/admin/admin-overview.jpg](test-fixtures/admin/admin-overview.jpg)
 - [test-fixtures/admin/ai-marketing-team.jpg](test-fixtures/admin/ai-marketing-team.jpg)
 - [test-fixtures/admin/artist-verification.jpg](test-fixtures/admin/artist-verification.jpg)
@@ -163,10 +228,38 @@ Some guides need to show a feature in use. Those 32 pictures are kept apart in [
 - [test-fixtures/crm/campaigns.jpg](test-fixtures/crm/campaigns.jpg)
 - [test-fixtures/crm/marketing-calendar.jpg](test-fixtures/crm/marketing-calendar.jpg)
 - [test-fixtures/crm/relationships.jpg](test-fixtures/crm/relationships.jpg)
+- [test-fixtures/dj/decks-and-mixer.jpg](test-fixtures/dj/decks-and-mixer.jpg)
+- [test-fixtures/dj/dj-studio-phone.jpg](test-fixtures/dj/dj-studio-phone.jpg)
+- [test-fixtures/dj/session-review.jpg](test-fixtures/dj/session-review.jpg)
 - [test-fixtures/fan-dashboard/fan-dashboard.jpg](test-fixtures/fan-dashboard/fan-dashboard.jpg)
 - [test-fixtures/mobile/mobile-concert-card.jpg](test-fixtures/mobile/mobile-concert-card.jpg)
 - [test-fixtures/mobile/mobile-home.jpg](test-fixtures/mobile/mobile-home.jpg)
 - [test-fixtures/mobile/mobile-wallet.jpg](test-fixtures/mobile/mobile-wallet.jpg)
+- [test-fixtures/music/apple-music-connected.jpg](test-fixtures/music/apple-music-connected.jpg)
+- [test-fixtures/music/choose-to-connect.jpg](test-fixtures/music/choose-to-connect.jpg)
+- [test-fixtures/music/connect-a-service.jpg](test-fixtures/music/connect-a-service.jpg)
+- [test-fixtures/music/listening-analytics.jpg](test-fixtures/music/listening-analytics.jpg)
+- [test-fixtures/music/match-choices.jpg](test-fixtures/music/match-choices.jpg)
+- [test-fixtures/music/match-results.jpg](test-fixtures/music/match-results.jpg)
+- [test-fixtures/music/partly-synced.jpg](test-fixtures/music/partly-synced.jpg)
+- [test-fixtures/music/synced.jpg](test-fixtures/music/synced.jpg)
+- [test-fixtures/payments/checkout.jpg](test-fixtures/payments/checkout.jpg)
+- [test-fixtures/payments/finance.jpg](test-fixtures/payments/finance.jpg)
+- [test-fixtures/payments/nothing-for-sale.jpg](test-fixtures/payments/nothing-for-sale.jpg)
+- [test-fixtures/payments/receipt.jpg](test-fixtures/payments/receipt.jpg)
+- [test-fixtures/payments/waiting-for-mpesa.jpg](test-fixtures/payments/waiting-for-mpesa.jpg)
+- [test-fixtures/payments/wallet.jpg](test-fixtures/payments/wallet.jpg)
+- [test-fixtures/phone/academy-artist.jpg](test-fixtures/phone/academy-artist.jpg)
+- [test-fixtures/phone/academy-c-songwriting.jpg](test-fixtures/phone/academy-c-songwriting.jpg)
+- [test-fixtures/phone/academy-me.jpg](test-fixtures/phone/academy-me.jpg)
+- [test-fixtures/phone/academy-sounds.jpg](test-fixtures/phone/academy-sounds.jpg)
+- [test-fixtures/phone/academy.jpg](test-fixtures/phone/academy.jpg)
+- [test-fixtures/phone/dj.jpg](test-fixtures/phone/dj.jpg)
+- [test-fixtures/phone/music-analytics.jpg](test-fixtures/phone/music-analytics.jpg)
+- [test-fixtures/phone/music-privacy.jpg](test-fixtures/phone/music-privacy.jpg)
+- [test-fixtures/phone/music.jpg](test-fixtures/phone/music.jpg)
+- [test-fixtures/phone/pay.jpg](test-fixtures/phone/pay.jpg)
+- [test-fixtures/phone/people.jpg](test-fixtures/phone/people.jpg)
 - [test-fixtures/social-connections/community-feed.jpg](test-fixtures/social-connections/community-feed.jpg)
 - [test-fixtures/social-connections/connections.jpg](test-fixtures/social-connections/connections.jpg)
 - [test-fixtures/social-connections/messages.jpg](test-fixtures/social-connections/messages.jpg)
