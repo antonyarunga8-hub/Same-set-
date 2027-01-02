@@ -40,6 +40,9 @@ if (!EMULATED && v.VITE_RECAPTCHA_ENTERPRISE_KEY)
 
 /** Native shells have no Hosting rewrite, so they call the deployed origin directly. */
 export const ORIGIN: string = v.VITE_PUBLIC_ORIGIN || location.origin;
+/** True inside the phone and desktop apps, where the page is not served from our own address. */
+export const SHELL = !!v.VITE_API_ORIGIN;
+export const IOS_APP = SHELL && /iPhone|iPad|Macintosh.*Mobile/.test(navigator.userAgent);
 const BASE = (v.VITE_API_ORIGIN || '') + '/api';
 
 export class ApiError extends Error {
@@ -58,14 +61,16 @@ async function send(path: string, init: RequestInit = {}) {
   const t = await auth.currentUser?.getIdToken();
   if (t) h.set('Authorization', `Bearer ${t}`);
   if (check) h.set('X-Firebase-AppCheck', (await appCheckToken(check)).token);
-  if (init.body) h.set('Content-Type', 'application/json');
+  if (init.body && !h.has('Content-Type')) h.set('Content-Type', 'application/json');
   let r: Response;
   try {
     // A dead connection must become a message, not an endless wait. Uploads get longer.
     r = await fetch(BASE + path, {
       ...init,
       headers: h,
-      signal: AbortSignal.timeout(path === '/media' ? 120_000 : 30_000),
+      signal: AbortSignal.timeout(
+        /^\/(media|files)/.test(path) ? 180_000 : /tutor|formative/.test(path) ? 90_000 : 30_000,
+      ),
     });
   } catch (e) {
     if ((e as Error).name === 'TimeoutError') throw new ApiError(0, 'That took too long. Try again.', 'timeout');
@@ -97,6 +102,20 @@ export function save(b: Blob, name: string) {
   setTimeout(() => URL.revokeObjectURL(a.href), 5000);
 }
 export const media = async (id: string) => URL.createObjectURL(await (await send(`/media/${id}`)).blob());
+
+export const fileBlob = async (id: string, keep = false) => (await send(`/files/${id}${keep ? '?save=1' : ''}`)).blob();
+export async function uploadFile(
+  b: Blob,
+  purpose: 'submission' | 'sound',
+  rights: string,
+  name = '',
+): Promise<{ id: string; kind: string }> {
+  if (b.size > 25 * 1024 * 1024)
+    throw new ApiError(413, 'The file is over 25 MB. Export a shorter or compressed copy.', 'too_large');
+  const q = new URLSearchParams({ purpose, rights, name: name.slice(0, 120) });
+  const type = /^(audio|video)\//.test(b.type) ? b.type.split(';')[0]! : 'application/octet-stream';
+  return (await send(`/files?${q}`, { method: 'POST', body: b, headers: { 'Content-Type': type } })).json();
+}
 
 export const queries = new QueryClient({
   defaultOptions: {

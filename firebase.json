@@ -17,7 +17,7 @@
           { "key": "Strict-Transport-Security", "value": "max-age=31536000; includeSubDomains" },
           {
             "key": "Content-Security-Policy",
-            "value": "default-src 'self'; script-src 'self' https://www.google.com https://www.gstatic.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://*.googleapis.com https://*.firebaseio.com; frame-src https://www.google.com https://*.firebaseapp.com; frame-ancestors 'none'; base-uri 'self'; object-src 'none'"
+            "value": "default-src 'self'; script-src 'self' https://www.google.com https://www.gstatic.com https://js-cdn.music.apple.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' blob: https://*.googleapis.com https://*.firebaseio.com https://*.music.apple.com https://*.itunes.apple.com; media-src 'self' blob:; frame-src https://www.google.com https://*.firebaseapp.com; frame-ancestors 'none'; base-uri 'self'; object-src 'none'"
           }
         ]
       },

@@ -164,6 +164,7 @@ export function StudioShell() {
           ['/requests', `Requests${d.stats.pending ? ` (${d.stats.pending})` : ''}`, can('autographs.sign')],
           ['/issued', 'Issued', can('reports.export')],
           ['/news', 'News', can('posts.publish')],
+          ['/earnings', 'Earnings', d.owner],
           ['/team', 'Team', can('team.manage')],
           ['/profile', 'Profile', can('profile.edit')],
         ];

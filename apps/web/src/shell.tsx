@@ -2,12 +2,16 @@ import { collection, limit, onSnapshot, orderBy, query, where } from 'firebase/f
 import {
   Bell,
   CalendarDays,
+  CreditCard,
   Disc3,
+  GraduationCap,
+  Headphones,
   House,
   LogOut,
   MessageCircle,
   Moon,
   PenLine,
+  SlidersHorizontal,
   Shield,
   Sun,
   Users,
@@ -222,6 +226,10 @@ function Inner({ me }: { me: Me }) {
   const loc = useLocation();
   useEffect(() => setMenu(false), [loc.pathname]);
   const more = [
+    ['/app/music', 'My Music', Headphones],
+    ['/app/academy', 'Academy', GraduationCap],
+    ['/app/dj', 'DJ Studio', SlidersHorizontal],
+    ['/app/pay', 'Same Set Wallet', CreditCard],
     ['/events', 'Concerts', CalendarDays],
     ['/artists', 'Artists', Disc3],
     ...(me.artists.length ? [['/studio', 'Artist studio', PenLine] as const] : []),

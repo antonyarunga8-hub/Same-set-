@@ -576,7 +576,7 @@ pay.post('/staff/finance/payouts/:id/:decision', async (req, res) => {
       kind: 'system',
       title: d === 'paid' ? 'Payout sent' : 'Payout not sent',
       body: d === 'paid' ? `Reference ${b.reference}.` : b.reference,
-      link: `/app/studio/${p.artistId}/earnings`,
+      link: `/studio/${p.artistId}/earnings`,
     },
     `payout_${id}`,
   );

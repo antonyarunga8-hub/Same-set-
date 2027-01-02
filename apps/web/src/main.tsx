@@ -21,7 +21,12 @@ const from =
   };
 const fan = from(() => import('./pages/fan')),
   studio = from(() => import('./pages/studio')),
-  admin = from(() => import('./pages/admin'));
+  admin = from(() => import('./pages/admin')),
+  music = from(() => import('./pages/music')),
+  pay = from(() => import('./pages/pay')),
+  dj = from(() => import('./pages/dj')),
+  academy = from(() => import('./pages/academy')),
+  teach = from(() => import('./pages/teach'));
 class Boundary extends Component<{ children: ReactNode }, { bad: boolean }> {
   state = { bad: false };
   static getDerivedStateFromError() {
@@ -67,6 +72,7 @@ createRoot(document.getElementById('root')!).render(
                   <Route path="stories" element={<P.Stories />} />
                   <Route path="stories/:slug" element={<P.Story />} />
                   <Route path="verify" element={<P.Verify />} />
+                  <Route path="verify/certificate/:code" element={academy('CertificatePage')} />
                   <Route path="verify/:id" element={<P.VerifyResult />} />
                   <Route path="cards/:id" element={<P.PublicCard />} />
                   <Route path="help" element={<P.Help />} />
@@ -92,6 +98,25 @@ createRoot(document.getElementById('root')!).render(
                     <Route path="profile" element={fan('ProfileEdit')} />
                     <Route path="settings" element={fan('SettingsPage')} />
                     <Route path="support" element={fan('Support')} />
+                    <Route path="music" element={music('MusicShell')}>
+                      <Route index element={music('ConnectedMusic')} />
+                      <Route path="analytics" element={music('Analytics')} />
+                      <Route path="privacy" element={music('MusicPrivacy')} />
+                      <Route path="spotify" element={music('SpotifyReturn')} />
+                    </Route>
+                    <Route path="pay" element={pay('PayHome')} />
+                    <Route path="pay/p/:id" element={pay('PaymentPage')} />
+                    <Route path="dj" element={dj('DjStudio')} />
+                    <Route path="academy" element={academy('AcademyShell')}>
+                      <Route index element={academy('AcademyHome')} />
+                      <Route path="me" element={academy('MyLearning')} />
+                      <Route path="artist" element={academy('ArtistDevelopment')} />
+                      <Route path="sounds" element={academy('Sounds')} />
+                      <Route path="c/:slug" element={academy('CoursePage')} />
+                      <Route path="c/:slug/l/:id" element={academy('LessonPage')} />
+                      <Route path="c/:slug/k/:id" element={academy('CheckpointPage')} />
+                      <Route path="c/:slug/tutor" element={academy('Tutor')} />
+                    </Route>
                   </Route>
                   <Route path="sign/:id" element={fan('Sign')} />
                   <Route path="studio/apply" element={studio('Apply')} />
@@ -106,6 +131,7 @@ createRoot(document.getElementById('root')!).render(
                     <Route path="news" element={studio('News')} />
                     <Route path="team" element={studio('Team')} />
                     <Route path="profile" element={studio('StudioProfile')} />
+                    <Route path="earnings" element={pay('StudioEarnings')} />
                   </Route>
                   <Route path="admin" element={admin('AdminShell')}>
                     <Route index element={admin('AdminHome')} />
@@ -118,6 +144,15 @@ createRoot(document.getElementById('root')!).render(
                     <Route path="audit" element={admin('Audit')} />
                     <Route path="media" element={admin('MediaLibrary')} />
                     <Route path="ai" element={admin('AiTeam')} />
+                    <Route path="music" element={pay('MusicHealth')} />
+                    <Route path="finance" element={pay('Finance')} />
+                    <Route path="academy" element={teach('Teaching')} />
+                    <Route path="academy/review/:id" element={teach('ReviewWork')} />
+                    <Route path="academy/certificates" element={teach('Certificates')} />
+                    <Route path="academy/results" element={teach('AcademyAnalytics')} />
+                    <Route path="academy/courses" element={teach('Curriculum')} />
+                    <Route path="academy/courses/:slug" element={teach('CourseEditor')} />
+                    <Route path="academy/sound" element={teach('AddSound')} />
                   </Route>
                 </Route>
               </Routes>

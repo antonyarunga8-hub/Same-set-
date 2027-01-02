@@ -56,6 +56,7 @@ import {
   useAction,
   useToast,
 } from '../ui';
+import { InPhase } from '../charts';
 import { authError } from './auth';
 import { EventRow, Scanner } from './public';
 
@@ -939,7 +940,14 @@ export function People() {
           ]}
         />
       </div>
-      {tab === 'matches' ? (
+      {tab === 'matches' && m.isPending ? (
+        <div className="py-6 text-center">
+          <InPhase />
+          <p role="status" className="mt-5">
+            Comparing what you chose to share with people who did the same
+          </p>
+        </div>
+      ) : tab === 'matches' ? (
         <Load q={m}>
           {(d) =>
             !d.enabled ? (
@@ -955,16 +963,25 @@ export function People() {
                 count.
               </Empty>
             ) : d.matches.length ? (
-              <div className="grid gap-5 sm:grid-cols-2">
-                {d.matches.map((x: any) => (
-                  <MatchCard
-                    key={x.person.uid}
-                    x={x}
-                    busy={act.isPending}
-                    connect={() => act.mutate(['post', `/connections/${x.person.uid}`])}
-                  />
-                ))}
-              </div>
+              <>
+                <p className="mb-6 max-w-[65ch] text-dim">
+                  Compared with {d.compared} {d.compared === 1 ? 'person who allows' : 'people who allow'} matching. A
+                  score is an estimate of shared taste, not a judgement of anyone.{' '}
+                  <Link className="link" to="/app/music/privacy">
+                    Choose what counts
+                  </Link>
+                </p>
+                <div className="grid gap-5 sm:grid-cols-2">
+                  {d.matches.map((x: any) => (
+                    <MatchCard
+                      key={x.person.uid}
+                      x={x}
+                      busy={act.isPending}
+                      connect={() => act.mutate(['post', `/connections/${x.person.uid}`])}
+                    />
+                  ))}
+                </div>
+              </>
             ) : (
               <Empty
                 title="No matches yet"
@@ -1039,6 +1056,8 @@ const DIM: Record<string, string> = {
   concerts: 'Concerts',
   humour: 'Humour',
   personality: 'Concert style',
+  listening: 'Listening',
+  communities: 'Communities',
 };
 export function Bars({ d }: { d: { key: string; score: number }[] }) {
   return (
@@ -1082,6 +1101,19 @@ function MatchCard({ x, connect, busy }: { x: any; connect: () => void; busy: bo
       </ul>
       <div className="mt-auto">
         <Bars d={x.dimensions} />
+        {x.tryArtists?.length > 0 && (
+          <p className="mt-4 text-dim">
+            They also like <span className="text-ink">{x.tryArtists.join(', ')}</span>. New to you?
+          </p>
+        )}
+        {x.events?.map((e: any) => (
+          <p key={e.id} className="mt-2">
+            <Link className="link" to={`/events/${e.id}`}>
+              {e.title}
+            </Link>{' '}
+            <span className="text-dim">{fmtDate(e.date)}</span>
+          </p>
+        ))}
         <Button kind="main" busy={busy} className="mt-5 w-full" onClick={connect}>
           Connect
         </Button>
@@ -1184,6 +1216,7 @@ export function PersonPage() {
                 ),
             )}
           </div>
+          <More handle={x.handle} />
           {x.cards.length > 0 && (
             <section>
               <h2 className="mb-4">Concerts</h2>
@@ -1198,6 +1231,72 @@ export function PersonPage() {
         </>
       )}
     </Load>
+  );
+}
+
+/** Listening and learning this person chose to show. Nothing appears, not even a heading, when they have not. */
+function More({ handle }: { handle: string }) {
+  const mu = useGet(`/people/${handle}/music`).data,
+    le = useGet(`/people/${handle}/learning`).data;
+  return (
+    <>
+      {mu && Object.keys(mu).length > 2 && (
+        <Panel title="Listening" className="mb-10">
+          <dl className="grid gap-5 sm:grid-cols-2">
+            {mu.hours !== undefined && (
+              <div>
+                <dt className="text-dim">Hours heard</dt>
+                <dd className="show text-2xl">{mu.hours ?? 'Unknown'}</dd>
+              </div>
+            )}
+            {(
+              [
+                ['artists', 'Top artists'],
+                ['genres', 'Top genres'],
+                ['discoveries', 'New to them'],
+              ] as const
+            ).map(
+              ([k, l]) =>
+                mu[k]?.length > 0 && (
+                  <div key={k}>
+                    <dt className="text-dim">{l}</dt>
+                    <dd>{mu[k].join(', ')}</dd>
+                  </div>
+                ),
+            )}
+          </dl>
+          <p className="mt-4 text-dim">
+            {fmtDate(mu.from)} to {fmtDate(mu.to)}, counted from files they added.
+          </p>
+        </Panel>
+      )}
+      {le && (
+        <Panel title="Music work" className="mb-10">
+          <ul className="space-y-3">
+            {le.items.map((i: any) => (
+              <li key={i.id}>
+                {i.link ? (
+                  <a className="link" href={i.link} target="_blank" rel="noopener noreferrer">
+                    {i.title}
+                  </a>
+                ) : (
+                  <span className="font-semibold">{i.title}</span>
+                )}
+                <span className="block text-dim">{i.about || words(i.kind)}</span>
+              </li>
+            ))}
+            {le.certificates.map((c: any) => (
+              <li key={c.code}>
+                <Link className="link" to={`/verify/certificate/${c.code}`}>
+                  {c.subject}
+                </Link>
+                <span className="block text-dim">Same Set Academy certificate, {fmtDate(c.issuedAt)}</span>
+              </li>
+            ))}
+          </ul>
+        </Panel>
+      )}
+    </>
   );
 }
 
@@ -1900,6 +1999,11 @@ export function SettingsPage() {
               value={v.matchOnPersonality}
               on={(x) => set({ ...v, matchOnPersonality: x })}
             />
+            <p>
+              <Link className="link" to="/app/music/privacy">
+                Connected music, listening and who can find you
+              </Link>
+            </p>
           </div>
         </Panel>
         <Panel title="Notifications">
