@@ -3,6 +3,8 @@ import { actionSchema, conditionSchema, TRIGGER_IDS } from './automation';
 import { httpsUrl, isoDate } from './schemas';
 import type { StaffPermission } from './rbac';
 import { PLATFORMS } from './marketing';
+import { CURRENCY_IDS, OFFER_KINDS } from './money';
+import { COURSE_LEVELS, SOUND_KINDS } from './academy';
 
 /** One definition drives the API validator, the admin table, the edit form, CSV export and the Firestore indexes. */
 export type Field = {
@@ -102,7 +104,17 @@ export const RESOURCES: Record<string, Resource> = {
       f('subject', 'Subject', 'text', { required: true, table: true }),
       sel('status', 'Status', ['open', 'in_progress', 'waiting', 'resolved', 'closed']),
       sel('priority', 'Priority', ['normal', 'low', 'high', 'urgent']),
-      sel('category', 'Category', ['account', 'autograph', 'artist', 'event', 'privacy', 'other']),
+      sel('category', 'Category', [
+        'account',
+        'autograph',
+        'artist',
+        'event',
+        'privacy',
+        'billing',
+        'music',
+        'academy',
+        'other',
+      ]),
       f('assignee', 'Assigned to (handle)', 'text', { table: true }),
       f('body', 'Request', 'textarea'),
       f('reply', 'Reply to requester', 'textarea', { help: 'Saving a new reply notifies the requester.' }),
@@ -246,6 +258,70 @@ export const RESOURCES: Record<string, Resource> = {
       f('resultSource', 'Where the result was read'),
     ],
   },
+  offers: {
+    key: 'offers',
+    label: 'Plans and prices',
+    one: 'plan or product',
+    about: 'What people can buy. Nothing is for sale until you set a price and make it available.',
+    collection: 'offers',
+    titleField: 'title',
+    read: 'finance.read',
+    write: 'finance.plans',
+    export: 'finance.read',
+    fields: [
+      f('title', 'Title', 'text', { required: true, table: true, max: 80 }),
+      sel('kind', 'Kind', OFFER_KINDS),
+      sel('status', 'Status', ['draft', 'available', 'retired']),
+      sel('currency', 'Currency', CURRENCY_IDS, { filter: false }),
+      f('price', 'Price', 'number', { table: true, help: 'In whole units, for example 250 or 4.99.' }),
+      sel('interval', 'Paid', ['once', 'month', 'year'], { filter: false }),
+      f('about', 'What is included', 'textarea', { max: 1000 }),
+      f('byPaystack', 'Card and Airtel Money (Paystack)', 'bool'),
+      f('byMpesa', 'M-Pesa (KES only)', 'bool'),
+      f('byPaypal', 'PayPal (USD only)', 'bool'),
+      f('unlocks', 'Unlocks (course slug, asset pack or event ID)', 'text', {
+        max: 120,
+        help: 'Leave empty for memberships and artist plans.',
+      }),
+      f('artistId', 'Artist who earns from this (ID)', 'text', { max: 120 }),
+      f('artistPercent', 'Artist’s share (%)', 'number'),
+      f('stock', 'How many can be sold', 'number', { help: 'Leave empty for no limit.' }),
+    ],
+  },
+  sounds: {
+    key: 'sounds',
+    label: 'Sound library',
+    one: 'sound',
+    about: 'Loops, one-shots, stems and tracks we have the right to share. Never commercial music.',
+    collection: 'sounds',
+    titleField: 'title',
+    read: 'academy.edit',
+    write: 'academy.edit',
+    export: 'academy.edit',
+    gates: [{ field: 'status', values: ['published'], permission: 'academy.review' }],
+    fields: [
+      f('title', 'Title', 'text', { required: true, table: true }),
+      sel('kind', 'Kind', SOUND_KINDS),
+      sel('status', 'Status', ['draft', 'under_review', 'published', 'archived']),
+      f('genre', 'Genre', 'text', { max: 40, table: true }),
+      sel('level', 'Level', COURSE_LEVELS, { table: false, filter: false }),
+      f('bpm', 'BPM', 'number'),
+      f('camelot', 'Key (Camelot, like 8A)', 'text', { max: 3 }),
+      f('about', 'About', 'textarea', { max: 1000 }),
+      sel('rights', 'Rights', ['own_work', 'licensed', 'public_domain'], { filter: false }),
+      f('licence', 'Licence and proof', 'textarea', {
+        required: true,
+        max: 1000,
+        help: 'Who owns it and what they allow.',
+      }),
+      f('licenceUrl', 'Licence link', 'url'),
+      f('credit', 'Credit line', 'text'),
+      f('download', 'May be downloaded', 'bool'),
+      sel('access', 'Who can use it', ['free', 'member', 'pack'], { filter: false }),
+      f('pack', 'Asset pack name', 'text', { max: 120, help: 'The same name a plan unlocks.' }),
+      f('fileId', 'File ID', 'text', { max: 40, help: 'Filled in when you upload a file.' }),
+    ],
+  },
   automations: {
     key: 'automations',
     label: 'Automations',
@@ -316,7 +392,7 @@ export function resourceSchema(key: string) {
     Object.fromEntries(
       r.fields.map((x) => {
         const b = fieldSchema(x, key);
-        return [x.name, x.required ? b : b.default((x.default ?? EMPTY[x.type] ?? '') as never)];
+        return [x.name, x.required ? b : b.default((x.default ?? (x.type in EMPTY ? EMPTY[x.type] : '')) as never)];
       }),
     ),
   );

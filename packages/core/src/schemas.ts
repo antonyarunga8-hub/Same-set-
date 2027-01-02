@@ -229,7 +229,7 @@ export const reportSchema = z.object({
 });
 export const ticketSchema = z.object({
   subject: s(160, 3),
-  category: z.enum(['account', 'autograph', 'artist', 'event', 'privacy', 'other']),
+  category: z.enum(['account', 'autograph', 'artist', 'event', 'privacy', 'billing', 'music', 'academy', 'other']),
   body: s(4000, 10),
 });
-export const staffRolesSchema = z.object({ roles: z.array(z.enum(STAFF_ROLE_IDS)).max(9) });
+export const staffRolesSchema = z.object({ roles: z.array(z.enum(STAFF_ROLE_IDS)).max(STAFF_ROLE_IDS.length) });

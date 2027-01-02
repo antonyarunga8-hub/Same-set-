@@ -5,3 +5,8 @@ export * from './compat';
 export * from './integrity';
 export * from './automation';
 export * from './marketing';
+export * from './music';
+export * from './money';
+export * from './dj';
+export * from './tracks';
+export * from './academy';

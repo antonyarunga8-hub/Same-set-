@@ -19,6 +19,16 @@ export const STAFF_PERMISSIONS = [
   'analytics.read',
   'audit.read',
   'ai.marketing',
+  'music.manage',
+  'finance.read',
+  'finance.refund',
+  'finance.payout',
+  'finance.plans',
+  'academy.edit',
+  'academy.review',
+  'academy.teach',
+  'academy.certify',
+  'academy.analytics',
 ] as const;
 export type StaffPermission = (typeof STAFF_PERMISSIONS)[number];
 
@@ -36,6 +46,8 @@ export const STAFF_ROLES = {
       'automations.manage',
       'analytics.read',
       'audit.read',
+      'music.manage',
+      'academy.analytics',
     ],
   },
   operations_manager: {
@@ -70,7 +82,21 @@ export const STAFF_ROLES = {
   content_editor: { label: 'Content Editor', permissions: ['content.edit', 'media.manage', 'campaigns.manage'] },
   support_agent: { label: 'Support Agent', permissions: ['tickets.manage', 'crm.read', 'users.read'] },
   moderator: { label: 'Moderator', permissions: ['moderation.act', 'users.read'] },
-  analyst: { label: 'Analyst', permissions: ['analytics.read', 'crm.read'] },
+  analyst: { label: 'Analyst', permissions: ['analytics.read', 'crm.read', 'academy.analytics'] },
+  // Money is its own set of roles. No other role except Super Administrator can see a payment.
+  finance_viewer: { label: 'Finance Viewer', permissions: ['finance.read'] },
+  finance_manager: {
+    label: 'Finance Manager',
+    permissions: ['finance.read', 'finance.refund', 'finance.payout', 'finance.plans'],
+  },
+  academy_editor: { label: 'Academy Editor', permissions: ['academy.edit'] },
+  academy_reviewer: { label: 'Academy Reviewer', permissions: ['academy.edit', 'academy.review'] },
+  instructor: { label: 'Instructor', permissions: ['academy.edit', 'academy.teach', 'academy.analytics'] },
+  mentor: { label: 'Mentor', permissions: ['academy.teach'] },
+  academy_admin: {
+    label: 'Academy Administrator',
+    permissions: ['academy.edit', 'academy.review', 'academy.teach', 'academy.certify', 'academy.analytics'],
+  },
 } as const satisfies Record<string, { label: string; permissions: readonly StaffPermission[] }>;
 export type StaffRole = keyof typeof STAFF_ROLES;
 export const STAFF_ROLE_IDS = Object.keys(STAFF_ROLES) as [StaffRole, ...StaffRole[]];
