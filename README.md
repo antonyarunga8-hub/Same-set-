@@ -85,7 +85,7 @@ Accounts start private. Matching, marketing, measurement and AI are off until so
 | Web and PWA | Built, and tested in Chromium |
 | Windows, macOS, Linux | Compile in GitHub Actions. Unsigned, and not used by anyone yet. [Windows](docs/platforms/windows.md), [macOS](docs/platforms/macos.md), [Linux](docs/platforms/linux.md) |
 | Android | A debug app compiles in GitHub Actions. Not run on a phone yet. [Android](docs/platforms/android.md) |
-| iOS | Configured, not compiled yet. [iOS](docs/platforms/ios.md) |
+| iOS | Compiles for the simulator in GitHub Actions. Not run yet. [iOS](docs/platforms/ios.md) |
 
 ## Tests
 
