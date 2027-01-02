@@ -59,7 +59,7 @@ async function sound(p: Page) {
     `${p.url()} scrolls sideways`,
   ).toBeLessThanOrEqual(0);
   const spills = await p.evaluate(() =>
-    [...document.querySelectorAll('[data-stat]')]
+    Array.from(document.querySelectorAll('[data-stat]'))
       .filter((e) => e.scrollWidth > e.clientWidth)
       .map((e) => e.textContent),
   );
