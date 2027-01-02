@@ -61,8 +61,14 @@ async function send(path: string, init: RequestInit = {}) {
   if (init.body) h.set('Content-Type', 'application/json');
   let r: Response;
   try {
-    r = await fetch(BASE + path, { ...init, headers: h });
-  } catch {
+    // A dead connection must become a message, not an endless wait. Uploads get longer.
+    r = await fetch(BASE + path, {
+      ...init,
+      headers: h,
+      signal: AbortSignal.timeout(path === '/media' ? 120_000 : 30_000),
+    });
+  } catch (e) {
+    if ((e as Error).name === 'TimeoutError') throw new ApiError(0, 'That took too long. Try again.', 'timeout');
     throw new ApiError(0, 'You appear to be offline. Check your connection and try again.', 'offline');
   }
   if (!r.ok) {

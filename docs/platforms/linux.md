@@ -1,6 +1,6 @@
 # Linux
 
-**Status: configured, not compiled.** Use the **Platforms** workflow, or build on Linux.
+**Status: compiles and packages in GitHub Actions**, on Ubuntu 22.04. Nobody has used the installed app yet. Use the **Platforms** workflow, or build on Linux.
 
 Install the system packages first (Debian and Ubuntu):
 

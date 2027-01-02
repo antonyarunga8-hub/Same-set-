@@ -494,7 +494,7 @@ function Editor({ start }: { start?: Card }) {
     {
       done: 'Saved.',
       then: async (r) => {
-        await refresh('/wallet', '/cards', '/matches');
+        void refresh('/wallet', '/cards', '/matches');
         go(`/app/wallet/${r.id}`);
       },
     },
@@ -639,7 +639,7 @@ export function CardPage() {
   const rm = useAction(() => del(`/wallet/${id}`), {
     done: 'Card removed.',
     then: async () => {
-      await refresh('/wallet');
+      void refresh('/wallet');
       go('/app/wallet');
     },
   });
@@ -1081,7 +1081,7 @@ export function PersonPage() {
   const block = useAction(() => post(`/blocks/${p.uid}`), {
     done: 'Blocked. You will not see each other.',
     then: async () => {
-      await refresh();
+      void refresh();
       go('/app/people');
     },
   });

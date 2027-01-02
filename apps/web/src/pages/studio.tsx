@@ -393,7 +393,7 @@ export function Signing() {
   });
   const open = useAction(() => post(`/studio/${aid}/sessions`, { editionId: ses, station: table }), {
     then: async (x) => {
-      await r('/studio');
+      void r('/studio');
       go(`/studio/${aid}/signing/${x.id}`);
     },
   });
@@ -544,7 +544,7 @@ export function Station() {
   const close = useAction(() => post(`/studio/${aid}/sessions/${sid}/close`), {
     done: 'Table closed.',
     then: async () => {
-      await r('/studio');
+      void r('/studio');
       go(`/studio/${aid}/signing`);
     },
   });

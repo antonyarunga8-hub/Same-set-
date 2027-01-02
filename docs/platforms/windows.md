@@ -2,7 +2,7 @@
 
 The desktop app is a Tauri window around the web app, in `apps/desktop`. The page has no access to the computer: no commands are registered. Links to other sites open in your normal browser.
 
-**Status:** see the [completion ledger](../product/completion-ledger.md) for whether it was compiled on the build machine.
+**Status: compiles and packages in GitHub Actions.** The installer is not signed, and nobody has used the installed app yet.
 
 ## Build
 

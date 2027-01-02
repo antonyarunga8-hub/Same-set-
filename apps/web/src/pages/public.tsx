@@ -302,7 +302,7 @@ export function EventPage() {
     {
       done: 'Saved to your wallet.',
       then: async (r) => {
-        await refresh('/wallet', '/events/', '/public/events/');
+        void refresh('/wallet', '/events/', '/public/events/');
         go(`/app/wallet/${r.id}`);
       },
     },

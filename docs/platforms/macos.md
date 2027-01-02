@@ -1,6 +1,6 @@
 # macOS
 
-**Status: configured, not compiled.** Needs a Mac, or the **Platforms** workflow in GitHub Actions.
+**Status: compiles and packages in GitHub Actions.** It is not signed, and nobody has used it on a Mac yet. Build on a Mac, or with the **Platforms** workflow.
 
 Build with the same commands as [Windows](windows.md). The result is a `.dmg`.
 
