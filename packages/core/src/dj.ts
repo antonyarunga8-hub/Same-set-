@@ -258,5 +258,136 @@ export function reviewMix(blends: Blend[]): { score: number | null; notes: strin
       notes.push(`${who}the keys are not neighbours on the Camelot wheel. Listen for clashes; it can still work.`);
     s += p;
   }
-  return { score: Math.round(s / long.length), notes };
+  return { score: Math.round(s / long.length), notes: notes.map((n) => n[0]!.toUpperCase() + n.slice(1)) };
 }
+
+/** Average loudness of each 16-beat phrase, 0 to 1 against the loudest, to show where a track rises and rests. */
+export function phraseEnergy(x: Float32Array, rate: number, b: { bpm: number; offset: number }): number[] {
+  const len = (16 * 60 * rate) / b.bpm,
+    out: number[] = [];
+  for (let s = b.offset * rate; s + len / 2 < x.length; s += len) {
+    let e = 0,
+      n = 0;
+    for (let i = Math.floor(s); i < Math.min(x.length, s + len); i += 4) {
+      e += x[i]! * x[i]!;
+      n++;
+    }
+    out.push(Math.sqrt(e / n));
+  }
+  const top = Math.max(...out, 1e-9);
+  return out.map((v) => v / top);
+}
+export interface DeckNow {
+  playing: boolean;
+  /** How much of the deck reaches the room, 0 to 1. */
+  level: number;
+  t: number;
+  /** The track's own tempo. */
+  bpm: number;
+  offset: number;
+  rate: number;
+  key: Key | null;
+  startedAt: number;
+  startedOnPhrase: boolean;
+  synced: boolean;
+  low: number;
+}
+/** Watches two or more decks and writes down each time two are heard together. It only reports what it measured. */
+export class MixLog {
+  blends: (Blend & { synced: boolean; bassSwap: boolean })[] = [];
+  private open?: {
+    at: number;
+    n: number;
+    gap: number;
+    tempo: number;
+    clipped: boolean;
+    phrase: boolean;
+    harmonic: boolean | null;
+    synced: boolean;
+    ids: string;
+    lows: [number, number];
+    swap: boolean;
+  };
+  add(t: number, decks: DeckNow[], clipped: boolean) {
+    const l = decks
+      .map((d, i) => ({ d, i }))
+      .filter(({ d }) => d.playing && d.level > 0.1 && d.bpm > 0)
+      .sort((a, b) => b.d.level - a.d.level)
+      .slice(0, 2)
+      .sort((a, b) => a.i - b.i);
+    const ids = l.length === 2 ? l.map((x) => x.i).join() : '';
+    if (this.open && this.open.ids !== ids) this.close(t);
+    if (!ids) return;
+    const [a, b] = l.map((x) => x.d) as [DeckNow, DeckNow];
+    const ea = a.bpm * a.rate,
+      eb = b.bpm * b.rate;
+    const into = a.startedAt > b.startedAt ? a : b;
+    const o = (this.open ??= {
+      at: t,
+      n: 0,
+      gap: 0,
+      tempo: 0,
+      clipped: false,
+      phrase: into.startedOnPhrase,
+      harmonic:
+        a.key && b.key
+          ? harmonicMoves(camelot(shiftKey(a.key, a.rate))).includes(camelot(shiftKey(b.key, b.rate)))
+          : null,
+      synced: false,
+      ids,
+      lows: [a.low, b.low],
+      swap: false,
+    });
+    o.n++;
+    o.gap += Math.abs(beatGap(a, b)) * (60000 / ea);
+    o.tempo += (Math.abs(ea - eb) / ea) * 100;
+    o.clipped ||= clipped;
+    o.synced ||= a.synced || b.synced;
+    // A swap: one bass was clearly down at first and the other is clearly down now.
+    const d0 = o.lows[0] - o.lows[1],
+      d1 = a.low - b.low;
+    o.swap ||= Math.abs(d0) >= 9 && Math.abs(d1) >= 9 && Math.sign(d0) !== Math.sign(d1);
+  }
+  close(t: number) {
+    const o = this.open;
+    this.open = undefined;
+    if (o && o.n > 1)
+      this.blends.push({
+        at: o.at,
+        seconds: t - o.at,
+        gapMs: o.gap / o.n,
+        tempoPct: o.tempo / o.n,
+        phrase: o.phrase,
+        clipped: o.clipped,
+        harmonic: o.harmonic,
+        synced: o.synced,
+        bassSwap: o.swap,
+      });
+  }
+}
+export const CHALLENGES = [
+  {
+    id: 'by-ear',
+    title: 'By ear',
+    text: 'Hold two tracks within 20 ms for 15 seconds without Sync.',
+    pass: (b: MixLog['blends']) => b.some((x) => !x.synced && x.seconds >= 15 && x.gapMs <= 20),
+  },
+  {
+    id: 'on-phrase',
+    title: 'On the phrase',
+    text: 'Make three blends that each start on a 16-beat phrase.',
+    pass: (b: MixLog['blends']) => b.filter((x) => x.phrase && x.seconds >= 4).length >= 3,
+  },
+  {
+    id: 'bass-swap',
+    title: 'Bass swap',
+    text: 'Start with one bass down and finish with the other down, without clipping.',
+    pass: (b: MixLog['blends']) => b.some((x) => x.bassSwap && !x.clipped),
+  },
+  {
+    id: 'in-key',
+    title: 'In key',
+    text: 'Blend two tracks that are neighbours on the Camelot wheel for 15 seconds.',
+    pass: (b: MixLog['blends']) => b.some((x) => x.harmonic === true && x.seconds >= 15),
+  },
+] as const;
