@@ -13,7 +13,7 @@ import {
   ShieldCheck,
   Trash2,
 } from 'lucide-react';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { Link, useNavigate, useOutletContext, useParams, useSearchParams } from 'react-router';
 import { GENRES, HUMOUR, PERSONALITY_QUESTIONS, type Settings } from '@same-set/core';
 import { attendance, AuthLabel, downloadCard, Pass, Qr, type Card } from '../card';
@@ -93,6 +93,12 @@ export function Report({ type, id, close }: { type: string; id: string; close: (
   );
 }
 
+/** The line shown when a dashboard section is empty. It says so only once we know. */
+const Quiet = ({ q, children }: { q: { isPending: boolean; error: unknown }; children: ReactNode }) => (
+  <p className="text-dim" role={q.isPending ? 'status' : undefined}>
+    {q.isPending ? 'Loading' : q.error ? 'This did not load. Reload to try again.' : children}
+  </p>
+);
 export function Dashboard() {
   const me = useMine();
   const w = useGet<Card[]>('/wallet'),
@@ -192,7 +198,7 @@ export function Dashboard() {
               </Link>
             ))
           ) : (
-            <p className="text-dim">No matches yet. Adding favourite artists helps.</p>
+            <Quiet q={m}>No matches yet. Adding favourite artists helps.</Quiet>
           )}
         </section>
         <section>
@@ -209,7 +215,7 @@ export function Dashboard() {
               ))}
             </ul>
           ) : (
-            <p className="text-dim">No upcoming concerts are listed yet.</p>
+            <Quiet q={ev}>No upcoming concerts are listed yet.</Quiet>
           )}
         </section>
         <section>
@@ -223,12 +229,12 @@ export function Dashboard() {
               ))}
             </div>
           ) : (
-            <p className="text-dim">
+            <Quiet q={f}>
               Follow an artist to get their news here.{' '}
               <Link className="link" to="/artists">
                 Browse artists
               </Link>
-            </p>
+            </Quiet>
           )}
         </section>
         <section>
@@ -246,7 +252,7 @@ export function Dashboard() {
               </div>
             ))
           ) : (
-            <p className="text-dim">Posts from connections and artists appear here.</p>
+            <Quiet q={feed}>Posts from connections and artists appear here.</Quiet>
           )}
         </section>
       </div>
@@ -1208,7 +1214,7 @@ export function Messages() {
       <div className={uid ? 'hidden md:block' : ''}>
         <Head title="Messages" help="messages-and-communities" />
       </div>
-      <div className="grid gap-6 md:grid-cols-[17rem_1fr]">
+      <div className={`grid gap-6 ${uid || q.data?.length ? 'md:grid-cols-[17rem_1fr]' : ''}`}>
         <div className={uid ? 'hidden md:block' : ''}>
           <Load q={q}>
             {(l) =>
@@ -1239,7 +1245,16 @@ export function Messages() {
                   ))}
                 </ul>
               ) : (
-                <p className="text-dim">No messages yet. Connect with someone first.</p>
+                <Empty
+                  title="No messages yet"
+                  action={
+                    <Link className="btn btn-side" to="/app/people">
+                      Find people
+                    </Link>
+                  }
+                >
+                  Messages open once you are connected with someone.
+                </Empty>
               )
             }
           </Load>
@@ -1250,9 +1265,9 @@ export function Messages() {
           ) : q.isPending || cx.isPending ? null : (
             <Empty title="You are not connected">Messages open once you are connected.</Empty>
           )
-        ) : (
+        ) : q.data?.length ? (
           <div className="hidden place-items-center text-dim md:grid">Choose a conversation.</div>
-        )}
+        ) : null}
       </div>
     </>
   );

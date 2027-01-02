@@ -289,6 +289,7 @@ test('pages fit a phone, and the light theme works', async ({ browser }) => {
     '/events',
     '/help/concert-wallet',
     '/',
+    '/artists',
   ]) {
     await p.goto(path);
     await expect(p.getByRole('heading').first()).toBeVisible();
@@ -298,6 +299,8 @@ test('pages fit a phone, and the light theme works', async ({ browser }) => {
       `${path} scrolls sideways`,
     ).toBeLessThanOrEqual(0);
   }
+  await p.getByRole('button', { name: 'Menu' }).click();
+  await expect(p.getByRole('link', { name: 'Open wallet' })).toBeVisible();
   await p.getByRole('button', { name: 'Use light theme' }).click();
   expect(await p.evaluate(() => document.documentElement.dataset.theme)).toBe('light');
 });

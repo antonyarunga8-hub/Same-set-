@@ -44,17 +44,21 @@ async function open(email: string | null, size: Size, theme = 'dark') {
   }
   return p;
 }
-async function settle(p: Page, size: string) {
+async function settle(p: Page, size: Size) {
   await p.locator('h1, h2').first().waitFor();
   await p.waitForFunction(
     () => !Array.from(document.querySelectorAll('[role=status]')).some((x) => x.textContent === 'Loading'),
   );
   await p.evaluate(() => document.fonts.ready);
   await p.waitForTimeout(900);
-  const bad = await p.evaluate(() => ({
-    wide: document.documentElement.scrollWidth - innerWidth,
-    failed: /That did not load|Something broke/.test(document.body.innerText),
-  }));
+  // A phone zooms out to fit a page that is too wide, so compare with the width we asked for.
+  const bad = await p.evaluate(
+    (width) => ({
+      wide: document.documentElement.scrollWidth - width,
+      failed: /That did not load|Something broke/.test(document.body.innerText),
+    }),
+    SIZES[size][0],
+  );
   if (bad.wide > 0) faults.push(`${p.url()} ${size}: ${bad.wide}px too wide`);
   if (bad.failed) faults.push(`${p.url()} ${size}: failed to load`);
 }

@@ -26,7 +26,12 @@ import { Avatar, Modal, Problem } from './ui';
 
 export const Logo = () => (
   <Link to="/" className="flex min-h-11 items-center" aria-label="Same Set home">
-    <Lockup height={36} />
+    <span className="sm:hidden">
+      <Lockup height={30} />
+    </span>
+    <span className="hidden sm:block">
+      <Lockup height={36} />
+    </span>
   </Link>
 );
 const stored = () => {
@@ -89,7 +94,7 @@ export function PublicShell() {
       <Skip />
       <Scroll />
       <header className="glass sticky top-0 z-40">
-        <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
+        <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-2 px-4 sm:px-6">
           <Logo />
           <nav aria-label="Main" className="hidden gap-7 lg:flex">
             {PUBLIC.map(([to, l]) => (
@@ -103,9 +108,11 @@ export function PublicShell() {
             ))}
           </nav>
           <div className="flex items-center gap-1">
-            <ThemeButton />
+            <span className="max-[359px]:hidden">
+              <ThemeButton />
+            </span>
             {user ? (
-              <Link to="/app" className="btn btn-main">
+              <Link to="/app" className="btn btn-main !hidden sm:!inline-flex">
                 Open wallet
               </Link>
             ) : (
@@ -130,7 +137,7 @@ export function PublicShell() {
         </div>
         {open && (
           <nav aria-label="Menu" className="grid border-t border-line px-4 py-2 lg:hidden">
-            {[...PUBLIC, ['/help', 'Help'], ['/login', 'Sign in']].map(([to, l]) => (
+            {[...PUBLIC, ['/help', 'Help'], user ? ['/app', 'Open wallet'] : ['/login', 'Sign in']].map(([to, l]) => (
               <Link key={to} to={to!} className="py-3 font-medium">
                 {l}
               </Link>

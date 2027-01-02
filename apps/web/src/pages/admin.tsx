@@ -375,7 +375,13 @@ function List({ r }: { r: Resource }) {
               )}
             </>
           ) : (
-            <Empty title={`No ${r.label.toLowerCase()} to show`}>
+            <Empty
+              title={
+                sp.size
+                  ? 'Nothing matches'
+                  : `No ${r.key === 'tickets' ? 'tickets' : r.key === 'content' ? 'entries' : r.key === 'calendar' ? 'entries' : r.label.toLowerCase()} yet`
+              }
+            >
               {sp.size
                 ? 'Clear the search or filter to see everything.'
                 : `Create the first ${r.one}, or wait for the platform to add one.`}

@@ -50,7 +50,7 @@ const Frame = ({ title, children }: { title: string; children: React.ReactNode }
       <div className="relative isolate hidden bg-[#070b1a] md:block">
         <StageArt seed="front-row-9" />
         <div className="grid h-full place-content-center justify-items-center gap-8 pb-[12%] text-white">
-          <Symbol size={168} mono className="drop-shadow-[0_6px_40px_#000a]" />
+          <Symbol size={168} mono />
           <p className="show text-center text-2xl leading-tight">
             Your music.
             <br />
