@@ -557,8 +557,14 @@ export function Avatar({ p, size = 44 }: { p: { displayName: string; photoId?: s
   );
 }
 export const Stat = ({ n, label }: { n: ReactNode; label: string }) => (
-  <div>
-    <div className="show text-3xl tabular-nums">{n}</div>
+  <div className="min-w-0">
+    {/* A word or a large sum is wider than a count, so it is set smaller to stay inside its column. */}
+    <div
+      className={`show tabular-nums ${String(n).length > 8 ? 'text-xl leading-9 sm:text-2xl sm:leading-9' : 'text-3xl'}`}
+      data-stat
+    >
+      {n}
+    </div>
     <div className="text-dim">{label}</div>
   </div>
 );

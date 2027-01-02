@@ -58,6 +58,12 @@ async function sound(p: Page) {
     await p.evaluate(() => document.documentElement.scrollWidth - innerWidth),
     `${p.url()} scrolls sideways`,
   ).toBeLessThanOrEqual(0);
+  const spills = await p.evaluate(() =>
+    [...document.querySelectorAll('[data-stat]')]
+      .filter((e) => e.scrollWidth > e.clientWidth)
+      .map((e) => e.textContent),
+  );
+  expect(spills, `${p.url()} has figures wider than their column`).toEqual([]);
 }
 const plays = (who: string, n: number, from: number) =>
   Array.from({ length: n }, (_, i) => ({

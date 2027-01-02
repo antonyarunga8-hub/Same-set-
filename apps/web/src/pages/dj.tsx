@@ -312,7 +312,7 @@ function DeckPanel({ d, range }: { d: Deck; range: number }) {
               <dd className="show text-2xl">{d.key ? camelot(d.key) : '?'}</dd>
             </div>
             <div>
-              <dt className="text-dim">Against deck {lead?.name ?? '?'}</dt>
+              <dt className="text-dim">{lead ? `Against deck ${lead.name}` : 'Other deck'}</dt>
               <dd className="pt-1">
                 {lead?.key && d.key
                   ? harmonicMoves(camelot(lead.key)).includes(camelot(d.key))
