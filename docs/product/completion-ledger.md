@@ -60,7 +60,7 @@ Checked on 2 January 2027, on GitHub's machines. The [Actions page](https://gith
 | Deployment | Not done. Needs a Firebase project on a paid plan |
 | Licence | Not chosen by the owner |
 | Repository description and topics | Done |
-| Default branch | Still `build/v0.1`, kept equal to `main`. The owner can switch it to `main` in the repository settings |
+| Default branch | `main` |
 
 ## Open items, in order
 
