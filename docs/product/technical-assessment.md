@@ -13,7 +13,7 @@ The GitHub repository was empty: no branches, no files. There was no earlier Sam
 | No Firebase project or credentials supplied | Built and tested on the Firebase emulators. Nothing is deployed |
 | No AI, ticketing or push credentials | Those features are implemented and report "not configured" until keys exist. No responses are mocked |
 | No licensed concert or artist photography | Card artwork is generated from the record number. No artist likeness is used |
-| Build machine is Windows, without the Android SDK or macOS | Android and iOS are prepared but not compiled |
+| Build machine is Windows, without the Android SDK or macOS | Android, iOS, macOS and Linux are compiled in GitHub Actions instead |
 | No legal text supplied | Privacy and terms guides describe behaviour and are marked as needing a lawyer. No licence file is included |
 
 ## Main risks and how the design answers them
