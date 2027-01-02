@@ -348,11 +348,11 @@ export function Wallet() {
             </Empty>
           ) : (
             <>
-              <div className="mb-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr_auto]">
+              <div className="mb-8 grid grid-cols-2 gap-3 lg:grid-cols-[1.4fr_1fr_1fr_1fr_auto]">
                 <input
                   aria-label="Search your wallet"
                   placeholder="Search artist, place or song"
-                  className="field"
+                  className="field col-span-2 lg:col-span-1"
                   value={s}
                   onChange={(e) => setS(e.target.value)}
                 />
@@ -1183,51 +1183,57 @@ export function Messages() {
   const cx = useGet('/connections');
   const person = cur?.person ?? cx.data?.connections.find((c: any) => c.person.uid === uid)?.person;
   return (
-    <div className="grid gap-6 md:grid-cols-[17rem_1fr]">
+    <>
       <div className={uid ? 'hidden md:block' : ''}>
         <Head title="Messages" help="messages-and-communities" />
-        <Load q={q}>
-          {(l) =>
-            l.length ? (
-              <ul>
-                {l.map((c: any) => (
-                  <li key={c.id}>
-                    <Link
-                      to={`/app/messages/${c.person.uid}`}
-                      className={`flex items-center gap-3 rounded-xl px-3 py-3 ${c.person.uid === uid ? 'bg-raise' : 'hover:bg-raise'}`}
-                    >
-                      <Avatar p={c.person} />
-                      <span className="min-w-0 flex-1">
-                        <span className="flex justify-between gap-2">
-                          <span className="truncate font-semibold">{c.person.displayName}</span>
-                          {c.unread > 0 && (
-                            <span className="rounded-full bg-blue px-2 text-sm font-bold text-on-blue">{c.unread}</span>
-                          )}
-                        </span>
-                        <span className="block truncate text-dim">
-                          {c.status === 'request' && c.incoming ? 'Message request' : c.preview}
-                        </span>
-                      </span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            ) : (
-              <p className="text-dim">No messages yet. Connect with someone first.</p>
-            )
-          }
-        </Load>
       </div>
-      {uid ? (
-        person ? (
-          <Thread key={uid} me={me} person={person} conv={cur} />
-        ) : q.isPending || cx.isPending ? null : (
-          <Empty title="You are not connected">Messages open once you are connected.</Empty>
-        )
-      ) : (
-        <div className="hidden place-items-center text-dim md:grid">Choose a conversation.</div>
-      )}
-    </div>
+      <div className="grid gap-6 md:grid-cols-[17rem_1fr]">
+        <div className={uid ? 'hidden md:block' : ''}>
+          <Load q={q}>
+            {(l) =>
+              l.length ? (
+                <ul>
+                  {l.map((c: any) => (
+                    <li key={c.id}>
+                      <Link
+                        to={`/app/messages/${c.person.uid}`}
+                        className={`flex items-center gap-3 rounded-xl px-3 py-3 ${c.person.uid === uid ? 'bg-raise' : 'hover:bg-raise'}`}
+                      >
+                        <Avatar p={c.person} />
+                        <span className="min-w-0 flex-1">
+                          <span className="flex justify-between gap-2">
+                            <span className="truncate font-semibold">{c.person.displayName}</span>
+                            {c.unread > 0 && (
+                              <span className="rounded-full bg-blue px-2 text-sm font-bold text-on-blue">
+                                {c.unread}
+                              </span>
+                            )}
+                          </span>
+                          <span className="block truncate text-dim">
+                            {c.status === 'request' && c.incoming ? 'Message request' : c.preview}
+                          </span>
+                        </span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              ) : (
+                <p className="text-dim">No messages yet. Connect with someone first.</p>
+              )
+            }
+          </Load>
+        </div>
+        {uid ? (
+          person ? (
+            <Thread key={uid} me={me} person={person} conv={cur} />
+          ) : q.isPending || cx.isPending ? null : (
+            <Empty title="You are not connected">Messages open once you are connected.</Empty>
+          )
+        ) : (
+          <div className="hidden place-items-center text-dim md:grid">Choose a conversation.</div>
+        )}
+      </div>
+    </>
   );
 }
 function Thread({ me, person, conv }: { me: Me; person: any; conv: any }) {
@@ -1452,7 +1458,7 @@ export function Community() {
           </Load>
         </div>
         <aside>
-          <div className="mb-3 flex items-center justify-between">
+          <div className="mb-3 flex flex-wrap items-center justify-between gap-x-3">
             <h2>Communities</h2>
             <Button kind="text" onClick={() => setMake(true)}>
               Start one

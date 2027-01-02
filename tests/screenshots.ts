@@ -33,7 +33,7 @@ async function open(email: string | null, mobile = false) {
 async function shot(p: Page, path: string, file: string, ready: string | RegExp, then?: (p: Page) => Promise<unknown>) {
   await p.goto(path);
   await p.getByText(ready).first().waitFor();
-  await p.waitForLoadState('networkidle', { timeout: 10_000 }).catch(() => {});
+  await p.getByText('Loading', { exact: true }).first().waitFor({ state: 'detached' });
   if (then) await then(p);
   await p.evaluate(() => document.fonts.ready);
   await p.waitForTimeout(700);

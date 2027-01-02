@@ -94,11 +94,17 @@ export function stage(seed: string) {
   crowd += ' L520 600 L520 700 Z';
   return { a, b, beams, crowd, glowX: 120 + r() * 260, glowY: 430 + r() * 90 };
 }
-export function StageArt({ seed, slice = true }: { seed: string; slice?: boolean }) {
+/** `wide` frames the lights and glow in a banner, where the default would show only the crowd. */
+export function StageArt({ seed, wide = false }: { seed: string; wide?: boolean }) {
   const s = stage(seed),
     id = `s${seed.replace(/\W/g, '')}`;
   return (
-    <svg className="pass-art" viewBox="0 0 500 700" preserveAspectRatio={slice ? 'xMidYMax slice' : 'none'} aria-hidden>
+    <svg
+      className="pass-art"
+      viewBox="0 0 500 700"
+      preserveAspectRatio={wide ? 'xMidYMid slice' : 'xMidYMax slice'}
+      aria-hidden
+    >
       <defs>
         {(
           [
@@ -160,8 +166,14 @@ export function Ink({
 
 export const attendance = (c: Pick<Card, 'attendance'>) =>
   c.attendance === 'station_verified' ? 'Verified at the signing table' : 'Self-reported';
-export const nameSize = (n: string) =>
-  `${Math.max(7.5, Math.min(15, 92 / Math.max(5, Math.max(...n.split(/\s+/).map((w) => w.length)) * 0.98)))}cqw`;
+/** Sizes the name so its longest word fits on one line. Letter widths are estimates for the display face, in ems. */
+const em = (w: string) =>
+  [...w].reduce(
+    (n, c) => n + (/[mwMW@%]/.test(c) ? 1.2 : /[iljtfrI.,'!&-]/.test(c) ? 0.64 : /[A-Z0-9]/.test(c) ? 0.98 : 0.86),
+    0,
+  );
+export const nameSize = (n: string, room = 86) =>
+  `${Math.max(5.5, Math.min(15, room / Math.max(1, ...n.split(/\s+/).map(em)))).toFixed(2)}cqw`;
 export function Pass({ card, to, live }: { card: Card; to?: string; live?: boolean }) {
   const sig = card.autographs?.find((a) => a.status === 'valid');
   const inner = (
@@ -169,7 +181,7 @@ export function Pass({ card, to, live }: { card: Card; to?: string; live?: boole
       <StageArt seed={card.recordNo} />
       <span className="pass-body">
         <span className="flex items-start justify-between gap-2">
-          <span className="pass-name" style={{ fontSize: nameSize(card.artistName) }}>
+          <span className="pass-name" style={{ fontSize: nameSize(card.artistName, card.favourite ? 68 : 86) }}>
             {card.artistName}
           </span>
           {card.favourite && (

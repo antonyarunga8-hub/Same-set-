@@ -25,7 +25,7 @@ const SAMPLE: Card = {
   id: '',
   recordNo: 'YOUR-CARD',
   eventId: null,
-  artistName: 'The one you queued for',
+  artistName: 'Your favourite band',
   concertName: 'The night you still talk about',
   tour: '',
   venue: 'Your venue',
@@ -312,7 +312,7 @@ export function EventPage() {
       {(e) => (
         <>
           <div className="relative isolate mb-10 overflow-hidden rounded-[28px] bg-[#070b1a] px-6 pb-10 pt-32 text-white sm:px-10">
-            <StageArt seed={e.id} />
+            <StageArt seed={e.id} wide />
             <h1>{e.artistName}</h1>
             <p className="mt-3 text-xl text-white/90">{e.title}</p>
           </div>
@@ -485,7 +485,7 @@ export function ArtistPage() {
                 <span className="absolute inset-0 -z-10 bg-gradient-to-t from-black/85 to-black/10" />
               </>
             ) : (
-              <StageArt seed={a.id} />
+              <StageArt seed={a.id} wide />
             )}
             <h1 className="flex flex-wrap items-center gap-3">
               {a.name}
@@ -707,7 +707,7 @@ export function VerifyResult() {
               {a.signature && (
                 <>
                   <div className="relative isolate mb-8 overflow-hidden rounded-[24px] bg-[#070b1a] p-8 text-white">
-                    <StageArt seed={a.id} />
+                    <StageArt seed={a.id} wide />
                     <Ink signature={a.signature} label={`Signature of ${a.artistName}`} />
                   </div>
                   <Panel>

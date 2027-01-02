@@ -248,7 +248,7 @@ function Inner({ me }: { me: Me }) {
       <Skip />
       <Scroll />
       <div className="lg:grid lg:grid-cols-[15.5rem_1fr]">
-        <aside className="sticky top-0 hidden h-dvh flex-col border-r border-line px-3 py-5 lg:flex">
+        <aside className="sticky top-0 hidden h-[calc(100dvh-var(--strip,0px))] flex-col overflow-y-auto border-r border-line px-3 py-5 lg:flex">
           <div className="mb-7 px-3">
             <Logo />
           </div>
@@ -308,7 +308,7 @@ function Inner({ me }: { me: Me }) {
       </div>
       <nav
         aria-label="Tabs"
-        className="glass fixed inset-x-0 bottom-0 z-30 grid grid-cols-5 border-t border-line pb-[env(safe-area-inset-bottom)] lg:hidden"
+        className="fixed inset-x-0 bottom-0 bg-bg z-30 grid grid-cols-5 border-t border-line pb-[env(safe-area-inset-bottom)] lg:hidden"
       >
         {TABS.map(([to, l, I]) => (
           <NavLink

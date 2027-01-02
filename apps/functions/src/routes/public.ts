@@ -114,6 +114,13 @@ pub.post('/events/submit', async (req, res) => {
   });
   res.status(201).json({ id });
 });
+/** Coming dates first, soonest at the top, then past dates with the latest at the top. */
+const nextFirst = (x: Doc, y: Doc) => {
+  const t = now().slice(0, 10),
+    a = x.date >= t,
+    b = y.date >= t;
+  return a !== b ? (a ? -1 : 1) : a ? x.date.localeCompare(y.date) : y.date.localeCompare(x.date);
+};
 pub.get('/public/artists', async (req, res) => {
   const q = searchKey(String(req.query.q ?? ''));
   let x: FirebaseFirestore.Query = db.collection('artists').where('verified', '==', true);
@@ -146,7 +153,7 @@ pub.get('/public/artists/:slug', async (req, res) => {
     events: ev
       .filter((e) => ['published', 'completed'].includes(e.status))
       .map(event)
-      .sort((x, y) => y.date.localeCompare(x.date)),
+      .sort(nextFirst),
     posts: posts.map(({ id, body, at }) => ({ id, body, at })),
     editions: eds.map(({ id, name, eventTitle, limit: l, issued, closed }) => ({
       id,

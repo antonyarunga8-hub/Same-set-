@@ -53,6 +53,8 @@ export class ApiError extends Error {
 }
 async function send(path: string, init: RequestInit = {}) {
   const h = new Headers(init.headers);
+  // A reload restores the session a moment later. Asking before then would look signed out.
+  await auth.authStateReady();
   const t = await auth.currentUser?.getIdToken();
   if (t) h.set('Authorization', `Bearer ${t}`);
   if (check) h.set('X-Firebase-AppCheck', (await appCheckToken(check)).token);
@@ -111,9 +113,13 @@ export const useRefresh = () => {
 let state: { ready: boolean; user: User | null; n: number } = { ready: false, user: null, n: 0 };
 const subs = new Set<() => void>();
 onIdTokenChanged(auth, (user) => {
-  const swap = user?.uid !== state.user?.uid;
+  const swap = state.ready && user?.uid !== state.user?.uid;
   state = { ready: true, user, n: state.n + 1 };
-  if (swap) queries.clear();
+  // Another account must never see this one's data. Resetting, unlike clearing, also reloads what is on screen.
+  if (swap) {
+    queries.removeQueries({ type: 'inactive' });
+    void queries.resetQueries();
+  }
   subs.forEach((f) => f());
 });
 export const useAuth = () =>

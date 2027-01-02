@@ -109,6 +109,7 @@ test('an artist applies and a person verifies them', async ({ browser }) => {
   await expect(s.getByText('No applications waiting')).toBeVisible();
   await a.goto('/studio');
   await expect(a.getByRole('heading', { name: 'Artist studio' })).toBeVisible();
+  // A signed-in person opening a public page directly: the session restores while the page loads.
   await a.goto('/artists');
   await expect(a.getByText('Sol Synthetic Band')).toBeVisible();
 });
@@ -291,7 +292,7 @@ test('pages fit a phone, and the light theme works', async ({ browser }) => {
   ]) {
     await p.goto(path);
     await expect(p.getByRole('heading').first()).toBeVisible();
-    await p.waitForLoadState('networkidle').catch(() => {});
+    await expect(p.getByText('Loading', { exact: true })).toHaveCount(0);
     expect(
       await p.evaluate(() => document.documentElement.scrollWidth - innerWidth),
       `${path} scrolls sideways`,

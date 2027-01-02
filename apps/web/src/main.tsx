@@ -41,11 +41,13 @@ class Boundary extends Component<{ children: ReactNode }, { bad: boolean }> {
   }
 }
 
+// The test strip sits above the app, so the sidebar gives up its height.
+if (EMULATED) document.documentElement.style.setProperty('--strip', '1.75rem');
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <Boundary>
       {EMULATED && (
-        <p className="bg-lamp px-4 py-1 text-center text-sm font-semibold text-[#1a1000]">
+        <p className="bg-[#ffc069] px-4 py-1 text-center text-sm font-semibold text-[#1a1000]">
           Test environment. All people, artists and events here are synthetic.
         </p>
       )}
