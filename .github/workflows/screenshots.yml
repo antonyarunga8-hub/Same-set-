@@ -32,7 +32,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add assets
           git diff --cached --quiet || git commit -m 'assets(screenshots): refresh JPEG captures from the running app'
-          git pull -q --rebase && git push
+          git pull -q --rebase --autostash && git push
 
   # Opens the real Linux program on a virtual screen and photographs its window.
   desktop:
@@ -68,4 +68,4 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add assets
           git diff --cached --quiet || git commit -m 'assets(screenshots): capture the Linux desktop app'
-          git pull -q --rebase && git push
+          git pull -q --rebase --autostash && git push

@@ -336,7 +336,7 @@ function List({ r }: { r: Resource }) {
         {(x) =>
           x.items.length ? (
             <>
-              <div className="panel overflow-x-auto">
+              <div className="panel relative overflow-x-auto">
                 <table className="data w-full">
                   <thead>
                     <tr>
@@ -769,7 +769,7 @@ export function Oversight() {
       <Load q={q}>
         {(l) =>
           l.length ? (
-            <div className="panel overflow-x-auto">
+            <div className="panel relative overflow-x-auto">
               <table className="data w-full">
                 <thead>
                   <tr>
@@ -944,7 +944,7 @@ export function Members() {
       <Load q={d}>
         {(l) =>
           l.length ? (
-            <div className="panel overflow-x-auto">
+            <div className="panel relative overflow-x-auto">
               <table className="data w-full">
                 <thead>
                   <tr>
@@ -1062,7 +1062,7 @@ export function Runs() {
       <Load q={q}>
         {(l) =>
           l.length ? (
-            <div className="panel overflow-x-auto">
+            <div className="panel relative overflow-x-auto">
               <table className="data w-full">
                 <thead>
                   <tr>
@@ -1127,7 +1127,7 @@ export function Audit() {
         {(l) =>
           l.length ? (
             <>
-              <div className="panel overflow-x-auto">
+              <div className="panel relative overflow-x-auto">
                 <table className="data w-full">
                   <thead>
                     <tr>

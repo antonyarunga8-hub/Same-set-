@@ -728,7 +728,7 @@ export function Issued() {
       <Load q={q}>
         {(l) =>
           l.length ? (
-            <div className="panel overflow-x-auto">
+            <div className="panel relative overflow-x-auto">
               <table className="data w-full">
                 <thead>
                   <tr>
