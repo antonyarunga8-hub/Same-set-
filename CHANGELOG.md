@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- New logo, app icons, favicon, sharing image and brand guidelines
+- The logo on loading, error, empty and sign-in screens, on cards, and beside the signing table code
+- A live preview of the card while you add a concert
+- Screenshots now show a real, empty copy of the app. Pictures with test data are kept apart
+
 ## 0.1.0 (1 January 2027)
 
 First version. Runs on local emulators and is not deployed.

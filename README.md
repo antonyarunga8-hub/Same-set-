@@ -1,34 +1,86 @@
+![Same Set. Your music. Your people. Your history.](assets/brand/jpg/readme-banner.jpg)
+
 # Same Set
 
-**Your music. Your people. Your history.**
+**A music-powered social platform connecting artists and fans through verified digital autographs, concert wallets, music discovery and shared experiences.**
 
-Same Set is a concert wallet, a way for artists to sign for fans digitally, and a place to meet people with the same taste. Every autograph can be checked by anyone with its QR code.
+Keep a card for every concert you have been to. Collect autographs that anyone can check. Meet the people who were singing along.
 
-> **Status:** version 0.1, working on local emulators. It has not been deployed, and there is no public site. See the [completion ledger](docs/product/completion-ledger.md) for what is finished, partly finished and not started.
+> [!NOTE]
+> **Version 0.1. Not deployed.** Same Set works on a developer's computer and passes its automated tests. There is no public site, and there are no members or artists yet. The [completion ledger](docs/product/completion-ledger.md) shows what is finished and how we know.
 
-![Concert wallet](assets/screenshots/concert-wallet/concert-wallet-dashboard.jpg)
+[Features](docs/FEATURES.md) · [Quick start](#quick-start) · [Documentation](docs/README.md) · [Brand](docs/brand/BRAND_GUIDELINES.md) · [Screenshots](assets/screenshots/SCREENSHOT_INDEX.md) · [Known limitations](docs/KNOWN_LIMITATIONS.md)
 
-*Every screenshot here was taken from the running app. The people, artists and events in them are synthetic.*
+![The homepage](assets/screenshots/featured/01-homepage.jpg)
 
-## Features
+## A look inside
 
-**Fans** keep a card for every concert, with a memory, photos and a lifetime timeline. They collect autographs, download and share cards, and find upcoming shows. If they choose to, they can be matched with people who share their artists, concerts, humour and concert style.
+These pictures come from the running app, in an empty test copy. Nothing was made up to fill them.
 
-**Artists** apply and are verified by a person. They create limited editions, sign at a table with a rotating QR code or remotely, give their team exact permissions, post news and export reports.
-
-**Staff** have nine roles covering verification, moderation, support, relationships, content with approval and versions, campaigns, a 26-week marketing calendar, automations, an AI drafting team and an audit log.
-
-| Concert card with autograph | Signing an autograph |
+| Fan dashboard | Concert wallet |
 |---|---|
-| ![Concert card](assets/screenshots/concert-wallet/concert-memory-with-autograph.jpg) | ![Signing](assets/screenshots/autograph-studio/signing-an-autograph.jpg) |
-| **Matching, with reasons** | **Checking an autograph** |
-| ![Matching](assets/screenshots/ai-matching/music-and-humour-matching.jpg) | ![Verification](assets/screenshots/web/autograph-verification.jpg) |
+| ![Fan dashboard](assets/screenshots/featured/02-fan-dashboard.jpg) | ![Concert wallet](assets/screenshots/featured/03-concert-wallet.jpg) |
+| **Collectible concert card, previewed as you fill it in** | **Autograph studio** |
+| ![Concert card](assets/screenshots/featured/04-concert-card.jpg) | ![Autograph studio](assets/screenshots/featured/05-autograph-studio.jpg) |
+| **Artist dashboard** | **Music matching, off until you choose it** |
+| ![Artist dashboard](assets/screenshots/featured/06-artist-dashboard.jpg) | ![Music matching](assets/screenshots/featured/07-ai-matching.jpg) |
+| **Connections** | **Concert listings** |
+| ![Connections](assets/screenshots/featured/08-connections.jpg) | ![Concert listings](assets/screenshots/featured/09-event-discovery.jpg) |
+| **Administration** | |
+| ![Administration](assets/screenshots/featured/10-admin-overview.jpg) | [See every screen](assets/screenshots/SCREENSHOT_INDEX.md), on a computer and a phone |
+
+## The idea
+
+Concerts are some of the best nights people have, and little is left of them: a blurry video, a faded ticket, a signature nobody can prove. Same Set gives each night a place, gives each signature proof, and gives people a reason to talk to each other.
+
+## For fans
+
+**Concert wallet.** A card for each show, with the artist, venue, date, photos, and the part only you remember. Sort it into collections or see your whole history as a timeline. Share a card, or download it.
+
+**Connections.** Messages, posts, comments and communities. New accounts are private, and you decide who can reach you.
+
+**Concert listings.** Each one says where it came from: the artist, a ticketing partner, or a fan.
+
+## For artists
+
+**Signing tables.** One QR code for everyone who waited. It changes every 30 seconds, and each fan shows a code so you sign for the right person.
+
+**Limited editions.** Set the size once. The server will not go over it.
+
+**A studio of your own.** Events, news, remote requests, a list of everything you have signed, and a team that can help without your password.
+
+Every artist is checked by a person before they can sign.
+
+## Autographs you can check
+
+Each autograph is a fixed record, hashed with SHA-256 and sealed with an Ed25519 key that is kept outside the database. Anyone can scan it and see whether it is genuine. If it is corrected or revoked, the history stays visible.
+
+The app always says which kind of signature it is: *artist-authenticated*, *representative-issued*, *fan-uploaded* or *unverified*. This is not a blockchain, and we do not claim it is.
+
+## Matching, and where AI fits
+
+Matching compares favourite artists, genres, songs, concerts, humour and concert style, and only what both people chose to share. It is plain arithmetic, so every reason it shows is true.
+
+AI is optional. It can suggest ways to start a conversation, and it can draft marketing for a person to review. It works within a monthly budget and never publishes anything. Without a key, the app says it is not connected. Live AI output has not been tested yet.
+
+## For the Same Set team
+
+| Area | What it does |
+|---|---|
+| Verification and moderation | Artist applications, autograph oversight, reports, support tickets |
+| CRM | Artists, venues, promoters, partners and leads |
+| CMS | Drafts, approval, versions, scheduling and a media library |
+| Marketing | Campaigns, a 26-week calendar with CSV and calendar export, and AI drafts |
+| Automation | Triggers, conditions and actions, with retries and a run history |
+| Access | Nine roles, a second factor, and an audit log |
 
 ## Quick start
 
-You need Node.js 22 or newer, pnpm 10, Java 17 or newer, and about 4 GB of free memory. No cloud account.
+You need Node.js 22 or newer, pnpm 10, Java 17 or newer, and about 4 GB of free memory. You do not need a cloud account.
 
 ```
+git clone https://github.com/antonyarunga8-hub/Same-set-.git
+cd Same-set-
 pnpm install
 pnpm build:functions
 pnpm emulators
@@ -37,81 +89,75 @@ pnpm emulators
 In a second terminal:
 
 ```
-pnpm fixtures
 pnpm dev:web
 ```
 
-Open `http://localhost:5273`. `pnpm fixtures` prints test accounts for a fan, an artist and staff. [More about setup](docs/developer/setup.md).
+Open `http://localhost:5273` and register. The app starts empty. To try it with synthetic people and concerts, run `pnpm fixtures`. [More about setup](docs/DEVELOPMENT_SETUP.md)
 
-## Technology
+## Settings, database and sign-in
 
-React, Vite and Tailwind CSS. Express on Cloud Functions. Firestore, Cloud Storage, Firebase Auth, App Check and Cloud Messaging. Claude for optional AI. Tauri for desktop and Capacitor for phones. TypeScript throughout.
+Development needs no settings: the Firebase emulators provide the database, files and sign-in on your own computer. For a real project, take the names from [.env.example](.env.example). Secrets go in Google Secret Manager, never in a file here.
 
-## Architecture
+[Every setting](docs/developer/environment.md) · [Data model](docs/developer/data-model.md) · [Security rules](docs/developer/security-rules.md)
 
-Clients can read a little and write nothing. Every change goes through one API, which checks identity, permissions and input, then records privileged actions. Events go to an outbox, which drives the automations. [Architecture](docs/developer/architecture.md) · [Decisions and their costs](docs/decisions/README.md) · [Data model](docs/developer/data-model.md)
+## How it is built
 
-## Repository
+| Layer | Used |
+|---|---|
+| App | TypeScript, React 19, Vite 8, Tailwind CSS 4, TanStack Query |
+| API | Express 5 on Cloud Functions, Node 22, zod |
+| Data and sign-in | Firestore, Cloud Storage, Firebase Auth, App Check, Cloud Messaging |
+| AI | Claude, optional |
+| Desktop and phone | Tauri 2, Capacitor 9 |
+| Tests | Vitest, Firebase emulators, Playwright |
 
-| Path | Contents |
+The app can read a little and write nothing. Every change goes through one API, which checks identity, permissions and input, and records privileged actions. [Architecture](docs/ARCHITECTURE.md) · [Decisions and their costs](docs/decisions/README.md)
+
+| Folder | Contents |
 |---|---|
 | `apps/web` | The app |
 | `apps/functions` | API, automations, scheduler |
 | `apps/desktop`, `apps/mobile` | Desktop and phone shells |
-| `packages/core` | Shared rules: roles, schemas, matching, sealing |
-| `tests` | Rules, integration, browser tests, fixtures, screenshots |
-| `docs`, `assets` | Documentation, images and the marketing calendar |
-
-## Configuration
-
-Copy names from [.env.example](.env.example). Secrets go in Google Secret Manager, never in a file here. [Environment variables](docs/developer/environment.md)
-
-## Autographs and trust
-
-Each autograph is a fixed record, hashed with SHA-256 and sealed with an Ed25519 key. The app always shows which of four kinds a signature is: artist-authenticated, representative-issued, fan-uploaded, or unverified. Revoking adds to the history and never erases it. This is not a blockchain, and we do not claim it is.
-
-## AI
-
-Matching is plain arithmetic on what people chose to share, so each reason is true. AI is optional. It writes conversation openers and marketing drafts, stays inside a monthly budget, and publishes nothing without a person. Without a key it says it is not connected. [AI](docs/developer/ai.md)
-
-## Privacy and security
-
-Accounts start private. Matching, marketing, measurement and AI are off until someone turns them on. People can download or delete their data themselves. Nobody's live location is stored. [Privacy guide](docs/guides/privacy-and-your-data.md) · [Reporting a vulnerability](SECURITY.md)
-
-## Platforms
-
-| Platform | Status |
-|---|---|
-| Web and PWA | Built, and tested in Chromium |
-| Windows, macOS, Linux | Compile in GitHub Actions. Unsigned, and not used by anyone yet. [Windows](docs/platforms/windows.md), [macOS](docs/platforms/macos.md), [Linux](docs/platforms/linux.md) |
-| Android | A debug app compiles in GitHub Actions. Not run on a phone yet. [Android](docs/platforms/android.md) |
-| iOS | Compiles for the simulator in GitHub Actions. Not run yet. [iOS](docs/platforms/ios.md) |
+| `packages/core` | Shared rules: roles, input, matching, sealing |
+| `tests` | Security rules, API and browser tests, screenshots |
+| `docs` | Documentation. The guides also appear inside the app |
+| `assets` | Logo, screenshots and the marketing calendar |
+| `scripts` | Logo generator, emulator launcher and other tools |
 
 ## Tests
 
 | Command | Runs |
 |---|---|
-| `pnpm check` | Lint, types, unit tests, build |
-| `pnpm test:emulated` | Security rules and API on emulators |
-| `pnpm test:e2e` | Journeys in a browser |
+| `pnpm check` | Lint, types, unit tests, production build |
+| `pnpm test:emulated` | Security rules and the API |
+| `pnpm test:e2e` | Whole journeys in Chromium |
 
-[What is and is not covered](docs/developer/testing.md)
+[Results, and what is not covered](docs/TESTING.md)
+
+## Platforms
+
+| Platform | Status |
+|---|---|
+| Web, and installed from the browser | Works, tested in Chromium |
+| Linux | Compiles and [opens](assets/screenshots/desktop/linux-desktop-app.jpg) in GitHub Actions. Unsigned |
+| Windows, macOS | Compile in GitHub Actions. Unsigned |
+| Android, iOS | Compile in GitHub Actions. Not run on a device yet |
+
+[Details and remaining steps](docs/CROSS_PLATFORM_SUPPORT.md)
 
 ## Deployment
 
-Not deployed yet. It needs a Firebase project on a paid plan, which is the owner's decision. [Steps](docs/developer/deployment.md)
+Not done yet. It needs a Firebase project on a paid plan, which is the owner's decision. [What it takes](docs/DEPLOYMENT.md)
 
-## Documentation
+## Security and privacy
 
-[All documentation](docs/README.md). The guides for fans, artists and staff are also inside the app, under Help.
+Accounts start private. Matching, marketing, measurement and AI are off until someone turns them on. Anyone can download or delete their data. Nobody's live location is stored. No outside security review has been done yet.
 
-## Roadmap
+[Security and privacy](docs/SECURITY_AND_PRIVACY.md) · [Report a vulnerability](SECURITY.md)
 
-1. Create a Firebase project, deploy to staging, test the second factor, App Check and push
-2. Test on Safari, Firefox and real phones, and with people who use assistive technology
-3. Legal review of privacy, terms and retention
-4. Test the phone and desktop apps on real devices, then sign them
-5. Connect live AI and ticketing keys, and review their output
+## Known limitations
+
+No live deployment. AI, ticket import, push notifications and the staff second factor have never run against a real service. Safari, Firefox, real phones and assistive technology are untested. [Full list](docs/KNOWN_LIMITATIONS.md)
 
 ## Contributing
 
@@ -119,4 +165,4 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) and the [code of conduct](CODE_OF_CONDUC
 
 ## Licence
 
-No licence has been chosen, so all rights are reserved by the owner. Third-party packages keep their own licences.
+No licence has been chosen, so the owner reserves all rights. Third-party packages keep their own licences. The typefaces are Anybody and Familjen Grotesk, under the SIL Open Font License.
