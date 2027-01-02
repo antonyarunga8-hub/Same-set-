@@ -522,110 +522,131 @@ function Editor({ start }: { start?: Card }) {
     </label>
   );
   return (
-    <div className="max-w-2xl">
+    <div>
       <Head
         title={start ? 'Edit card' : 'Add a concert'}
         help="concert-memories"
         intro={start ? undefined : 'Add what you remember. You can come back to it any time.'}
       />
-      <Form on={() => a.mutate()} className="space-y-8">
-        <Panel title="The concert">
-          {locked ? (
-            <p className="text-dim">
-              {v.artistName}, {v.concertName}, {fmtDate(v.date)}. These details come from the event, so they cannot be
-              changed here.
-            </p>
-          ) : (
+      <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_17rem]">
+        <aside
+          className="mx-auto w-full max-w-[13rem] lg:sticky lg:top-8 lg:order-2 lg:max-w-none"
+          aria-label="Card preview"
+        >
+          <Pass
+            live
+            card={{
+              ...v,
+              id: '',
+              recordNo: start?.recordNo ?? 'YOUR-CARD',
+              artistName: v.artistName.trim() || 'Artist name',
+              concertName: v.concertName.trim() || 'Concert name',
+              date: v.date || new Date().toISOString().slice(0, 10),
+              attendance: start?.attendance ?? 'self_reported',
+              autographs: start?.autographs ?? [],
+            }}
+          />
+          <p className="mt-3 text-center text-dim">Your card, as you fill it in</p>
+        </aside>
+        <Form on={() => a.mutate()} className="space-y-8">
+          <Panel title="The concert">
+            {locked ? (
+              <p className="text-dim">
+                {v.artistName}, {v.concertName}, {fmtDate(v.date)}. These details come from the event, so they cannot be
+                changed here.
+              </p>
+            ) : (
+              <div className="space-y-5">
+                <Text label="Artist" required max={120} {...f('artistName')} />
+                <Text label="Concert name" required max={160} {...f('concertName')} />
+                <div className="grid gap-5 sm:grid-cols-2">
+                  <Text label="Date" type="date" required {...f('date')} />
+                  <Text label="Tour (optional)" {...f('tour')} />
+                  <Text label="Venue (optional)" {...f('venue')} />
+                  <Text label="City (optional)" {...f('city')} />
+                  <Text label="Country (optional)" {...f('country')} />
+                </div>
+              </div>
+            )}
+          </Panel>
+          <Panel title="Your memory">
             <div className="space-y-5">
-              <Text label="Artist" required max={120} {...f('artistName')} />
-              <Text label="Concert name" required max={160} {...f('concertName')} />
-              <div className="grid gap-5 sm:grid-cols-2">
-                <Text label="Date" type="date" required {...f('date')} />
-                <Text label="Tour (optional)" {...f('tour')} />
-                <Text label="Venue (optional)" {...f('venue')} />
-                <Text label="City (optional)" {...f('city')} />
-                <Text label="Country (optional)" {...f('country')} />
+              <Text label="Favourite moment" rows={2} max={1000} {...m('favouriteMoment')} />
+              <Text label="Favourite song performed" max={120} {...m('favouriteSong')} />
+              <Text label="What it was like" rows={4} max={4000} {...m('experience')} />
+              <TagInput
+                label="Who you went with"
+                value={v.memory.friends}
+                on={(x) => set({ ...v, memory: { ...v.memory, friends: x } })}
+                max={20}
+              />
+              <Text label="Did you meet the artist?" rows={2} {...m('interactions')} />
+              <Text label="Private notes" rows={2} help="Only you ever see these." {...m('notes')} />
+              <div>
+                <p className="mb-2 font-semibold">Photos</p>
+                {v.memory.photoIds.length > 0 && (
+                  <div className="mb-3 grid grid-cols-3 gap-3">
+                    {v.memory.photoIds.map((i) => (
+                      <div key={i} className="relative">
+                        <Photo id={i} alt="Your photo" className="aspect-square w-full rounded-xl object-cover" />
+                        <button
+                          type="button"
+                          aria-label="Remove photo"
+                          className="absolute right-1 top-1 grid size-9 place-items-center rounded-full bg-bg"
+                          onClick={() =>
+                            set({ ...v, memory: { ...v.memory, photoIds: v.memory.photoIds.filter((x) => x !== i) } })
+                          }
+                        >
+                          <Trash2 size={16} />
+                        </button>
+                      </div>
+                    ))}
+                  </div>
+                )}
+                {input('Add photos', 'memory', true)}
               </div>
             </div>
-          )}
-        </Panel>
-        <Panel title="Your memory">
-          <div className="space-y-5">
-            <Text label="Favourite moment" rows={2} max={1000} {...m('favouriteMoment')} />
-            <Text label="Favourite song performed" max={120} {...m('favouriteSong')} />
-            <Text label="What it was like" rows={4} max={4000} {...m('experience')} />
-            <TagInput
-              label="Who you went with"
-              value={v.memory.friends}
-              on={(x) => set({ ...v, memory: { ...v.memory, friends: x } })}
-              max={20}
-            />
-            <Text label="Did you meet the artist?" rows={2} {...m('interactions')} />
-            <Text label="Private notes" rows={2} help="Only you ever see these." {...m('notes')} />
-            <div>
-              <p className="mb-2 font-semibold">Photos</p>
-              {v.memory.photoIds.length > 0 && (
-                <div className="mb-3 grid grid-cols-3 gap-3">
-                  {v.memory.photoIds.map((i) => (
-                    <div key={i} className="relative">
-                      <Photo id={i} alt="Your photo" className="aspect-square w-full rounded-xl object-cover" />
-                      <button
-                        type="button"
-                        aria-label="Remove photo"
-                        className="absolute right-1 top-1 grid size-9 place-items-center rounded-full bg-bg"
-                        onClick={() =>
-                          set({ ...v, memory: { ...v.memory, photoIds: v.memory.photoIds.filter((x) => x !== i) } })
-                        }
-                      >
-                        <Trash2 size={16} />
-                      </button>
-                    </div>
-                  ))}
-                </div>
-              )}
-              {input('Add photos', 'memory', true)}
+          </Panel>
+          <Panel title="A paper autograph?">
+            <p className="mb-4 text-dim">
+              Add a photo of a signature you already have. It is labelled as fan-uploaded, because we cannot
+              authenticate it.
+            </p>
+            {v.autographImageId && (
+              <Photo id={v.autographImageId} alt="Your autograph photo" className="mb-4 max-h-60 rounded-xl" />
+            )}
+            {input(v.autographImageId ? 'Replace photo' : 'Add a photo', 'autograph', false)}
+          </Panel>
+          <Panel title="Keep it">
+            <div className="space-y-5">
+              <Text
+                label="Collection"
+                help="Group cards your way: Festivals, Tour 2026, With Dad."
+                max={40}
+                required
+                {...f('category')}
+              />
+              <Select
+                label="Who can see this card"
+                value={v.visibility}
+                on={(x) => set({ ...v, visibility: x })}
+                options={[
+                  ['private', 'Only me'],
+                  ['connections', 'My connections'],
+                  ['public', 'Anyone with the link'],
+                ]}
+              />
+              <Check label="Favourite" value={v.favourite} on={(x) => set({ ...v, favourite: x })} />
             </div>
+          </Panel>
+          <div className="flex gap-3">
+            <Button type="submit" kind="main" busy={a.isPending || pic.isPending}>
+              Save card
+            </Button>
+            <Button onClick={() => go(-1)}>Cancel</Button>
           </div>
-        </Panel>
-        <Panel title="A paper autograph?">
-          <p className="mb-4 text-dim">
-            Add a photo of a signature you already have. It is labelled as fan-uploaded, because we cannot authenticate
-            it.
-          </p>
-          {v.autographImageId && (
-            <Photo id={v.autographImageId} alt="Your autograph photo" className="mb-4 max-h-60 rounded-xl" />
-          )}
-          {input(v.autographImageId ? 'Replace photo' : 'Add a photo', 'autograph', false)}
-        </Panel>
-        <Panel title="Keep it">
-          <div className="space-y-5">
-            <Text
-              label="Collection"
-              help="Group cards your way: Festivals, Tour 2026, With Dad."
-              max={40}
-              required
-              {...f('category')}
-            />
-            <Select
-              label="Who can see this card"
-              value={v.visibility}
-              on={(x) => set({ ...v, visibility: x })}
-              options={[
-                ['private', 'Only me'],
-                ['connections', 'My connections'],
-                ['public', 'Anyone with the link'],
-              ]}
-            />
-            <Check label="Favourite" value={v.favourite} on={(x) => set({ ...v, favourite: x })} />
-          </div>
-        </Panel>
-        <div className="flex gap-3">
-          <Button type="submit" kind="main" busy={a.isPending || pic.isPending}>
-            Save card
-          </Button>
-          <Button onClick={() => go(-1)}>Cancel</Button>
-        </div>
-      </Form>
+        </Form>
+      </div>
     </div>
   );
 }

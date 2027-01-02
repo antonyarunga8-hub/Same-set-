@@ -32,6 +32,11 @@
   --lamp: #8a5200;
   --bad: #b3213b;
   --good: #0b6b4b;
+  --mark-a1: #2f6bff;
+  --mark-a2: #1f57e7;
+  --mark-b1: #7c5cf0;
+  --mark-b2: #5a3bd6;
+  --glow: none;
 }
 [data-theme='dark'] {
   color-scheme: dark;
@@ -47,6 +52,13 @@
   --lamp: #ffc069;
   --bad: #ff8296;
   --good: #63dcae;
+  --mark-a1: #5b92ff;
+  --mark-a2: #2f6bff;
+  --mark-b1: #a48dff;
+  --mark-b2: #7657f2;
+  --glow:
+    radial-gradient(60rem 30rem at 78% -8rem, #3d7bff24, transparent 70%),
+    radial-gradient(44rem 26rem at 12% -10rem, #7657f21f, transparent 70%);
 }
 
 @layer base {
@@ -59,6 +71,8 @@
     font-size: 1.0625rem;
     line-height: 1.55;
     min-height: 100dvh;
+    background-image: var(--glow);
+    background-repeat: no-repeat;
   }
   h1,
   h2,
@@ -163,6 +177,16 @@
     @apply rounded-[18px] border;
     background: var(--panel);
     border-color: var(--line);
+  }
+  /* Dark panels catch a little light along the top edge, like glass under a stage. */
+  [data-theme='dark'] .panel {
+    background: linear-gradient(180deg, #16203fd9, #0d1326d9 7rem);
+    box-shadow: 0 1px 0 #ffffff0f inset;
+  }
+  .empty {
+    background:
+      radial-gradient(26rem 14rem at 50% 0, color-mix(in oklab, var(--blue) 14%, transparent), transparent),
+      var(--panel) !important;
   }
   .chip {
     @apply inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-[0.94rem];
@@ -326,6 +350,15 @@ a.pass:hover {
 .ink path {
   stroke-dasharray: 1;
   animation: draw 1.4s ease-out both;
+}
+@keyframes breathe {
+  50% {
+    opacity: 0.45;
+    transform: scale(0.96);
+  }
+}
+.splash {
+  animation: breathe 1.6s ease-in-out infinite;
 }
 @media (prefers-reduced-motion: reduce) {
   *,

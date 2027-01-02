@@ -7,7 +7,8 @@ import { createRoot } from 'react-dom/client';
 import { BrowserRouter, Route, Routes } from 'react-router';
 import { EMULATED, queries } from './lib';
 import { AppShell, applyTheme, PublicShell } from './shell';
-import { Loading, Toasts } from './ui';
+import { Splash, Symbol } from './brand';
+import { Toasts } from './ui';
 import { Login, Register, Welcome } from './pages/auth';
 import * as P from './pages/public';
 
@@ -29,6 +30,7 @@ class Boundary extends Component<{ children: ReactNode }, { bad: boolean }> {
   render() {
     return this.state.bad ? (
       <main className="mx-auto max-w-lg p-10 text-center">
+        <Symbol size={64} className="mx-auto mb-8" />
         <h1>Something broke on this page</h1>
         <p className="my-5">Reload to try again. Anything you saved is safe.</p>
         <button className="btn btn-main" onClick={() => location.reload()}>
@@ -54,13 +56,7 @@ createRoot(document.getElementById('root')!).render(
       <QueryClientProvider client={queries}>
         <Toasts>
           <BrowserRouter>
-            <Suspense
-              fallback={
-                <div className="p-10">
-                  <Loading />
-                </div>
-              }
-            >
+            <Suspense fallback={<Splash />}>
               <Routes>
                 <Route element={<PublicShell />}>
                   <Route index element={<P.Home />} />

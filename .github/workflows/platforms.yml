@@ -52,6 +52,7 @@ jobs:
       - run: pnpm build:web
       - run: pnpm --filter @same-set/mobile add:android
       - run: node scripts/mobile-permissions.mjs
+      - run: node scripts/mobile-branding.mjs
       - run: ./gradlew assembleDebug --no-daemon
         working-directory: apps/mobile/android
       - uses: actions/upload-artifact@v7
@@ -75,6 +76,7 @@ jobs:
       - run: pnpm build:web
       - run: pnpm --filter @same-set/mobile add:ios
       - run: node scripts/mobile-permissions.mjs
+      - run: node scripts/mobile-branding.mjs
       - name: Build for the simulator, without signing
         working-directory: apps/mobile/ios/App
         run: |

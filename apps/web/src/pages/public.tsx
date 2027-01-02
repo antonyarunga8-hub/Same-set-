@@ -2,6 +2,7 @@ import { BadgeCheck, MapPin, Search, Share2, ShieldAlert, ShieldCheck, ShieldX, 
 import { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router';
 import type { Authenticity } from '@same-set/core';
+import { Symbol } from '../brand';
 import { AuthLabel, Ink, Pass, StageArt, type Card } from '../card';
 import { fmtDate, fmtTime, get, ORIGIN, post, shareLink, today, useAuth, useGet, useRefresh, words } from '../lib';
 import {
@@ -56,10 +57,15 @@ export function Home() {
   }, [c]);
   return (
     <div className="space-y-24">
-      <section className="grid items-center gap-12 pt-4 md:grid-cols-[1.25fr_1fr] md:pt-10">
+      <section className="grid items-center gap-12 pt-4 lg:grid-cols-[1.25fr_1fr] lg:pt-10">
         <div>
-          <h1 className="!text-[clamp(2.6rem,1.4rem+5vw,5rem)]">
-            {c?.title ?? <>Your music. Your people. Your history.</>}
+          <h1 className="!text-[clamp(2.1rem,1.2rem+3.6vw,4rem)]">
+            {c?.title ??
+              ['Your music.', 'Your people.', 'Your history.'].map((x) => (
+                <span key={x} className="block">
+                  {x}{' '}
+                </span>
+              ))}
           </h1>
           <p className="mt-6 max-w-[44ch] text-xl text-dim">
             {c?.summary ||
@@ -74,7 +80,7 @@ export function Home() {
             </Link>
           </div>
         </div>
-        <div className="mx-auto w-full max-w-[330px] rotate-3">
+        <div className="mx-auto w-full max-w-[360px] rotate-3">
           <Pass card={SAMPLE} live />
         </div>
       </section>
@@ -110,7 +116,7 @@ export function Home() {
         ))}
       </section>
       <section className="relative isolate overflow-hidden rounded-[28px] bg-[#070b1a] px-6 py-14 text-white sm:px-12">
-        <StageArt seed="artists-stage" />
+        <StageArt seed="artists-stage" wide />
         <h2 className="!text-4xl">Artists: sign for everyone who waited</h2>
         <p className="mt-4 max-w-[46ch] text-lg text-white/85">
           Run a signing table with one QR code, set the size of each edition, and keep a record of every signature you
@@ -709,6 +715,7 @@ export function VerifyResult() {
                   <div className="relative isolate mb-8 overflow-hidden rounded-[24px] bg-[#070b1a] p-8 text-white">
                     <StageArt seed={a.id} wide />
                     <Ink signature={a.signature} label={`Signature of ${a.artistName}`} />
+                    <Symbol mono size={34} className="absolute bottom-5 right-5 opacity-90" />
                   </div>
                   <Panel>
                     <dl className="grid gap-5 sm:grid-cols-2">
@@ -950,7 +957,7 @@ const GUIDES = Object.entries(FILES).map(([p, t]) => ({
     .replace(/^# .+\n/, '')
     .replace(/^Audience: .+\n/m, '')
     .replace(/\]\(([\w-]+)\.md\)/g, '](/help/$1)')
-    .replace(/^!\[.*$/gm, ''),
+    .replace(/^!\[.*$(\n\*.*\*$)?/gm, ''),
 }));
 export function Help() {
   useTitle('Help');

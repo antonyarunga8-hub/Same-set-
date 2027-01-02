@@ -21,12 +21,12 @@ import { useEffect, useState, type ReactNode } from 'react';
 import { signOut } from 'firebase/auth';
 import { Link, Navigate, NavLink, Outlet, useLocation } from 'react-router';
 import { auth, db, useAuth, useMe, type Me } from './lib';
-import { Avatar, Loading, Modal, Problem } from './ui';
+import { Lockup, Splash } from './brand';
+import { Avatar, Modal, Problem } from './ui';
 
 export const Logo = () => (
-  <Link to="/" className="flex items-center gap-2.5" aria-label="Same Set home">
-    <img src="/icon.svg" alt="" width={34} height={34} />
-    <span className="show text-[1.15rem]">Same Set</span>
+  <Link to="/" className="flex min-h-11 items-center" aria-label="Same Set home">
+    <Lockup height={36} />
   </Link>
 );
 const stored = () => {
@@ -91,7 +91,7 @@ export function PublicShell() {
       <header className="glass sticky top-0 z-40">
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
           <Logo />
-          <nav aria-label="Main" className="hidden gap-7 md:flex">
+          <nav aria-label="Main" className="hidden gap-7 lg:flex">
             {PUBLIC.map(([to, l]) => (
               <NavLink
                 key={to}
@@ -119,7 +119,7 @@ export function PublicShell() {
               </>
             )}
             <button
-              className="grid size-11 place-items-center md:hidden"
+              className="grid size-11 place-items-center lg:hidden"
               aria-label="Menu"
               aria-expanded={open}
               onClick={() => set(!open)}
@@ -129,7 +129,7 @@ export function PublicShell() {
           </div>
         </div>
         {open && (
-          <nav aria-label="Menu" className="grid border-t border-line px-4 py-2 md:hidden">
+          <nav aria-label="Menu" className="grid border-t border-line px-4 py-2 lg:hidden">
             {[...PUBLIC, ['/help', 'Help'], ['/login', 'Sign in']].map(([to, l]) => (
               <Link key={to} to={to!} className="py-3 font-medium">
                 {l}
@@ -143,7 +143,10 @@ export function PublicShell() {
       </main>
       <footer className="mt-16 border-t border-line">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-8 gap-y-4 px-4 py-8 text-dim sm:px-6">
-          <span>Your music. Your people. Your history.</span>
+          <div className="grid gap-2 text-ink">
+            <Lockup height={30} />
+            <span className="text-dim">Your music. Your people. Your history.</span>
+          </div>
           <nav aria-label="Footer" className="flex flex-wrap gap-x-6 gap-y-2">
             {[
               ['/help', 'Help'],
@@ -166,12 +169,7 @@ export function Gate({ children }: { children: (me: Me) => ReactNode }) {
   const { ready, user } = useAuth();
   const me = useMe();
   const loc = useLocation();
-  if (!ready)
-    return (
-      <div className="p-8">
-        <Loading />
-      </div>
-    );
+  if (!ready) return <Splash />;
   if (!user) return <Navigate to={`/login?next=${encodeURIComponent(loc.pathname + loc.search)}`} replace />;
   if (me.error?.code === 'no_profile')
     return <Navigate to={`/welcome?next=${encodeURIComponent(loc.pathname + loc.search)}`} replace />;
@@ -186,13 +184,7 @@ export function Gate({ children }: { children: (me: Me) => ReactNode }) {
         </div>
       </div>
     );
-  return me.data ? (
-    <>{children(me.data)}</>
-  ) : (
-    <div className="p-8">
-      <Loading />
-    </div>
-  );
+  return me.data ? <>{children(me.data)}</> : <Splash />;
 }
 function useUnread(uid: string) {
   const [n, set] = useState(0);

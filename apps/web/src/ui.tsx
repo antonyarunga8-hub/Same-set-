@@ -13,6 +13,7 @@ import {
 } from 'react';
 import { Link } from 'react-router';
 import { useQuery } from '@tanstack/react-query';
+import { Symbol } from './brand';
 import { ApiError, media } from './lib';
 
 // ---- toasts ----
@@ -406,7 +407,8 @@ export const Panel = ({
   </section>
 );
 export const Empty = ({ title, children, action }: { title: string; children?: ReactNode; action?: ReactNode }) => (
-  <div className="panel border-dashed px-6 py-12 text-center">
+  <div className="panel empty px-6 py-14 text-center">
+    <Symbol size={46} className="mx-auto mb-5 opacity-80" />
     <h2>{title}</h2>
     {children && <div className="mx-auto mt-2 max-w-[46ch] text-dim">{children}</div>}
     {action && <div className="mt-6 flex justify-center">{action}</div>}

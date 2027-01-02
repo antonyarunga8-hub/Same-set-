@@ -8,15 +8,27 @@
       name="description"
       content="Keep every concert, collect verified autographs and meet people who love the same music."
     />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Same Set" />
     <meta property="og:title" content="Same Set" />
     <meta property="og:description" content="Your music. Your people. Your history." />
+    <meta property="og:image" content="/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The Same Set logo. Your music. Your people. Your history." />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#060914" />
     <link rel="manifest" href="/manifest.webmanifest" />
-    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="/icon-192.png" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div style="position: fixed; inset: 0; display: grid; place-items: center; background: #060914">
+        <img src="/favicon.svg" alt="Same Set" width="84" height="84" />
+      </div>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

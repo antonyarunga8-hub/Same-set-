@@ -3,6 +3,8 @@ import QRCode from 'qrcode';
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router';
 import { AUTHENTICITY, type Authenticity, type Signature } from '@same-set/core';
+import { Symbol } from './brand';
+import { MARK } from './brand-paths';
 import { fmtDate, save } from './lib';
 
 export interface Autograph {
@@ -199,16 +201,19 @@ export function Pass({ card, to, live }: { card: Card; to?: string; live?: boole
           />
         )}
         <span className="block space-y-[3.5cqw]">
-          <span className="block">
-            <small className="font-semibold" style={{ fontSize: 'max(5cqw,13px)' }}>
-              {card.concertName}
-            </small>
-            <small>{[card.venue, card.city].filter(Boolean).join(', ')}</small>
-            <small>{fmtDate(card.date)}</small>
+          <span className="flex items-end justify-between gap-2">
+            <span className="min-w-0">
+              <small className="font-semibold" style={{ fontSize: 'max(5cqw,13px)' }}>
+                {card.concertName}
+              </small>
+              <small>{[card.venue, card.city].filter(Boolean).join(', ')}</small>
+              <small>{fmtDate(card.date)}</small>
+            </span>
+            <Symbol mono className="h-[13cqw] w-auto shrink-0 opacity-90" />
           </span>
           <span className="pass-tear block" />
           <span className="flex items-end justify-between gap-2">
-            <small className="tabular-nums">{card.recordNo}</small>
+            <small className="whitespace-nowrap tabular-nums">{card.recordNo}</small>
             <small className="flex items-center gap-1 text-right">
               {sig ? (
                 <>
@@ -318,6 +323,11 @@ export async function downloadCard(c: Card, verifyUrl: string | null) {
     for (const st of strokes(sig.signature)) g.stroke(new Path2D(line(st)));
     g.restore();
   }
+  g.save();
+  g.translate(32, 452);
+  g.scale(0.66, 0.66);
+  g.fill(new Path2D(MARK.left + MARK.right));
+  g.restore();
   const t = (x: string, y: number, w = 500, px = 19) => {
     g.font = `${w} ${px}px "Familjen Grotesk Variable", sans-serif`;
     g.fillText(x, 32, y, verifyUrl ? 310 : 436);

@@ -8,6 +8,7 @@ import {
   type ArtistPermission,
   type Signature,
 } from '@same-set/core';
+import { Lockup } from '../brand';
 import { Ink, Qr, SignPad } from '../card';
 import {
   del,
@@ -565,6 +566,9 @@ export function Station() {
           ) : (
             <div className="grid gap-10 md:grid-cols-[auto_1fr]">
               <div className="mx-auto text-center">
+                <div className="mb-5 flex justify-center">
+                  <Lockup height={34} />
+                </div>
                 <Qr
                   value={`${ORIGIN}/sign/${sid}?t=${s.qr.token}`}
                   label="QR code for fans to join the signing line"

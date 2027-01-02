@@ -12,6 +12,7 @@ import {
 import { useState } from 'react';
 import { Link, Navigate, useNavigate, useSearchParams } from 'react-router';
 import { Logo } from '../shell';
+import { Symbol } from '../brand';
 import { StageArt } from '../card';
 import { auth, post, useAuth, useMe, useRefresh } from '../lib';
 import { Button, Check, Form, Loading, Text, useAction, useToast } from '../ui';
@@ -48,6 +49,16 @@ const Frame = ({ title, children }: { title: string; children: React.ReactNode }
       </div>
       <div className="relative isolate hidden bg-[#070b1a] md:block">
         <StageArt seed="front-row-9" />
+        <div className="grid h-full place-content-center justify-items-center gap-8 pb-[12%] text-white">
+          <Symbol size={168} mono className="drop-shadow-[0_6px_40px_#000a]" />
+          <p className="show text-center text-2xl leading-tight">
+            Your music.
+            <br />
+            Your people.
+            <br />
+            Your history.
+          </p>
+        </div>
       </div>
     </div>
   );
