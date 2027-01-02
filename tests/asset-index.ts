@@ -48,12 +48,16 @@ ${[...lib.rows, ...nativeRows].join('\n')}
 | Live AI output | No AI key is connected |
 | Push notifications and the staff second factor | They need a live Firebase project |
 | Imported ticket listings | No Ticketmaster key is connected |
+| A real Spotify or Apple Music account | No keys. The guide pictures use local stand-ins and say so |
+| A real payment, card page, M-Pesa prompt, PayPal or Airtel Money page | No provider account. Those pages belong to the providers |
+| Apple Pay | Nobody has confirmed that it is offered for a Kenyan business |
+| An AI tutor answer | No AI key. The tutor says so |
 | Windows and macOS apps | They compile on GitHub, but nobody has opened them yet |
 | Android and iPhone apps | They compile on GitHub, but have not run on a device. Pictures in \`mobile/\` are the web app at phone size |
 
 ## Guide pictures with test data
 
-Some guides need to show a feature in use. Those ${guide.length} pictures are kept apart in [test-fixtures](test-fixtures) and use the synthetic people, artists and events from \`tests/fixtures.ts\`. They are never used on the front page, and each guide says so beside the picture.
+Some guides need to show a feature in use. Those ${guide.length} pictures are kept apart in [test-fixtures](test-fixtures) and use synthetic people, artists and events. Spotify, Apple Music and the payment companies in them are stand-ins on the same computer, so those pictures are not proof of a live connection. They are never used on the front page, and each guide says so beside the picture.
 
 ${guide.map((f) => `- [${rel(f, shots)}](${rel(f, shots)})`).join('\n')}
 `,

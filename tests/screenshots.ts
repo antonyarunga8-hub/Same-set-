@@ -22,7 +22,7 @@ await grant(admin, 'super_admin');
 const fan = await createUser('test_fan', { displayName: 'Test Fan' });
 const fresh = await createUser('test_new', { register: false });
 
-const browser = await chromium.launch();
+const browser = await chromium.launch({ args: ['--autoplay-policy=no-user-gesture-required'] });
 async function open(email: string | null, size: Size, theme = 'dark') {
   const [width, height, deviceScaleFactor] = SIZES[size];
   const c = await browser.newContext({
@@ -93,6 +93,7 @@ async function both(email: string | null, rows: Row[]) {
 }
 const tab = (name: string) => (p: Page) => p.getByRole('button', { name, exact: true }).click();
 
+const OFF = (note: string): { state: State; note: string } => ({ state: 'Partly working', note });
 await both(null, [
   ['/', 'web/homepage', 'Homepage', { note: 'The card is the built-in sample' }],
   ['/register', 'web/registration', 'Registration'],
@@ -130,7 +131,53 @@ await both(fan.email, [
   ['/app/community', 'social-connections/community', 'Community', { note: 'No posts' }],
   ['/app/messages', 'messaging/messages', 'Messages', { note: 'No conversations' }],
   ['/studio/apply', 'artist-dashboard/artist-application', 'Artist application'],
+  ['/app/music', 'music/connected-music', 'Connected music', OFF('No Spotify or Apple Music keys')],
+  ['/app/music/analytics', 'music/listening-analytics', 'Listening analytics', { note: 'No history file added' }],
+  ['/app/music/privacy', 'music/match-and-privacy', 'Match and music privacy', { note: 'Everything starts off' }],
+  ['/app/pay', 'payments/same-set-wallet', 'Same Set Wallet', OFF('No payment keys, and nothing for sale')],
+  ['/app/academy', 'academy/academy-home', 'Academy', { note: 'No course has been checked and opened' }],
+  ['/app/academy/me', 'academy/my-learning', 'Student dashboard', { note: 'A new learner' }],
+  ['/app/academy/artist', 'academy/artist-development', 'Artist development', { note: 'A new learner' }],
+  ['/app/academy/sounds', 'academy/sound-library', 'Sound library', { note: 'The sounds that ship with the app' }],
+  ['/verify/certificate/AAAAAAAAAAAA', 'academy/certificate-check', 'Certificate check', { note: 'A code nobody has' }],
 ]);
+// Real sound: two of the practice tracks that ship with the app, playing together.
+for (const size of ['desktop', 'mobile'] as const) {
+  const p = await open(fan.email, size);
+  await shot(p, size, '/app/dj', 'dj-studio/dj-studio', 'DJ Studio', { note: 'Before sound is switched on' });
+  await shot(p, size, null, 'dj-studio/decks-and-mixer', 'DJ Studio', {
+    note: 'Two built-in practice tracks, really playing',
+    then: async (p) => {
+      await p.getByRole('button', { name: 'Open the studio' }).click();
+      for (const [d, t] of [
+        ['A', 'Harbour Lights'],
+        ['B', 'Night Bus'],
+      ]) {
+        await p.getByRole('button', { name: `Load deck ${d}` }).click();
+        await p
+          .getByRole('dialog')
+          .getByRole('listitem')
+          .filter({ hasText: t })
+          .getByRole('button', { name: 'Load' })
+          .click();
+        await p.getByTestId(`bpm-${d}`).waitFor();
+        await p.getByRole('button', { name: `Play deck ${d}` }).click();
+      }
+      await p.getByRole('button', { name: 'Sync deck B' }).click();
+      await p.waitForTimeout(4000);
+      await p.evaluate(() => scrollTo(0, 0));
+    },
+  });
+  if (size === 'desktop')
+    await shot(p, size, null, 'dj-studio/mixer', 'DJ Studio', {
+      note: 'The same mix, further down the page',
+      then: (p) =>
+        p
+          .getByRole('heading', { name: 'Mixer' })
+          .evaluate((e) => scrollTo(0, e.getBoundingClientRect().top + scrollY - 90)),
+    });
+  await p.context().close();
+}
 // Matching turned on, with nobody else to match with.
 const settings = (await ok(fan, 'GET', '/me')).settings;
 await ok(fan, 'PUT', '/me/settings', { ...settings, discoverable: true });
@@ -141,6 +188,7 @@ await both(fan.email, [
 // Staff screens: first as they arrive, then with the built-in automations and the real 26-week plan installed.
 await ok(admin, 'POST', '/staff/automations/install');
 await ok(admin, 'POST', '/staff/calendar/install');
+await ok(admin, 'POST', '/staff/academy/install');
 const AI: { state: State; note: string } = {
   state: 'Partly working',
   note: 'No AI key connected. Live output is untested',
@@ -168,6 +216,25 @@ await both(admin.email, [
   ['/admin/ai', 'marketing/ai-marketing-team', 'AI marketing team', AI],
   ['/admin/r/automations', 'automation/automations', 'Automations', { note: 'The automations that ship with the app' }],
   ['/admin/runs', 'automation/automation-runs', 'Automation runs'],
+  ['/admin/music', 'admin/music-connections', 'Music connections', OFF('No keys')],
+  ['/admin/finance', 'admin/finance', 'Financial administration', OFF('No payment keys, no payments')],
+  ['/admin/r/offers', 'admin/plans-and-prices', 'Plans and prices', { note: 'None. No price is built in' }],
+  ['/admin/academy', 'academy/instructor-dashboard', 'Instructor dashboard', { note: 'No work waiting' }],
+  [
+    '/admin/academy/courses',
+    'academy/curriculum',
+    'Academy CMS',
+    { note: 'The seven courses that ship with the app, waiting for review' },
+  ],
+  [
+    '/admin/academy/courses/dj-foundations',
+    'academy/course-editor',
+    'Academy CMS',
+    { note: 'A course that ships with the app' },
+  ],
+  ['/admin/academy/certificates', 'academy/certificates', 'Certificates', { note: 'None asked for' }],
+  ['/admin/academy/results', 'academy/academy-results', 'Academy analytics', { note: 'Nobody has joined' }],
+  ['/admin/academy/sound', 'academy/add-a-sound', 'Asset library', { note: 'A blank form' }],
 ]);
 const ed = await open(admin.email, 'desktop');
 await shot(ed, 'desktop', '/admin/r/content', 'cms/content-editor', 'CMS editor', {
@@ -188,6 +255,12 @@ await both(person.email, [
   [`/studio/${aid}`, 'artist-dashboard/artist-dashboard', 'Artist dashboard', { note: TEST }],
   [`/studio/${aid}/events`, 'artist-dashboard/artist-events', 'Artist events', { note: TEST }],
   [`/studio/${aid}/news`, 'artist-dashboard/artist-news', 'Artist news', { note: TEST }],
+  [
+    `/studio/${aid}/earnings`,
+    'artist-dashboard/artist-earnings',
+    'Artist earnings',
+    { state: 'Partly working', note: `${TEST}. No payment keys` },
+  ],
   [`/studio/${aid}/team`, 'artist-dashboard/artist-team', 'Artist team', { note: TEST }],
   [`/studio/${aid}/profile`, 'artist-dashboard/artist-profile-editor', 'Artist profile editor', { note: TEST }],
   [`/studio/${aid}/signing`, 'autograph-studio/autograph-studio', 'Autograph studio', { note: TEST }],
@@ -197,7 +270,7 @@ await both(person.email, [
 ]);
 await browser.close();
 
-// The ten pictures on the front page, and the phone set.
+// The pictures on the front page, and the phone set.
 const copy = (from: string, to: string, area?: string) => {
   mkdirSync(dirname(join(root, to)), { recursive: true });
   copyFileSync(join(root, from), join(root, to));
@@ -215,6 +288,10 @@ for (const [i, f] of [
   'social-connections/connections',
   'event-discovery/event-discovery',
   'admin/admin-overview',
+  'dj-studio/decks-and-mixer',
+  'academy/sound-library',
+  'music/connected-music',
+  'payments/same-set-wallet',
 ].entries())
   copy(`${f}-desktop.jpg`, `featured/${String(i + 1).padStart(2, '0')}-${f.split('/')[1]}.jpg`);
 for (const f of [
